@@ -52,3 +52,7 @@ Bản pack này đóng gói 22/12/2026, thay bản 19/12. Trạng thái tại th
 ## Migrate đoạn chat phụ và task — giới hạn thật
 
 Lịch sử chat gốc và cron đang chạy KHÔNG tự chuyển nguyên trạng sang tài khoản mới được — Muse không có nút chuyển nguyên con. Pack mang theo phần dựng lại tương đương: `side-chats/` mỗi đoạn chat phụ một file tóm tắt trạng thái + việc chờ + quyết định quan trọng (tạo lại chat cùng tên ở tài khoản mới, đưa file làm ngữ cảnh mở đầu), và `tasks/` gồm toàn bộ cron definitions + GOAL/tracked items + hướng dẫn dựng lại từng task. Đưa pack cho Muse mới là một bước; vẫn phải import ký ức, nối connector, cấp secret và tắt cron cũ sau khi bên mới ổn như checklist trên.
+
+## Repo GitHub duy nhất chứa mọi thứ
+https://github.com/npctruc/yu-skills-and-pipelines (private)
+Muse mới chỉ cần link này: `git clone https://github.com/npctruc/yu-skills-and-pipelines.git` rồi đọc README của repo, tự tải về và dựng lại toàn bộ: pack chuyển nhà, custom-skills, custom-connectors, pipeline render Roloc, truyện audio + TTS.
