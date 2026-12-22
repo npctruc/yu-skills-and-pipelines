@@ -1,0 +1,854 @@
+{
+ "id": "260",
+ "slug": "260_ngon-hai-dang-giua-pho",
+ "title": "Ngọn Hải Đăng Giữa Phố",
+ "hook": "LINH ĐỨNG GIỮA PHỐ SƯƠNG MÙ DÀY ĐẶC",
+ "rule": "LUẬT: Hải đăng chỉ sáng khi có người lạc lối thật sự cần, tò mò sẽ không thấy đèn",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Linh đứng giữa phố sương mù dày đặc, một ngọn hải đăng khổng lồ bỗng sáng lên ngay giữa ngã tư quen thuộc của thị trấn.",
+   "subtitle": "Linh Đứng Giữa Phố Sương Mù Dày Đặc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Hải đăng chỉ sáng khi có người lạc lối thật sự cần, tò mò sẽ không thấy đèn"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Một buổi tối sương mù bao phủ thị trấn Mười Ba, mọi con đường quen thuộc đều trở nên xa lạ và khó nhận ra.",
+   "subtitle": "Một Buổi Tối Sương Mù Bao Phủ Thị Trấn Mườ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Ông Tư kể luật Roloc: hải đăng giữa phố chỉ sáng khi có người lạc lối thật sự cần, tò mò sẽ không thấy đèn.",
+   "subtitle": "Ông Tư Kể Luật Roloc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "street_day",
+   "narration": "Nam đi mua thuốc cho Mẹ giữa sương mù, cậu lạc đường dù con phố này cậu đã đi hàng trăm lần trước đó rồi.",
+   "subtitle": "Nam Đi Mua Thuốc Cho Mẹ Giữa Sương Mù",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s05",
+   "env": "market",
+   "narration": "Linh ở nhà lo lắng chờ anh, cô quyết định cầm đèn pin ra phố tìm Nam dù sương mù dày đặc nguy hiểm vô cùng.",
+   "subtitle": "Linh Ở Nhà Lo Lắng Chờ Anh",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Mẹ muốn đi cùng Linh, nhưng Ông Tư bảo bà ở nhà giữ cửa mở, ánh đèn nhà sẽ là dấu hiệu cho hai con.",
+   "subtitle": "Mẹ Muốn Đi Cùng Linh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "forest",
+   "narration": "Giữa ngã tư, Linh bỗng thấy một ngọn hải đăng cao lớn hiện ra, ánh đèn quay vòng chiếu xuyên qua màn sương dày đặc.",
+   "subtitle": "Giữa Ngã Tư",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s08",
+   "env": "living_room",
+   "narration": "Ánh đèn hải đăng chỉ về một con hẻm nhỏ, nơi Nam đang đứng co ro vì lạnh và không biết đường về nhà mình.",
+   "subtitle": "Ánh Đèn Hải Đăng Chỉ Về Một Con Hẻm Nhỏ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "hallway",
+   "narration": "Linh chạy đến ôm chầm lấy anh, Nam mừng rỡ vì cuối cùng cũng có người tìm thấy mình giữa màn sương mù lạnh lẽo này.",
+   "subtitle": "Linh Chạy Đến Ôm Chầm Lấy Anh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "house_front",
+   "narration": "Ông Tư xuất hiện phía sau hai anh em, ông đã lặng lẽ đi theo Linh từ nhà để bảo vệ cô bé an toàn.",
+   "subtitle": "Ông Tư Xuất Hiện Phía Sau Hai Anh Em",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "Ngọn hải đăng chiếu sáng con đường về nhà, từng viên đá lát đường phát sáng dẫn lối cho cả ba người đi an toàn.",
+   "subtitle": "Ngọn Hải Đăng Chiếu Sáng Con Đường Về Nhà",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "house_front",
+   "narration": "Mẹ đứng trước cửa nhà vẫy tay, ánh đèn ấm áp từ căn bếp hòa cùng ánh hải đăng tạo thành con đường sáng rực.",
+   "subtitle": "Mẹ Đứng Trước Cửa Nhà Vẫy Tay",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "bedroom",
+   "narration": "Khi cả nhà vào đến sân an toàn, ngọn hải đăng mờ dần rồi biến mất, như chưa từng tồn tại giữa ngã tư phố.",
+   "subtitle": "Khi Cả Nhà Vào Đến Sân An Toàn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "street_day",
+   "narration": "Ông Tư bảo hải đăng không chỉ dẫn đường trên phố, nó còn xuất hiện khi con người lạc lối trong chính lòng mình nữa.",
+   "subtitle": "Ông Tư Bảo Hải Đăng Không Chỉ Dẫn Đường Tr",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Linh nhớ lại những lúc mình buồn bã không biết chia sẻ cùng ai, cô ước giá như lúc đó cũng có ánh đèn dẫn lối.",
+   "subtitle": "Linh Nhớ Lại Những Lúc Mình Buồn Bã Không",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "house_front",
+   "narration": "Mẹ ôm hai con vào lòng, bảo gia đình chính là ngọn hải đăng của nhau, luôn sáng khi ai đó cần nhất trong đời.",
+   "subtitle": "Mẹ Ôm Hai Con Vào Lòng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "clock_tower",
+   "narration": "Nam hứa từ nay đi đâu cũng mang theo đèn pin và nói rõ với Mẹ, để cả nhà không phải lo lắng tìm kiếm nữa.",
+   "subtitle": "Nam Hứa Từ Nay Đi Đâu Cũng Mang Theo Đèn P",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Đêm đó cả nhà ăn cháo nóng bên nhau, ngoài cửa sổ sương mù vẫn dày, nhưng trong nhà ấm áp và sáng đèn rực rỡ.",
+   "subtitle": "Đêm Đó Cả Nhà Ăn Cháo Nóng Bên Nhau",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Sáng hôm sau trời trong xanh trở lại, ngã tư phố bình thường như mọi ngày, không còn dấu vết hải đăng nào nữa cả.",
+   "subtitle": "Sáng Hôm Sau Trời Trong Xanh Trở Lại",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Ai là ngọn hải đăng trong cuộc đời bạn, luôn dẫn lối khi bạn lạc hướng? Bình luận tên người ấy để cảm ơn nhé!",
+   "subtitle": "Ai Là Ngọn Hải Đăng Trong Cuộc Đời Bạn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

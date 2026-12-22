@@ -1,0 +1,747 @@
+{
+ "id": "021",
+ "slug": "021_goi-ten-la-quen",
+ "title": "Gọi tên là quên",
+ "hook": "ĐỪNG GỌI TÊN TỚ NỮA! CẬU VỪA LÀM TỚ QUÊN LẦN ĐẦU MÌNH GẶP NHAU!",
+ "rule": "LUẬT: GỌI TÊN THẬT LÀ QUÊN MỘT KÝ ỨC",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "street_day",
+   "narration": "Linh bịt miệng Nam, mắt đỏ hoe: “Đừng gọi tên tớ nữa! Cậu vừa làm tớ quên mất lần đầu tiên hai đứa mình gặp nhau rồi!”",
+   "subtitle": "Đừng gọi tên tớ nữa!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "ruleCard": "LUẬT: GỌI TÊN THẬT LÀ QUÊN MỘT KÝ ỨC"
+  },
+  {
+   "id": "s02",
+   "env": "school_hall",
+   "narration": "Ông Tư giải thích: ở Mười Ba, mỗi lần gọi tên thật của ai, người đó sẽ quên một ký ức về chính người vừa gọi.",
+   "subtitle": "Gọi tên thật là quên một ký ức",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 2.7,
+     "z": -2.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s03",
+   "env": "classroom",
+   "narration": "Sáng nay Nam lỡ miệng gọi “Linh ơi” giữa lớp, Linh ngơ ngác hỏi: “Ủa, sao tớ lại ngồi cạnh cậu vậy?”",
+   "subtitle": "Ủa, sao tớ ngồi cạnh cậu?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "turn",
+     "toRy": 2.6,
+     "at": 0.3,
+     "span": 0.45
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s04",
+   "env": "school_hall",
+   "narration": "Tên bắt nạt giật vở của Nam, cười khẩy. Nam bình tĩnh gọi đúng tên thật của hắn, rõ ràng từng chữ một.",
+   "subtitle": "Nam gọi đúng tên thật của hắn",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "point",
+     "job": "student",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 8
+   }
+  },
+  {
+   "id": "s05",
+   "env": "school_hall",
+   "narration": "Hắn đứng hình, quên sạch mật khẩu điện thoại, rồi gãi đầu hỏi: “Ủa, sao tao lại cầm vở của mày vậy?”",
+   "subtitle": "Hắn quên sạch mật khẩu!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "freeze",
+     "job": "student"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 8
+   }
+  },
+  {
+   "id": "s06",
+   "env": "classroom",
+   "narration": "Trước giờ kiểm tra, Nam gọi tên hắn lần nữa. Hắn quên hết công thức, ngồi cắn bút nhìn đề như nhìn chữ tượng hình.",
+   "subtitle": "Hắn quên hết công thức!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "sit",
+     "job": "student"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s07",
+   "env": "market",
+   "narration": "Ra chợ, Nam gọi tên ông Tư để ông quên chuyện cậu ngã úp mặt vào sạp rau hôm qua. Ông quên thật!",
+   "subtitle": "Ông Tư quên chuyện ngã sạp rau!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 2.7,
+     "z": -2.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle",
+     "job": "vendor"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 8
+   }
+  },
+  {
+   "id": "s08",
+   "env": "street_day",
+   "narration": "Linh kéo tay Nam, nghiêm giọng: “Đừng đùa với ký ức của người khác. Có thứ mất rồi không lấy lại được đâu.”",
+   "subtitle": "Đừng đùa với ký ức của người khác",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "house_front",
+   "narration": "Chiều đó Nam đứng xa gọi to tên Linh để trêu. Linh quay lại, quên mất hôm nay là sinh nhật của Nam.",
+   "subtitle": "Linh quên sinh nhật Nam...",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "turn",
+     "toRy": 2.6,
+     "at": 0.3,
+     "span": 0.45
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "living_room",
+   "narration": "Nam đưa món quà Linh từng tặng, cô cầm lên ngắm nghía: “Cái này đẹp ghê, ai tặng cậu vậy?” Tim Nam thắt lại.",
+   "subtitle": "Ai tặng cậu vậy?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s11",
+   "env": "street_sunset",
+   "narration": "Nam hoảng quá, cứ gọi tên Linh để giải thích. Mỗi tiếng gọi, một kỷ niệm đẹp nữa lại lặng lẽ biến mất khỏi mắt cô.",
+   "subtitle": "Mỗi tiếng gọi, một kỷ niệm mất đi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "back_away",
+     "at": 0.3,
+     "span": 0.5,
+     "dist": 1.6
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "KỶ NIỆM: 12",
+    "priceX": 2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     2.3,
+     1.75,
+     -2.2
+    ],
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "KỶ NIỆM: 12"
+     },
+     {
+      "at_frac": 0.45,
+      "text": "KỶ NIỆM: 8"
+     },
+     {
+      "at_frac": 0.8,
+      "text": "KỶ NIỆM: 3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "env": "street_sunset",
+   "narration": "Linh quên buổi hẹn đầu, quên lời hứa dưới gốc phượng, quên cả lý do vì sao cô luôn chờ Nam tan học.",
+   "subtitle": "Linh quên cả lời hứa...",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s13",
+   "env": "bedroom",
+   "narration": "Đêm đó Nam viết hết kỷ niệm vào sổ, đọc cho Linh nghe. Cô nghe chăm chú, như nghe chuyện của người xa lạ.",
+   "subtitle": "Như nghe chuyện người xa lạ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s14",
+   "env": "house_front",
+   "narration": "Ông Tư thở dài: “Luật này ác lắm cháu à. Nó không lấy ký ức yếu nhất, nó lấy ký ức mạnh nhất trước.”",
+   "subtitle": "Luật lấy ký ức mạnh nhất trước",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "house_front",
+   "narration": "“Linh quên cháu đầu tiên, vì với con bé, cháu là người quan trọng nhất.” Nam nghe xong, nước mắt rơi không kịp lau.",
+   "subtitle": "Vì cháu quan trọng nhất...",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "tremble"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s16",
+   "env": "street_day",
+   "narration": "Trời đổ mưa. Linh như người lạ vẫn chìa chiếc ô quen về phía Nam, theo thói quen mà chính cô cũng không hiểu.",
+   "subtitle": "Người lạ vẫn đưa ô quen",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "rain",
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "street_day",
+   "narration": "Nam run run cười: “Vậy mình làm quen lại từ đầu nhé. Tớ là Nam, người sẽ không bao giờ gọi tên cậu nữa.”",
+   "subtitle": "Mình làm quen lại từ đầu nhé",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "weather": "rain"
+   }
+  },
+  {
+   "id": "s18",
+   "env": "street_day",
+   "narration": "Linh nghiêng đầu nhìn cậu thật lâu: “Cậu là ai vậy? Sao cậu biết tớ sợ mưa, còn biết cả chiếc ô này nữa?”",
+   "subtitle": "Cậu là ai mà biết tớ sợ mưa?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "rain"
+   }
+  },
+  {
+   "id": "s19",
+   "env": "street_sunset",
+   "narration": "Nam cười buồn: “Tớ là người sẽ học lại mọi thứ về cậu, từ đầu, chậm rãi, và không đánh mất lần nào nữa.”",
+   "subtitle": "Tớ sẽ học lại mọi thứ về cậu",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s20",
+   "env": "street_dawn",
+   "narration": "Nếu gọi tên người mình thương làm họ quên mình, bạn có dám gọi không? Ở Mười Ba, không có gì miễn phí đâu.",
+   "subtitle": "Bạn có dám gọi không?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  }
+ ]
+}

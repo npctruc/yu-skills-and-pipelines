@@ -1,0 +1,854 @@
+{
+ "id": "289",
+ "slug": "289_gieng-lang-giu-moi-loi-hua",
+ "title": "Giếng Làng Giữ Mọi Lời Hứa",
+ "hook": "NAM HỨA VỚI LINH SẼ DẠY EM ĐI XE ĐẠP",
+ "rule": "LUẬT: Giếng giữ mọi lời hứa, hứa mà không làm nước giếng sẽ cạn, giữ lời nước sẽ đầy",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Nam hứa với Linh sẽ dạy em đi xe đạp, nhưng mải chơi quên mất, sáng hôm sau giếng làng cạn khô khiến cả làng lo lắng vô.",
+   "subtitle": "Nam Hứa Với Linh Sẽ Dạy Em Đi Xe Đạp",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Giếng giữ mọi lời hứa, hứa mà không làm nước giếng sẽ cạn, giữ lời nước sẽ đầy"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Đầu làng có một chiếc giếng cổ trong veo, người già kể giếng này giữ mọi lời hứa của dân làng từ bao đời nay chưa từng sai.",
+   "subtitle": "Đầu Làng Có Một Chiếc Giếng Cổ Trong Veo",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Ông Tư giải thích luật Roloc: giếng giữ mọi lời hứa, hứa mà không làm nước giếng sẽ cạn, giữ lời nước sẽ đầy tràn quanh năm suốt.",
+   "subtitle": "Ông Tư Giải Thích Luật Roloc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "street_day",
+   "narration": "Linh hứa với Mẹ sẽ học bài chăm chỉ, cô giữ lời học thật tốt, nước giếng dâng cao thêm một chút trong veo mát lạnh thật kỳ.",
+   "subtitle": "Linh Hứa Với Mẹ Sẽ Học Bài Chăm Chỉ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s05",
+   "env": "market",
+   "narration": "Mẹ hứa với bà cụ hàng xóm sẽ mang thuốc sang, bà giữ lời đúng hẹn, nước giếng lại dâng cao, dân làng vui mừng khôn xiết cảm.",
+   "subtitle": "Mẹ Hứa Với Bà Cụ Hàng Xóm Sẽ Mang Thuốc Sa",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Nam nhớ ra lời hứa dạy Linh đi xe đạp, cậu vội dắt xe ra sân dạy em cả buổi chiều, Linh đi được vòng đầu tiên cười.",
+   "subtitle": "Nam Nhớ Ra Lời Hứa Dạy Linh Đi Xe Đạp",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "forest",
+   "narration": "Nước giếng dâng lên rõ rệt sau khi Nam giữ lời, dân làng reo hò, Ông Tư gật đầu hài lòng nhìn hai cháu của mình trưởng thành.",
+   "subtitle": "Nước Giếng Dâng Lên Rõ Rệt Sau Khi Nam Giữ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s08",
+   "env": "living_room",
+   "narration": "Một chú hàng xóm hứa sửa mái nhà cho cụ già nhưng quên mất, nước giếng lại cạn đi một ít, chú xấu hổ vội vàng đến sửa.",
+   "subtitle": "Một Chú Hàng Xóm Hứa Sửa Mái Nhà Cho Cụ Gi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "hallway",
+   "narration": "Cả làng bắt đầu nhắc nhau giữ lời hứa, ai hứa gì cũng ghi vào sổ tay, giếng nước đầy dần lên trong veo như gương soi bầu.",
+   "subtitle": "Cả Làng Bắt Đầu Nhắc Nhau Giữ Lời Hứa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "house_front",
+   "narration": "Linh hứa sẽ trồng cây bên giếng, cô trồng một cây phượng nhỏ, tưới nước mỗi ngày, cây lớn nhanh xanh tốt che mát cho cả giếng làng.",
+   "subtitle": "Linh Hứa Sẽ Trồng Cây Bên Giếng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "Nam hứa giúp Ông Tư sửa hàng rào, cậu làm thật chăm chỉ cả cuối tuần, hàng rào chắc chắn đẹp đẽ, Ông Tư khen cậu đã lớn.",
+   "subtitle": "Nam Hứa Giúp Ông Tư Sửa Hàng Rào",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "house_front",
+   "narration": "Mẹ hứa nấu cơm mời cả làng khi giếng đầy nước trở lại, bà giữ lời nấu bữa cơm lớn, cả làng quây quần ăn uống vui vẻ.",
+   "subtitle": "Mẹ Hứa Nấu Cơm Mời Cả Làng Khi Giếng Đầy N",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "bedroom",
+   "narration": "Ông Tư kể chuyện giếng làng ngày xưa, khi dân làng giữ lời với nhau, giếng không bao giờ cạn, mùa khô cũng đủ nước cho cả làng.",
+   "subtitle": "Ông Tư Kể Chuyện Giếng Làng Ngày Xưa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "street_day",
+   "narration": "Cả làng quyết định lập sổ lời hứa chung đặt bên giếng, ai hứa gì ghi vào đó, giữ lời rồi gạch đi, như một trò chơi vui.",
+   "subtitle": "Cả Làng Quyết Định Lập Sổ Lời Hứa Chung Đặ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Trẻ con trong làng thi nhau giữ lời hứa nhỏ, hứa học bài, hứa giúp mẹ, hứa không nói dối, giếng nước đầy tràn lấp lánh dưới ánh.",
+   "subtitle": "Trẻ Con Trong Làng Thi Nhau Giữ Lời Hứa Nh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "house_front",
+   "narration": "Một mùa khô kéo đến, giếng làng vẫn đầy nước nhờ dân làng giữ lời với nhau, các làng bên sang xin nước, dân làng chia sẻ nhiệt.",
+   "subtitle": "Một Mùa Khô Kéo Đến",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "clock_tower",
+   "narration": "Nam và Linh trở thành người giữ sổ lời hứa của làng, hai anh em cẩn thận ghi chép, nhắc mọi người giữ lời đúng hẹn mỗi ngày.",
+   "subtitle": "Nam Và Linh Trở Thành Người Giữ Sổ Lời Hứa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Mẹ tự hào nhìn hai con trưởng thành, bà biết bài học giữ lời hứa sẽ theo chúng suốt đời, làm nên uy tín và tình cảm của.",
+   "subtitle": "Mẹ Tự Hào Nhìn Hai Con Trưởng Thành",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Hoàng hôn buông xuống giếng làng, nước giếng phản chiếu bầu trời đỏ rực, cả gia đình ngồi bên giếng uống nước mát, lòng bình yên hạnh phúc.",
+   "subtitle": "Hoàng Hôn Buông Xuống Giếng Làng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Lời hứa nào bạn quyết tâm giữ bằng được trong năm nay? Bình luận lời hứa của bạn cho mọi người cùng chứng kiến và động viên nhé!",
+   "subtitle": "Lời Hứa Nào Bạn Quyết Tâm Giữ Bằng Được Tr",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

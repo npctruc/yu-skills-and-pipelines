@@ -1,0 +1,854 @@
+{
+ "id": "308",
+ "slug": "308_chiec-den-khong-chieu-duoc-vat-tron",
+ "title": "Chiếc Đèn Không Chiếu Được Vật Tròn",
+ "hook": "NAM CẦM ĐÈN PIN SOI QUẢ BÓNG TRONG GÓC PHÒ",
+ "rule": "LUẬT: Đèn không chiếu sáng được vật tròn khi người cầm đèn còn giấu điều gì, nói thật ra ánh sáng sẽ chiếu rõ mọi vật tròn xung quanh",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Nam cầm đèn pin soi quả bóng trong góc phòng tối, ánh đèn xuyên qua quả bóng như không có gì, Linh và Mẹ sững sờ nhìn cảnh tượng kỳ.",
+   "subtitle": "Nam Cầm Đèn Pin Soi Quả Bóng Trong Góc Phò",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Đèn không chiếu sáng được vật tròn khi người cầm đèn còn giấu điều gì, nói thật ra á"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Tối nay nhà Nam Linh mất điện, Nam cầm đèn pin đi tìm đồ, nhưng mọi vật tròn như bóng chén đĩa đều không được đèn chiếu sáng, tối đen.",
+   "subtitle": "Tối Nay Nhà Nam Linh Mất Điện",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Ông Tư giải thích luật Roloc: đèn không chiếu được vật tròn khi người cầm còn giấu điều gì, nói thật ra ánh sáng sẽ chiếu rõ mọi vật tròn.",
+   "subtitle": "Ông Tư Giải Thích Luật Roloc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "street_day",
+   "narration": "Nam giật mình nhớ mình giấu bài kiểm tra điểm kém trong cặp, cậu thú nhận với Mẹ thật lòng, đèn pin lập tức chiếu rõ quả bóng tròn trong.",
+   "subtitle": "Nam Giật Mình Nhớ Mình Giấu Bài Kiểm Tra Đ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s05",
+   "env": "market",
+   "narration": "Mẹ không mắng Nam, bà bảo nói thật là tốt, điểm kém còn cố gắng được, giấu giếm mới làm lòng nặng và đèn không chiếu sáng được đường đi.",
+   "subtitle": "Mẹ Không Mắng Nam",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Linh cầm đèn soi chiếc đĩa tròn, đĩa sáng rõ mồn một vì Linh không giấu điều gì, cô bé cười bảo em luôn nói thật với cả nhà mình.",
+   "subtitle": "Linh Cầm Đèn Soi Chiếc Đĩa Tròn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "forest",
+   "narration": "Ông Tư nhắc luật lần hai: điều giấu giếm làm mờ mắt người ta, nói thật ra mọi thứ sáng rõ, đường đi phía trước cũng dễ dàng hơn rất.",
+   "subtitle": "Ông Tư Nhắc Luật Lần Hai",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s08",
+   "env": "living_room",
+   "narration": "Hàng xóm nghe chuyện chiếc đèn vật tròn, ai cầm đèn không soi được đồ tròn đều thú nhận điều mình giấu, xóm nhỏ hôm ấy đầy những lời nói.",
+   "subtitle": "Hàng Xóm Nghe Chuyện Chiếc Đèn Vật Tròn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "hallway",
+   "narration": "Một cậu bé thú nhận làm vỡ bình hoa của mẹ, đèn pin chiếu rõ chiếc chén tròn trên bàn, mẹ cậu tha thứ vì con đã dám nói thật.",
+   "subtitle": "Một Cậu Bé Thú Nhận Làm Vỡ Bình Hoa Của Mẹ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "house_front",
+   "narration": "Một người bán hàng thú nhận từng cân thiếu cho khách, đèn chiếu rõ đồng xu tròn trong tay ông, ông hứa từ nay buôn bán trung thực với mọi.",
+   "subtitle": "Một Người Bán Hàng Thú Nhận Từng Cân Thiếu",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "Nam hứa từ nay có chuyện gì cũng nói thật với Mẹ và Linh, cậu thấy lòng nhẹ nhõm, đèn pin trong tay sáng rõ mọi ngóc ngách trong căn.",
+   "subtitle": "Nam Hứa Từ Nay Có Chuyện Gì Cũng Nói Thật",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "house_front",
+   "narration": "Điện có lại cả nhà sáng trưng, Mẹ nấu bữa tối ngon đãi cả nhà mừng Nam dám nói thật, bữa cơm ấm áp tiếng cười và sự tha thứ.",
+   "subtitle": "Điện Có Lại Cả Nhà Sáng Trưng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "bedroom",
+   "narration": "Linh vẽ bức tranh chiếc đèn chiếu quả bóng tròn tặng anh trai, bức tranh nhắc Nam bài học nói thật quý giá mỗi khi nhìn thấy trong phòng học.",
+   "subtitle": "Linh Vẽ Bức Tranh Chiếc Đèn Chiếu Quả Bóng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "street_day",
+   "narration": "Từ đó thị trấn Mười Ba ai cũng tập nói thật, chiếc đèn vật tròn thành câu chuyện nhắc nhở mọi người sống trung thực với gia đình và hàng.",
+   "subtitle": "Từ Đó Thị Trấn Mười Ba Ai Cũng Tập Nói Thậ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Ông Tư ghi luật chiếc đèn vào sổ, dặn hai cháu nói thật lòng sáng đường rõ, giấu giếm chỉ làm mình lạc lối trong bóng tối của chính mình.",
+   "subtitle": "Ông Tư Ghi Luật Chiếc Đèn Vào Sổ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "house_front",
+   "narration": "Mẹ đặt chiếc đèn pin ở nơi dễ thấy trong nhà, mỗi lần mất điện cả nhà lại nhớ bài học nói thật, không ai còn giấu điều gì với.",
+   "subtitle": "Mẹ Đặt Chiếc Đèn Pin Ở Nơi Dễ Thấy Trong N",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "clock_tower",
+   "narration": "Nam học bài chăm chỉ hơn sau lần điểm kém, cậu khoe Mẹ điểm tốt mới, cả nhà vui mừng, ánh đèn học bài của cậu sáng rõ ấm áp.",
+   "subtitle": "Nam Học Bài Chăm Chỉ Hơn Sau Lần Điểm Kém",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Linh kể chuyện chiếc đèn cho bạn bè ở trường, các bạn học bài học nói thật, lớp học của Linh trở nên trung thực đoàn kết hơn trước rất.",
+   "subtitle": "Linh Kể Chuyện Chiếc Đèn Cho Bạn Bè Ở Trườ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Hàng xóm mang đèn pin đến nhà Nam Linh thử soi vật tròn, ai nói thật đèn đều sáng rõ, tiếng cười và lời thú nhận vang khắp xóm nhỏ.",
+   "subtitle": "Hàng Xóm Mang Đèn Pin Đến Nhà Nam Linh Thử",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Điều gì bạn đang giấu mà muốn nói thật ra hôm nay vậy? Bình luận chia sẻ, biết đâu nói ra lòng sẽ sáng rõ như đèn Roloc chiếu vật.",
+   "subtitle": "Điều Gì Bạn Đang Giấu Mà Muốn Nói Thật Ra",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

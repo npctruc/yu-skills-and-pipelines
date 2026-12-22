@@ -1,0 +1,854 @@
+{
+ "id": "304",
+ "slug": "304_soi-day-khong-chiu-duoc-that-nut",
+ "title": "Sợi Dây Không Chịu Được Thắt Nút",
+ "hook": "NAM THẮT DÂY GIÀY THẬT CHẶT ĐI HỌC",
+ "rule": "LUẬT: Sợi dây tự tháo mọi nút thắt trong nhà, chỉ nút thắt bằng lời hứa giữ lời mới bền chặt không bao giờ tự tháo ra được",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Nam thắt dây giày thật chặt đi học, vừa bước ra cửa dây đã tự tháo tung, Linh cũng vậy, hai anh em ngã dúi dụi trước sân nhà buổi.",
+   "subtitle": "Nam Thắt Dây Giày Thật Chặt Đi Học",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Sợi dây tự tháo mọi nút thắt trong nhà, chỉ nút thắt bằng lời hứa giữ lời mới bền ch"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Sáng nay mọi sợi dây trong nhà Nam Linh đều tự tháo nút, dây giày dây buộc tóc dây gói hàng, không nút thắt nào chịu yên được quá một.",
+   "subtitle": "Sáng Nay Mọi Sợi Dây Trong Nhà Nam Linh Đề",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Ông Tư giải thích luật Roloc: sợi dây tự tháo mọi nút thắt, chỉ nút thắt bằng lời hứa giữ lời mới bền chặt không bao giờ tự tháo ra.",
+   "subtitle": "Ông Tư Giải Thích Luật Roloc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "street_day",
+   "narration": "Linh thắt dây buộc tóc và hứa sẽ chăm chỉ học bài, nút thắt nằm yên cả ngày, cô bé ngạc nhiên sờ mãi chiếc nơ xinh trên đầu mình.",
+   "subtitle": "Linh Thắt Dây Buộc Tóc Và Hứa Sẽ Chăm Chỉ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s05",
+   "env": "market",
+   "narration": "Nam thắt dây giày hứa sẽ không đi học muộn nữa, dây giày yên ổn suốt buổi sáng, cậu đến trường đúng giờ lần đầu tiên sau nhiều tuần liền.",
+   "subtitle": "Nam Thắt Dây Giày Hứa Sẽ Không Đi Học Muộn",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Mẹ thắt dây gói bánh hứa sẽ gửi cho bà ngoại, nút thắt bền chặt, gói bánh đến tay bà nguyên vẹn thơm ngon làm bà vui mừng khôn xiết.",
+   "subtitle": "Mẹ Thắt Dây Gói Bánh Hứa Sẽ Gửi Cho Bà Ngo",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "forest",
+   "narration": "Ông Tư nhắc luật lần hai: nút thắt vật chất dễ tháo, nút thắt lời hứa mới bền, hứa mà không giữ lời thì dây sẽ tự tháo nhắc nhở.",
+   "subtitle": "Ông Tư Nhắc Luật Lần Hai",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s08",
+   "env": "living_room",
+   "narration": "Nam hứa với Linh sẽ phụ em làm bài tập tối nay, cậu thắt nút dây đeo tay, tối đến cậu giữ lời thật, nút thắt vẫn bền chặt đẹp.",
+   "subtitle": "Nam Hứa Với Linh Sẽ Phụ Em Làm Bài Tập Tối",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "hallway",
+   "narration": "Hàng xóm nghe chuyện sợi dây lời hứa, ai cũng thắt dây kèm lời hứa tốt đẹp, thị trấn Mười Ba hôm ấy đầy những lời hứa được giữ trọn.",
+   "subtitle": "Hàng Xóm Nghe Chuyện Sợi Dây Lời Hứa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "house_front",
+   "narration": "Một cậu bé hứa với mẹ sẽ không nghịch điện thoại khi ăn cơm, dây đeo tay của cậu bền chặt, mẹ cậu vui mừng ôm con vào lòng thật.",
+   "subtitle": "Một Cậu Bé Hứa Với Mẹ Sẽ Không Nghịch Điện",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "Một người bán hàng hứa bán đúng giá không gian dối, dây buộc sạp hàng của ông bền chặt, khách hàng tin tưởng mua đông nghịt cả buổi chợ hôm.",
+   "subtitle": "Một Người Bán Hàng Hứa Bán Đúng Giá Không",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "house_front",
+   "narration": "Nam từng hứa nhiều điều rồi quên mất, hôm nay cậu viết hết lời hứa vào sổ, thắt dây đeo tay nhắc mình giữ lời với mọi người xung quanh.",
+   "subtitle": "Nam Từng Hứa Nhiều Điều Rồi Quên Mất",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "bedroom",
+   "narration": "Linh hứa sẽ tưới cây mỗi sáng, dây buộc tóc của cô bền chặt nhiều ngày, cây trong vườn xanh tốt nở hoa rực rỡ dưới nắng sớm mai trong.",
+   "subtitle": "Linh Hứa Sẽ Tưới Cây Mỗi Sáng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "street_day",
+   "narration": "Chiều xuống cả nhà kiểm tra nút thắt lời hứa của nhau, ai cũng giữ lời trọn vẹn, tiếng cười vang khắp căn nhà nhỏ ấm áp của gia đình.",
+   "subtitle": "Chiều Xuống Cả Nhà Kiểm Tra Nút Thắt Lời H",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Mẹ nói lời hứa là sợi dây nối lòng tin giữa người với người, giữ lời là giữ tình thương, phá lời là tự tay cắt đứt sợi dây quý.",
+   "subtitle": "Mẹ Nói Lời Hứa Là Sợi Dây Nối Lòng Tin Giữ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "house_front",
+   "narration": "Ông Tư thắt nút dây hứa sẽ kể chuyện cho hai cháu mỗi tối, ông giữ lời đều đặn, hai anh em mê mẩn những câu chuyện xưa của ông.",
+   "subtitle": "Ông Tư Thắt Nút Dây Hứa Sẽ Kể Chuyện Cho H",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "clock_tower",
+   "narration": "Từ đó thị trấn Mười Ba nổi tiếng là nơi lời hứa luôn được giữ, trẻ con đeo dây lời hứa nhiều màu sắc rực rỡ khắp các con phố.",
+   "subtitle": "Từ Đó Thị Trấn Mười Ba Nổi Tiếng Là Nơi Lờ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Ông Tư ghi luật sợi dây vào sổ, dặn hai cháu hứa ít thôi nhưng giữ lời trọn vẹn, đừng hứa nhiều rồi quên mất làm mất lòng tin của.",
+   "subtitle": "Ông Tư Ghi Luật Sợi Dây Vào Sổ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Linh làm dây đeo tay lời hứa tặng cả nhà, mỗi người một màu khác nhau, cả nhà đeo vào hứa yêu thương nhau mãi mãi không bao giờ thay.",
+   "subtitle": "Linh Làm Dây Đeo Tay Lời Hứa Tặng Cả Nhà",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Lời hứa nào bạn muốn giữ trọn vẹn nhất trong năm nay? Bình luận lời hứa của bạn để sợi dây Roloc giữ chặt giúp bạn nhé mọi người ơi!",
+   "subtitle": "Lời Hứa Nào Bạn Muốn Giữ Trọn Vẹn Nhất Tro",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

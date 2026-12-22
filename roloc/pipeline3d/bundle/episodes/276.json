@@ -1,0 +1,854 @@
+{
+ "id": "276",
+ "slug": "276_mon-qua-khong-trong-luong",
+ "title": "Món Quà Không Trọng Lượng",
+ "hook": "LINH ÔM HỘP QUÀ SINH NHẬT TẶNG MẸ",
+ "rule": "LUẬT: Quà tặng bằng cả tấm lòng sẽ nhẹ như lông, tặng vì nghĩa vụ sẽ nặng như đá",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Linh ôm hộp quà sinh nhật tặng Mẹ, hộp quà nhẹ bẫng bay lên khỏi tay cô như một quả bóng bay đầy màu sắc rực rỡ.",
+   "subtitle": "Linh Ôm Hộp Quà Sinh Nhật Tặng Mẹ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Quà tặng bằng cả tấm lòng sẽ nhẹ như lông, tặng vì nghĩa vụ sẽ nặng như đá"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Sắp đến sinh nhật Mẹ, Nam và Linh bí mật chuẩn bị quà, nhưng hộp quà của Nam bỗng nặng trĩu không sao nhấc lên được nữa.",
+   "subtitle": "Sắp Đến Sinh Nhật Mẹ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Ông Tư giải thích luật Roloc: quà tặng bằng cả tấm lòng sẽ nhẹ như lông, tặng vì nghĩa vụ sẽ nặng như đá tảng lớn.",
+   "subtitle": "Ông Tư Giải Thích Luật Roloc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "street_day",
+   "narration": "Nam thừa nhận cậu mua quà cho Mẹ chỉ vì sợ bị trách, không hề nghĩ xem Mẹ thật sự thích điều gì nhất trong đời mình.",
+   "subtitle": "Nam Thừa Nhận Cậu Mua Quà Cho Mẹ Chỉ Vì Sợ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s05",
+   "env": "market",
+   "narration": "Linh tự tay làm thiệp và đan khăn cho Mẹ suốt một tuần, hộp quà của cô nhẹ đến mức gió thổi cũng bay lên cao được.",
+   "subtitle": "Linh Tự Tay Làm Thiệp Và Đan Khăn Cho Mẹ S",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Mẹ không biết chuyện gì đang xảy ra, bà chỉ mong các con khỏe mạnh, đó là món quà lớn nhất đối với bà rồi đấy thôi.",
+   "subtitle": "Mẹ Không Biết Chuyện Gì Đang Xảy Ra",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "forest",
+   "narration": "Nam quyết định làm lại món quà từ đầu, cậu nhớ Mẹ thích hoa nhài và những buổi chiều cả nhà quây quần bên nhau ấm cúng.",
+   "subtitle": "Nam Quyết Định Làm Lại Món Quà Từ Đầu",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s08",
+   "env": "living_room",
+   "narration": "Cậu tự tay trồng một chậu hoa nhài nhỏ, viết thiệp bằng những lời thật lòng nhất mà cậu chưa từng nói với Mẹ trước đây.",
+   "subtitle": "Cậu Tự Tay Trồng Một Chậu Hoa Nhài Nhỏ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "hallway",
+   "narration": "Hộp quà mới của Nam nhẹ dần lên, cuối cùng bay lơ lửng trên tay cậu như một đám mây nhỏ trắng muốt mềm mại đáng yêu.",
+   "subtitle": "Hộp Quà Mới Của Nam Nhẹ Dần Lên",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "house_front",
+   "narration": "Ông Tư cười bảo, món quà nặng hay nhẹ không nằm ở giá tiền, mà nằm ở tấm lòng người tặng gửi gắm vào trong đó.",
+   "subtitle": "Ông Tư Cười Bảo",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "Ngày sinh nhật Mẹ, cả nhà trang trí phòng khách bằng hoa và bóng bay, Mẹ bất ngờ đến rơi nước mắt hạnh phúc vô cùng.",
+   "subtitle": "Ngày Sinh Nhật Mẹ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "house_front",
+   "narration": "Linh tặng khăn đan tay, Mẹ quàng lên cổ ấm áp, hộp quà bay vòng quanh phòng như đang nhảy múa chúc mừng sinh nhật bà vậy.",
+   "subtitle": "Linh Tặng Khăn Đan Tay",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "bedroom",
+   "narration": "Nam tặng chậu hoa nhài và tấm thiệp, Mẹ đọc thiệp khóc cười lẫn lộn, ôm chặt hai con vào lòng đầy yêu thương trìu mến.",
+   "subtitle": "Nam Tặng Chậu Hoa Nhài Và Tấm Thiệp",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "street_day",
+   "narration": "Cả nhà ăn bánh sinh nhật, hát vang bài chúc mừng, những hộp quà nhẹ bẫng bay lơ lửng trên trần nhà như những vì sao nhỏ xinh.",
+   "subtitle": "Cả Nhà Ăn Bánh Sinh Nhật",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Hàng xóm sang chúc mừng sinh nhật Mẹ, ai cũng ngạc nhiên khi thấy quà tặng bay được, nhưng không ai hỏi lý do kỳ lạ ấy.",
+   "subtitle": "Hàng Xóm Sang Chúc Mừng Sinh Nhật Mẹ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "house_front",
+   "narration": "Ông Tư tặng Mẹ một quyển album ảnh gia đình, hộp quà nhẹ như lông vũ vì chứa đầy kỷ niệm yêu thương của bao năm tháng.",
+   "subtitle": "Ông Tư Tặng Mẹ Một Quyển Album Ảnh Gia Đìn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "clock_tower",
+   "narration": "Buổi tối, Mẹ đặt chậu hoa nhài bên cửa sổ, hương hoa thơm ngát khắp phòng, bà mỉm cười hạnh phúc nhìn các con đang ngủ say.",
+   "subtitle": "Buổi Tối",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Nam học được bài học quý giá, từ nay cậu sẽ tặng quà bằng cả tấm lòng, không bao giờ tặng chỉ vì nghĩa vụ nữa đâu.",
+   "subtitle": "Nam Học Được Bài Học Quý Giá",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Những hộp quà nhẹ bẫng cuối cùng đáp xuống nhẹ nhàng, như đã hoàn thành sứ mệnh mang yêu thương đến cho người nhận quà hôm nay.",
+   "subtitle": "Những Hộp Quà Nhẹ Bẫng Cuối Cùng Đáp Xuống",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Món quà ý nghĩa nhất bạn từng tặng ai là gì? Bình luận câu chuyện món quà của bạn cho mọi người cùng chia sẻ nhé!",
+   "subtitle": "Món Quà Ý Nghĩa Nhất Bạn Từng Tặng Ai Là G",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

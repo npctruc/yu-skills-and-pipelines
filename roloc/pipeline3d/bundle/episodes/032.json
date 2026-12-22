@@ -1,0 +1,746 @@
+{
+ "id": "032",
+ "slug": "032_nguoi-khach-den-tu-ngay-mai",
+ "title": "Người Khách Đến Từ Ngày Mai",
+ "hook": "NGƯỜI KHÁCH LÀ CHÍNH MÌNH",
+ "rule": "LUẬT: MỘT LỜI CẢNH BÁO",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "hai Linh đối mặt nhau. Linh ngày mai: Đừng mở cửa vào lúc mười ba giờ! Đồng hồ quay ngược. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Người Khách Là Chính Mình",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {},
+   "ruleCard": "LUẬT: MỘT LỜI CẢNH BÁO"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Linh ngày mai đưa vết sẹo trên tay. Linh: Cậu là ai? Vết sẹo phát sáng. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Vết Sẹo Chưa Xảy Ra",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "kim đồng hồ rơi xuống sàn. Ông Tư: Luật 32: Người của ngày mai chỉ được cảnh báo một lần; mỗi lần hỏi thêm, hôm nay mất một giờ.",
+   "subtitle": "Luật 32: Một Lời Cảnh Báo",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s04",
+   "env": "bedroom",
+   "narration": "Linh khóa mọi cửa sổ. Linh: Mình chỉ khóa cửa là xong. Ổ khóa tự xoay. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Lần Thử 1: Khóa Cửa",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "ánh sáng ngoài cửa sổ tắt phụt. Linh: Sao trời đã tối? Bóng tối tràn vào. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Đã Mất: Một Giờ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s06",
+   "env": "hallway",
+   "narration": "Linh ngày mai tan thành khói. Linh: Ai sẽ gõ cửa? Khói cuộn thành số 13. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Lần Thử 2: Hỏi Thêm",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s07",
+   "env": "hallway",
+   "narration": "đồng hồ nhảy từ 11 giờ sang 12 giờ. Linh: Mình vừa mất thêm một giờ nữa... Tiếng tích tắc dồn dập.",
+   "subtitle": "Đã Mất: Giờ Thứ Hai",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s08",
+   "env": "house_front",
+   "narration": "Ông Tư gõ nhẹ lên cửa từ bên trong. Ông Tư: Ở Ông Tư, không có gì miễn phí. Tiếng gõ vang như chuông.",
+   "subtitle": "Ở Mười Ba, Không Có Gì Miễn Phí",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s09",
+   "env": "living_room",
+   "narration": "Linh khoác áo chạy ra ngoài. Linh: Vậy mình sẽ không ở nhà. Cửa tự đóng sau lưng. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Lần Thử 3: Rời Nhà",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s10",
+   "env": "street_day",
+   "narration": "Linh chạy vòng tròn qua cùng một cửa nhà. Linh: Sao mọi con phố đều dẫn về nhà? Phố lặp lại vô tận.",
+   "subtitle": "Đã Mất: Lối Thoát",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "street_day",
+   "narration": "bà đưa Linh cốc nước. Bà: Cháu chạy đi đâu mà mặt tái thế? Đồng hồ trên tháp nhấp nháy. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "12:59",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "clock_tower",
+   "narration": "Linh nhìn kim phút nhích tới số 12. Linh: Còn một phút nữa... Chuông rung nhẹ. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Mười Ba Giờ Sắp Đến",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s13",
+   "env": "house_front",
+   "narration": "tiếng khóc trẻ con vang sau cửa. Linh: Nếu không mở, ai sẽ bị nhốt bên ngoài? Hơi lạnh luồn qua khe cửa.",
+   "subtitle": "Tiếng Khóc Sau Cửa",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s14",
+   "env": "house_front",
+   "narration": "bàn tay nhỏ áp lên kính cửa. Bé gái: Chị ơi, cho em vào với. Kính đóng băng hình bàn tay. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Đừng Mở Cửa?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle",
+     "job": "student"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Linh nắm tay nắm cửa, tay run. Linh: Ngày mai mình hối hận vì đã không mở. Vết sẹo tương lai hiện trên tay.",
+   "subtitle": "Lời Cảnh Báo Có Thể Là Cái Bẫy",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s16",
+   "env": "house_front",
+   "narration": "bé gái mờ dần trong sương. Bé gái: Em lạnh lắm. Sương nuốt dần bóng bé. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Một Phút Cuối",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle",
+     "job": "student"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s17",
+   "env": "house_front",
+   "narration": "đồng hồ điểm mười ba tiếng. Ông Tư: Mở cửa, cháu nhận vết sẹo. Không mở, bé biến mất. Chuông vang vỡ kính.",
+   "subtitle": "Cao Trào: Chọn Ai?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "banSao",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Linh mở cửa, kéo bé vào, kính vỡ cắt tay Linh. Linh: Vào đi em! Ánh sáng trắng bùng lên. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Linh Đã Mở Cửa",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle",
+     "job": "student"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "bé tan thành cánh hoa, vết sẹo ở lại. Bé gái: Cảm ơn chị của ngày mai. Cánh hoa bay quanh phòng.",
+   "subtitle": "Vết Sẹo Là Lời Cảm Ơn",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle",
+     "job": "student"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Linh nhìn vết sẹo rồi mỉm cười. Linh: Nếu người ngày mai cảnh báo bạn, bạn có nghe theo không? Đồng hồ trở lại bình thường.",
+   "subtitle": "Comment: Nghe Hay Mở Cửa?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><title>GPU_CHECK</title>
+<body style="font:700 28px system-ui;background:#111;color:#fff">
+<div id="gpu">checking...</div>
+<script>
+try {
+  const c = document.createElement('canvas');
+  const gl = c.getContext('webgl2') || c.getContext('webgl');
+  const e = gl.getExtension('WEBGL_debug_renderer_info');
+  const r = e ? gl.getParameter(e.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER);
+  document.getElementById('gpu').textContent = 'GPU_RENDERER: ' + r;
+  document.title = 'GPU_DONE';
+} catch (err) {
+  document.getElementById('gpu').textContent = 'GPU_ERROR: ' + err.message;
+  document.title = 'GPU_ERROR';
+}
+</script>

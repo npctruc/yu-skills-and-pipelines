@@ -1,0 +1,732 @@
+{
+ "id": "057",
+ "slug": "057_mon-do-khong-co-gia",
+ "title": "Món Đồ Không Có Giá",
+ "hook": "MÓN ĐỒ KHÔNG CÓ GIÁ.",
+ "rule": "LUẬT: Trong siêu thị Roloc, món đồ không có tem giá sẽ đổi lấy một ký ức tuổ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "supermarket",
+   "narration": "Nhân viên: “Chị ơi, món này không bán bằng tiền. Vy cầm chiếc hộp nhạc không có tem giá. Tiếng hộp nhạc vang lên.",
+   "subtitle": "Món Đồ Không Có Giá.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "ruleCard": "LUẬT: Trong siêu thị Roloc, món đồ không có tem giá sẽ đổi lấy một ký ức tuổ"
+  },
+  {
+   "id": "s02",
+   "env": "supermarket",
+   "narration": "Vy: “Hộp nhạc này giống của bà ngoại tặng mình. Vy mở hộp, bên trong có vũ công xoay tròn. Ánh sáng lấp lánh.",
+   "subtitle": "Kỷ Vật Tuổi Thơ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s03",
+   "env": "supermarket",
+   "narration": "Nhân viên: “Đồ không giá đổi bằng một ký ức. Không trả, chị sẽ quên người tặng món đầu tiên. Bảng giá xung quanh tự thay đổi.",
+   "subtitle": "Luật: Đổi Ký Ức Lấy Kỷ Vật.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s04",
+   "env": "supermarket",
+   "narration": "Vy: “Mình chỉ cần quên một buổi chiều buồn thôi. Vy ôm hộp nhạc đi về phía quầy thanh toán. Tiếng bước chân vang lớn.",
+   "subtitle": "Vy Chọn Đổi.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "Bà ngoại: “Buồn thì mở hộp nhạc, bà ở trong tiếng nhạc. Hồi ức bà tặng hộp nhạc hiện lên. Màu phim ấm.",
+   "subtitle": "Món Quà Đầu Tiên.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "supermarket",
+   "narration": "Nhân viên: “Chị muốn trả ký ức nào? Màn hình quầy hiện danh sách ký ức của Vy. Màn hình nhiễu sóng.",
+   "subtitle": "Chọn Ký Ức Để Trả.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s07",
+   "env": "supermarket",
+   "narration": "Vy: “Trả buổi chiều mình khóc một mình ở lớp. Một hình ảnh Vy nhỏ khóc bị hút vào máy quét. Tiếng quét mã vạch.",
+   "subtitle": "Ký Ức Bị Lấy Đi.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "classroom",
+   "narration": "Bạn học: “Vy ơi, ngồi với mình này. Ký ức thay đổi, Vy không còn nhớ người bạn từng an ủi mình.",
+   "subtitle": "Ký Ức Buồn Cũng Có Người Thương.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle",
+     "job": "student"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "supermarket",
+   "narration": "Vy: “Khoan! Ký ức đó có bạn thân của mình. Vy giật lại hộp nhạc. Chuông báo động nhẹ. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Vy Đổi Ý.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "supermarket",
+   "narration": "Nhân viên: “Đã quét thì không trả lại được, trừ khi chị nhớ ra điều mình vừa quên. Hộp nhạc ngừng phát.",
+   "subtitle": "Phải Nhớ Lại.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "supermarket",
+   "narration": "Vy: “Bạn ấy tên là… An? Linh? Mai? Vy nhìn danh bạ điện thoại, một cái tên bị mờ. Chữ trên điện thoại nhấp nháy.",
+   "subtitle": "Tên Bạn Thân Bị Mờ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "market",
+   "narration": "Người bán hàng: “Cháu hay đi chợ với cô bạn tóc ngắn mà. Vy nhớ lại hình ảnh hai đứa trẻ ở chợ.",
+   "subtitle": "Dấu Vết Ở Chợ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle",
+     "job": "vendor"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "supermarket",
+   "narration": "Vy: “Bạn ấy cho mình chiếc kẹp tóc màu xanh. Vy chạm vào chiếc kẹp tóc cũ trong túi. Kẹp tóc phát sáng nhẹ.",
+   "subtitle": "Chiếc Kẹp Tóc Xanh.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "classroom",
+   "narration": "Ngọc nhỏ: “Đừng khóc, mình kẹp tóc cho Vy nè. Ký ức hiện rõ khuôn mặt Ngọc. Ánh sáng ấm trở lại.",
+   "subtitle": "Bạn Thân Tên Ngọc.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "supermarket",
+   "narration": "Vy: “Tôi nhớ rồi, bạn ấy là Ngọc. Máy quét nhả lại ký ức thành vệt sáng. Tiếng hộp nhạc vang lên.",
+   "subtitle": "Ký Ức Được Trả Lại.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "supermarket",
+   "narration": "Nhân viên: “Vậy chị còn muốn lấy hộp nhạc không? Vy nhìn hộp nhạc thật lâu. Vũ công trong hộp xoay chậm.",
+   "subtitle": "Lựa Chọn Cuối.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "supermarket",
+   "narration": "Vy: “Không. Bà ở trong ký ức của tôi, không phải trong món đồ. Vy đặt hộp nhạc trở lại kệ. Hộp nhạc tự đóng lại.",
+   "subtitle": "Giữ Ký Ức, Không Giữ Đồ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "supermarket",
+   "narration": "Ngọc: “Vy! Lâu lắm rồi mới gặp cậu! Ngọc bất ngờ xuất hiện ở quầy bên cạnh. Nhạc hộp nhạc vang xa.",
+   "subtitle": "Bạn Thân Trở Lại.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s19",
+   "env": "street_day",
+   "narration": "Vy: “Đi ăn chè như hồi nhỏ không? Hai bạn khoác tay đi trên phố. Nắng chiều ấm. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Tuổi Thơ Không Mất.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s20",
+   "env": "bedroom",
+   "narration": "Vy: “Nếu phải đổi một ký ức để lấy lại kỷ vật, bạn có đổi không? Vy nhìn chiếc kẹp tóc xanh, mỉm cười với camera.",
+   "subtitle": "Đổi Ký Ức Hay Giữ Kỷ Niệm? Comment Nhé.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

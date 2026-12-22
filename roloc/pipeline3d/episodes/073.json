@@ -1,0 +1,1032 @@
+{
+ "id": "073",
+ "slug": "073_buoc-chan-phat-ra-tieng-nhac",
+ "title": "Bước Chân Phát Ra Tiếng Nhạc",
+ "hook": "CHÂN PHÁT NHẠC?!",
+ "rule": "LUẬT: Mỗi bước chân ở Roloc phát ra một nốt nhạc; chạy nhanh sẽ thành một bả",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "hallway",
+   "narration": "Mẹ: “Ai đang chơi đàn trong nhà?” Nam: “Là chân con đó mẹ! Nam bước đi, mỗi bước kêu “đồ rê mi”. Nốt nhạc bay ra từ giày.",
+   "subtitle": "Chân Phát Nhạc?!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Mỗi bước chân ở Roloc phát ra một nốt nhạc; chạy nhanh sẽ thành một bả",
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Linh: “Để tớ thử!” Nam: “Đừng chạy! Linh chạy vòng quanh, nhạc loạn xạ. Nốt nhạc va nhau.",
+   "subtitle": "Nhạc Loạn Xạ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "street_day",
+   "narration": "Ông Tư: “Luật hôm nay: bước chân phát nhạc, chạy là ồn cả phố! Ông Tư bước nhẹ, tiếng nhạc êm. Khuông nhạc hiện trên đường.",
+   "subtitle": "Luật Bước Chân Nhạc",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "LUẬT MỚI!",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "classroom",
+   "narration": "Linh: “Vào lớp phải đi thật nhẹ.” Nam: “Tớ đi như mèo đây. Hai đứa nhón chân vào lớp. Nốt nhạc nhỏ xíu.",
+   "subtitle": "Đi Như Mèo",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "classroom",
+   "narration": "Nam: “Hắt xì!” Linh: “Đừng nhảy! Nam nhảy lên, đáp xuống kêu “BOONG”. Sóng âm rung bàn.",
+   "subtitle": "Boong!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "supermarket",
+   "narration": "Mẹ: “Đi nhẹ thôi con.” Linh: “Dạ, con đang lướt nè. Linh trượt chân nhẹ nhàng. Nhạc du dương.",
+   "subtitle": "Lướt Nhẹ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "market",
+   "narration": "Nam: “Chợ ồn quá!” Linh: “Toàn tiếng chân người ta! Cả chợ bước đi tạo bản nhạc hỗn loạn. Nốt nhạc đầy trời.",
+   "subtitle": "Chợ Hòa Nhạc Loạn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "bus_stop",
+   "narration": "Ông Tư: “Đứng yên là im lặng.” Nam: “Cháu đứng như tượng! Nam đứng im, không tiếng nhạc. Dấu lặng nhạc hiện lên.",
+   "subtitle": "Đứng Yên = Im Lặng",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "music",
+    "label": "NỐT NHẠC",
+    "before": "NHẠC VANG LÊN!",
+    "after": "IM LẶNG",
+    "effect": "shrink",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "forest",
+   "narration": "Linh: “Trong rừng đi nhẹ nghe hay quá.” Nam: “Như nhạc thiên nhiên. Hai đứa bước trên lá, nhạc êm. Lá bay theo nốt nhạc.",
+   "subtitle": "Nhạc Rừng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog"
+   },
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "clock_tower",
+   "narration": "Ông Tư: “Leo tháp phải đều bước.” Nam: “Một, hai, một, hai! Ba người leo bậc thang thành nhịp trống. Bậc thang sáng theo nhịp.",
+   "subtitle": "Nhịp Leo Tháp",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "hallway",
+   "narration": "Mẹ: “Con đi đâu mà nhạc buồn vậy?” Nam: “Con đang buồn mà mẹ. Bước chân Nam phát nhạc trầm. Nốt nhạc màu xanh xám.",
+   "subtitle": "Nhạc Buồn",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "bedroom",
+   "narration": "Linh: “Vui lên đi, bước nhanh chút!” Nam: “Ừ, nhạc vui nè! Hai đứa nhảy nhẹ, nhạc tươi. Nốt nhạc vàng.",
+   "subtitle": "Nhạc Vui",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "street_day",
+   "narration": "Nam: “Sắp muộn học rồi!” Linh: “Chạy là ồn cả phố đó! Hai đứa do dự giữa chạy và đi nhẹ. Đồng hồ quay nhanh.",
+   "subtitle": "Muộn Học Rồi!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "clock",
+    "label": "ĐỒNG HỒ",
+    "before": "CHƯA TỚI GIỜ",
+    "after": "ĐÚNG GIỜ!",
+    "effect": "count",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "bus_stop",
+   "narration": "Mẹ: “Lên xe buýt đi, khỏi chạy.” Nam: “Mẹ cứu rồi! Cả ba lên xe. Xe buýt đến đúng lúc.",
+   "subtitle": "Đi Xe Buýt",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "classroom",
+   "narration": "Linh: “Giờ kiểm tra, cấm bước đi.” Nam: “Tớ ngồi im luôn. Cả lớp ngồi yên phăng phắc. Kim đồng hồ tích tắc.",
+   "subtitle": "Im Lặng Tuyệt Đối",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "clock",
+    "label": "ĐỒNG HỒ",
+    "before": "CHƯA TỚI GIỜ",
+    "after": "ĐÚNG GIỜ!",
+    "effect": "count",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "house_front",
+   "narration": "Ông Tư: “Tối nay có lễ hội nhạc bước chân.” Linh: “Thật hả ông? Ông Tư mở thiệp mời. Thiệp phát sáng.",
+   "subtitle": "Lễ Hội Bước Chân",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "street_day",
+   "narration": "Nam: “Mọi người bước cùng nhịp nhé!” Linh: “Một, hai, ba! Cả phố bước đều thành bản nhạc hay. Nốt nhạc kết thành cầu vồng.",
+   "subtitle": "Cao Trào: Hòa Nhạc Cả Phố",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "clock_tower",
+   "narration": "Linh: “Bản nhạc hay nhất Roloc!” Nam: “Nhờ đi cùng nhịp! Hai đứa nhảy kết màn dưới tháp. Pháo hoa nốt nhạc.",
+   "subtitle": "Bản Nhạc Hay Nhất",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Mẹ: “Đi nhẹ, sống chậm cũng hay.” Nam: “Mai hết nhạc rồi, tiếc ghê. Cả nhà bước nhẹ vào nhà. Nhạc êm dần.",
+   "subtitle": "Đi Nhẹ, Sống Chậm",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Nam: “Nếu bước chân bạn phát nhạc, bạn muốn nó là nhạc vui hay nhạc buồn? Comment nhé! Chỉ vào camera, nhún nhảy nhẹ.",
+   "subtitle": "Comment: Nhạc Vui Hay Buồn?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  }
+ ]
+}

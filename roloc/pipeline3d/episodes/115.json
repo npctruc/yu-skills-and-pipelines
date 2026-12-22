@@ -1,0 +1,3072 @@
+{
+ "id": "115",
+ "slug": "115_pin-tren-dau",
+ "title": "Pin Trên Đầu",
+ "hook": "PIN CỦA MẸ CÒN 3%",
+ "rule": "LUẬT: Ai cũng có pin trên đầu, chăm người khác thì tụt, được chăm thì sạc",
+ "philosophy": "Người chăm sóc cả nhà là người sắp hết pin mà không ai sạc, vì ai cũng coi họ là điều mặc định",
+ "philosophyScore": 8.7,
+ "pinnedComment": "Nếu pin của người luôn chăm bạn sắp hết, bạn sẽ sạc bằng cách nào: một bữa cơm tự nấu, hay một lời hỏi thăm thật lòng?",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "market",
+   "narration": "Ở thị trấn Mười Ba, ai cũng có pin trên đầu. Sáng nay pin của mẹ chỉ còn ba phần trăm, nhấp nháy đỏ giữa chợ. Mẹ vẫn cười, xách giỏ rau như không có gì.",
+   "subtitle": "Ở thị trấn Mười Ba, ai cũng có pin trên đầu.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.7,
+       "endRy": -0.55
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "PIN MẸ: 3%",
+    "after": "NHẤP NHÁY ĐỎ",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 11500,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở thị trấn Mười Ba, ai cũng có pin trên đầu."
+    },
+    {
+     "at": 0.52,
+     "text": "Sáng nay pin của mẹ chỉ còn ba phần trăm, nhấp nháy đỏ giữa chợ. Mẹ vẫn cười, xách giỏ rau như không có gì."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1150,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 3,
+    "from": 3,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s02",
+   "env": "street_day",
+   "narration": "Pin tụt xuống khi mình chăm người khác. Pin sạc lên khi có người chăm lại mình. Bà cụ quét chợ pin mười hai phần trăm, vẫn quét từ năm giờ sáng.",
+   "subtitle": "Pin tụt xuống khi mình chăm người khác.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "tender",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.65,
+       "endRy": -0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "guard"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "PIN BÀ CỤ: 12%",
+    "after": "QUÉT TỪ 5 GIỜ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 11501,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Pin tụt xuống khi mình chăm người khác."
+    },
+    {
+     "at": 0.52,
+     "text": "Pin sạc lên khi có người chăm lại mình. Bà cụ quét chợ pin mười hai phần trăm, vẫn quét từ năm giờ sáng."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1151,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 12,
+    "from": 12,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s03",
+   "env": "classroom",
+   "narration": "Nhờ pin trên đầu, không ai phải đoán ai đang mệt. Thầy giáo pin tám mươi tám phần trăm, vẫn nhường ghế cho bạn pin yếu. Cả lớp nhìn pin mà chia việc cho nhau.",
+   "subtitle": "Nhờ pin trên đầu, không ai phải đoán ai đang mệt.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "teacher"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": 0.7,
+     "z": -2.2,
+     "ry": -0.4,
+     "expr": "smile",
+     "action": "clap",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "clap",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "PIN THẦY: 88%",
+    "after": "CHIA VIỆC NHAU",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11502,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nhờ pin trên đầu, không ai phải đoán ai đang mệt."
+    },
+    {
+     "at": 0.52,
+     "text": "Thầy giáo pin tám mươi tám phần trăm, vẫn nhường ghế cho bạn pin yếu. Cả lớp nhìn pin mà chia việc cho nhau."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1152,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 88,
+    "from": 88,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Còn tôi thì luôn một trăm phần trăm. Sáng nào mẹ cũng sạc cho tôi bằng bát cơm nóng. Tôi chưa từng hỏi pin của mẹ còn bao nhiêu.",
+   "subtitle": "Còn tôi thì luôn một trăm phần trăm.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "grin",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "me",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "tender",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -1.75,
+       "endRy": 0.7
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "PIN TÔI: 100%",
+    "after": "MẸ SẠC MỖI SÁNG",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11503,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Còn tôi thì luôn một trăm phần trăm."
+    },
+    {
+     "at": 0.52,
+     "text": "Sáng nào mẹ cũng sạc cho tôi bằng bát cơm nóng. Tôi chưa từng hỏi pin của mẹ còn bao nhiêu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 100,
+    "from": 100,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s05",
+   "env": "school_hall",
+   "narration": "Chiều nay mẹ đi họp phụ huynh cho tôi. Pin của mẹ vẫn ba phần trăm, đỏ hơn lúc sáng. Mẹ ngồi hàng cuối, gật đầu nghe cô nói về tôi.",
+   "subtitle": "Chiều nay mẹ đi họp phụ huynh cho tôi.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "sleepy",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "PIN MẸ: 3%",
+    "after": "HỌP PHỤ HUYNH",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 11504,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Chiều nay mẹ đi họp phụ huynh cho tôi."
+    },
+    {
+     "at": 0.52,
+     "text": "Pin của mẹ vẫn ba phần trăm, đỏ hơn lúc sáng. Mẹ ngồi hàng cuối, gật đầu nghe cô nói về tôi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1154,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 3,
+    "from": 3,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s06",
+   "env": "street_day",
+   "narration": "Tôi chạy đi giúp bạn xách cặp, giúp bác bảo vệ đẩy xe. Pin của tôi tụt còn chín mươi bảy phần trăm. Tôi tưởng làm việc tốt là sạc được cho mẹ.",
+   "subtitle": "Tôi chạy đi giúp bạn xách cặp, giúp bác bảo vệ đẩy xe.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "determined",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -2.05,
+       "endRy": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "npc",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "vendor"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "bike",
+    "label": "",
+    "before": "PIN TÔI: 97%",
+    "after": "LÀM VIỆC TỐT",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 11505,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi chạy đi giúp bạn xách cặp, giúp bác bảo vệ đẩy xe."
+    },
+    {
+     "at": 0.52,
+     "text": "Pin của tôi tụt còn chín mươi bảy phần trăm. Tôi tưởng làm việc tốt là sạc được cho mẹ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1155,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 97,
+    "from": 100,
+    "delta": -3,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s07",
+   "env": "market",
+   "narration": "Nhưng pin của mẹ vẫn tụt, còn hai phần trăm. Mẹ mua thuốc cho bà cụ đầu ngõ, quên mua thuốc đau lưng của mình. Tôi đứng nhìn con số đỏ nhấp nháy.",
+   "subtitle": "Nhưng pin của mẹ vẫn tụt, còn hai phần trăm.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "blank",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.4,
+       "toZ": -1.3,
+       "endRy": 0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "npc",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "tender",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "guard"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "basket",
+    "label": "",
+    "before": "PIN MẸ: 2%",
+    "after": "QUÊN THUỐC MÌNH",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 11506,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nhưng pin của mẹ vẫn tụt, còn hai phần trăm."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ mua thuốc cho bà cụ đầu ngõ, quên mua thuốc đau lưng của mình. Tôi đứng nhìn con số đỏ nhấp nháy."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1156,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 2,
+    "from": 3,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s08",
+   "env": "supermarket",
+   "narration": "Tôi xách giỏ cho ba người lạ trong siêu thị. Pin của tôi còn chín mươi bốn phần trăm, vẫn xanh. Tôi chăm cả thị trấn mà mẹ vẫn đỏ.",
+   "subtitle": "Tôi xách giỏ cho ba người lạ trong siêu thị.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "determined",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.65,
+       "endRy": -0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "npc",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "teacher"
+    },
+    {
+     "who": "linh",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "worried",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "basket",
+    "label": "",
+    "before": "PIN TÔI: 94%",
+    "after": "MẸ VẪN ĐỎ",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "carts",
+    "priceTags",
+    "plants"
+   ],
+   "detailSeed": 11507,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi xách giỏ cho ba người lạ trong siêu thị."
+    },
+    {
+     "at": 0.52,
+     "text": "Pin của tôi còn chín mươi bốn phần trăm, vẫn xanh. Tôi chăm cả thị trấn mà mẹ vẫn đỏ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1157,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 94,
+    "from": 97,
+    "delta": -3,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s09",
+   "env": "living_room",
+   "narration": "Tối đó mẹ giặt áo cho tôi đến mười một giờ. Pin của mẹ vẫn hai phần trăm, không tụt nữa. Tôi bắt đầu thấy có gì đó không đúng.",
+   "subtitle": "Tối đó mẹ giặt áo cho tôi đến mười một giờ.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "sleepy",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.1,
+       "toZ": -1.85,
+       "endRy": 0.45
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "worried",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "jacket",
+    "label": "",
+    "before": "PIN MẸ: 2%",
+    "after": "GIẶT ÁO 11 GIỜ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11508,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tối đó mẹ giặt áo cho tôi đến mười một giờ."
+    },
+    {
+     "at": 0.52,
+     "text": "Pin của mẹ vẫn hai phần trăm, không tụt nữa. Tôi bắt đầu thấy có gì đó không đúng."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 2,
+    "from": 2,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s10",
+   "env": "living_room",
+   "narration": "Sáng hôm sau pin của mẹ còn một phần trăm. Mẹ vẫn dậy nấu cơm, vẫn để phần ngon cho tôi. Tôi hỏi mẹ có mệt không, mẹ chỉ cười.",
+   "subtitle": "Sáng hôm sau pin của mẹ còn một phần trăm.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "tender",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -2.2,
+       "toZ": -1.2,
+       "endRy": 0.35
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "PIN MẸ: 1%",
+    "after": "MẸ VẪN NẤU CƠM",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11509,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Sáng hôm sau pin của mẹ còn một phần trăm."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ vẫn dậy nấu cơm, vẫn để phần ngon cho tôi. Tôi hỏi mẹ có mệt không, mẹ chỉ cười."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 1,
+    "from": 2,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s11",
+   "env": "street_dawn",
+   "narration": "Bà cụ quét chợ vẫn mười hai phần trăm, ba ngày không đổi. Bà bảo con gái bà ở xa, lâu rồi không gọi. Tôi nhìn pin bà, rồi nhìn pin mẹ.",
+   "subtitle": "Bà cụ quét chợ vẫn mười hai phần trăm, ba ngày không đổi.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "sad",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.7,
+       "toZ": -1.55,
+       "endRy": 0.65
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "vendor"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "PIN BÀ CỤ: 12%",
+    "after": "3 NGÀY KHÔNG ĐỔI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 11510,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bà cụ quét chợ vẫn mười hai phần trăm, ba ngày không đổi."
+    },
+    {
+     "at": 0.52,
+     "text": "Bà bảo con gái bà ở xa, lâu rồi không gọi. Tôi nhìn pin bà, rồi nhìn pin mẹ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 12,
+    "from": 12,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s12",
+   "env": "classroom",
+   "narration": "Ở lớp, bạn bè khen tôi tốt bụng, pin tôi còn chín mươi mốt. Tôi được khen cả ngày mà lòng vẫn nặng. Con số một phần trăm cứ ở trong đầu tôi.",
+   "subtitle": "Ở lớp, bạn bè khen tôi tốt bụng, pin tôi còn chín mươi mốt.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "hesitant",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "worried",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": 0.2,
+     "z": -1.7,
+     "ry": -0.6,
+     "expr": "smile",
+     "action": "clap",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "clap",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "guard"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "PIN TÔI: 91%",
+    "after": "LÒNG VẪN NẶNG",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11511,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở lớp, bạn bè khen tôi tốt bụng, pin tôi còn chín mươi mốt."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi được khen cả ngày mà lòng vẫn nặng. Con số một phần trăm cứ ở trong đầu tôi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1161,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 91,
+    "from": 94,
+    "delta": -3,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s13",
+   "env": "living_room",
+   "narration": "Tối nay tôi có trận bóng với cả lớp, hẹn từ tuần trước. Mẹ nằm nghỉ sớm, pin một phần trăm nhấp nháy. Tôi cầm giày đứng ở cửa rất lâu.",
+   "subtitle": "Tối nay tôi có trận bóng với cả lớp, hẹn từ tuần trước.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "hesitant",
+     "action": "freeze",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "freeze",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "sleepy",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "PIN MẸ: 1%",
+    "after": "ĐỨNG Ở CỬA",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11512,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tối nay tôi có trận bóng với cả lớp, hẹn từ tuần trước."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ nằm nghỉ sớm, pin một phần trăm nhấp nháy. Tôi cầm giày đứng ở cửa rất lâu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 1,
+    "from": 1,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s14",
+   "env": "street_night",
+   "narration": "Tôi bỏ trận bóng, chạy về nhà giữa chừng. Linh chạy theo hỏi tôi sao vậy, tôi không trả lời được. Pin tôi chín mươi mốt mà chân run.",
+   "subtitle": "Tôi bỏ trận bóng, chạy về nhà giữa chừng.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "determined",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.65,
+       "endRy": -0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "linh",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "worried",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.45,
+       "toZ": -1.25,
+       "endRy": 0.6
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "footstep",
+    "label": "",
+    "before": "PIN TÔI: 91%",
+    "after": "CHẠY VỀ NHÀ",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "lampGlow"
+   ],
+   "detailSeed": 11513,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi bỏ trận bóng, chạy về nhà giữa chừng."
+    },
+    {
+     "at": 0.52,
+     "text": "Linh chạy theo hỏi tôi sao vậy, tôi không trả lời được. Pin tôi chín mươi mốt mà chân run."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 91,
+    "from": 91,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Về đến nhà, tôi mới hiểu pin trên đầu đo điều gì. Pin tôi một trăm vì mẹ nghĩ tới tôi từng phút. Pin không đo sức còn lại của mình.",
+   "subtitle": "Về đến nhà, tôi mới hiểu pin trên đầu đo điều gì.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "shock",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "recoil",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "me",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "sleepy",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "PIN TÔI: 100%",
+    "after": "MẸ NGHĨ TỚI TÔI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11514,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Về đến nhà, tôi mới hiểu pin trên đầu đo điều gì."
+    },
+    {
+     "at": 0.52,
+     "text": "Pin tôi một trăm vì mẹ nghĩ tới tôi từng phút. Pin không đo sức còn lại của mình."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 100,
+    "from": 91,
+    "delta": 9,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s16",
+   "env": "bedroom",
+   "narration": "Pin của mẹ còn một phần trăm vì chẳng ai nghĩ tới mẹ. Cả nhà coi mẹ như điều mặc định, như cơm nóng mỗi sáng. Không ai sạc cho người luôn sạc cho mình, kể cả tôi.",
+   "subtitle": "Pin của mẹ còn một phần trăm vì chẳng ai nghĩ tới mẹ.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "sleepy",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "sad",
+     "action": "kneel_look",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "kneel_look",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "blanket",
+    "label": "",
+    "before": "PIN MẸ: 1%",
+    "after": "ĐIỀU MẶC ĐỊNH",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "lampGlow",
+    "books"
+   ],
+   "detailSeed": 11515,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Pin của mẹ còn một phần trăm vì chẳng ai nghĩ tới mẹ."
+    },
+    {
+     "at": 0.52,
+     "text": "Cả nhà coi mẹ như điều mặc định, như cơm nóng mỗi sáng. Không ai sạc cho người luôn sạc cho mình, kể cả tôi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 1,
+    "from": 1,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s17",
+   "env": "street_dawn",
+   "narration": "Sáng nay con gái bà cụ gọi về, hỏi bà ăn sáng chưa. Pin của bà cụ nhảy lên hai mươi phần trăm. Tôi nhìn bà cười, quét chợ nhanh hơn mọi ngày.",
+   "subtitle": "Sáng nay con gái bà cụ gọi về, hỏi bà ăn sáng chưa.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "smile",
+     "action": "phone",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "phone",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "guard"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "phone",
+    "label": "",
+    "before": "PIN BÀ CỤ: 20%",
+    "after": "CON GÁI GỌI VỀ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 11516,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Sáng nay con gái bà cụ gọi về, hỏi bà ăn sáng chưa."
+    },
+    {
+     "at": 0.52,
+     "text": "Pin của bà cụ nhảy lên hai mươi phần trăm. Tôi nhìn bà cười, quét chợ nhanh hơn mọi ngày."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 20,
+    "from": 12,
+    "delta": 8,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Tôi nấu bát cháo đầu tiên trong đời, mặn chát. Mẹ ăn hết, pin của mẹ lên hai phần trăm. Tôi rửa bát, phơi áo, làm việc mẹ vẫn làm.",
+   "subtitle": "Tôi nấu bát cháo đầu tiên trong đời, mặn chát.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "determined",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -2.05,
+       "endRy": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "me",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "tender",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "PIN MẸ: 2%",
+    "after": "CHÁO ĐẦU TIÊN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11517,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi nấu bát cháo đầu tiên trong đời, mặn chát."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ ăn hết, pin của mẹ lên hai phần trăm. Tôi rửa bát, phơi áo, làm việc mẹ vẫn làm."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 2,
+    "from": 1,
+    "delta": 1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s19",
+   "env": "market",
+   "narration": "Hôm sau Linh hỏi thăm mẹ tôi đã khỏe chưa. Pin của mẹ lên ba phần trăm, hết nhấp nháy đỏ. Tôi mua rau, xách giỏ, đi cạnh mẹ suốt buổi chợ.",
+   "subtitle": "Hôm sau Linh hỏi thăm mẹ tôi đã khỏe chưa.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.7,
+       "endRy": -0.55
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "nam",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "smile",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -0.25,
+       "toZ": -2.1,
+       "endRy": -0.35
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "basket",
+    "label": "",
+    "before": "PIN MẸ: 3%",
+    "after": "HẾT NHẤP NHÁY",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 11518,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Hôm sau Linh hỏi thăm mẹ tôi đã khỏe chưa."
+    },
+    {
+     "at": 0.52,
+     "text": "Pin của mẹ lên ba phần trăm, hết nhấp nháy đỏ. Tôi mua rau, xách giỏ, đi cạnh mẹ suốt buổi chợ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1168,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 3,
+    "from": 2,
+    "delta": 1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Tối nay pin của mẹ bốn phần trăm, vẫn chưa đầy. Tôi để phần cơm ngon nhất vào bát của mẹ. Bốn phần trăm. Đủ cho tối nay.",
+   "subtitle": "Tối nay pin của mẹ bốn phần trăm, vẫn chưa đầy.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "me",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "tender",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "linh",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "PIN MẸ: 4%",
+    "after": "ĐỦ CHO TỐI NAY",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 11519,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tối nay pin của mẹ bốn phần trăm, vẫn chưa đầy."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi để phần cơm ngon nhất vào bát của mẹ. Bốn phần trăm. Đủ cho tối nay."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🔋 PIN TRÊN ĐẦU",
+    "max": 100,
+    "total": 4,
+    "from": 3,
+    "delta": 1,
+    "at": 0.52
+   }
+  }
+ ]
+}

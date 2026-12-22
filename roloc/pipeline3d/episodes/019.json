@@ -1,0 +1,446 @@
+{
+ "id": "019",
+ "slug": "019_nho-la-hien-ra",
+ "title": "Nhớ là hiện ra",
+ "hook": "NAM VỪA NHỚ ÔNG TƯ, ÔNG ĐÃ ĐỨNG NGAY SAU LƯNG.",
+ "rule": "LUẬT: NHỚ AI LÀ NGƯỜI ĐÓ HIỆN RA",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "bedroom",
+   "narration": "Ở thế giới này, cứ nhớ ai là người đó hiện ra.",
+   "subtitle": "Ở thế giới này, cứ nhớ ai là người đó hiện ra.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "phone",
+     "phone": true
+    }
+   ],
+   "camera": {
+    "from": [
+     0.3,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "ruleCard": "LUẬT: NHỚ AI LÀ NGƯỜI ĐÓ HIỆN RA"
+  },
+  {
+   "id": "s02",
+   "env": "bedroom",
+   "narration": "Nam nhớ Linh chưa đầy phút, cô bạn đã đứng cạnh giường.",
+   "subtitle": "Nam nhớ Linh chưa đầy phút, cô bạn đã đứng cạnh giường.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "appear",
+     "at": 0.45
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.3,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Cậu thử nhớ ông Tư để nhờ sửa chiếc xe đạp.",
+   "subtitle": "Cậu thử nhớ ông Tư để nhờ sửa chiếc xe đạp.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.4,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0.1,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Ông Tư hiện ra thật, tay còn cầm nguyên ly trà.",
+   "subtitle": "Ông Tư hiện ra thật, tay còn cầm nguyên ly trà.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "appear",
+     "at": 0.45
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.4,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0.1,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s05",
+   "env": "hallway",
+   "narration": "Cơ mà ai cũng nhớ nhau, hành lang bỗng chật kín người.",
+   "subtitle": "Cơ mà ai cũng nhớ nhau, hành lang chật kín người.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0,
+     "expr": "scared",
+     "action": "turn",
+     "toRy": 2.6,
+     "at": 0.35,
+     "span": 0.45
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.5,
+     7.0
+    ],
+    "to": [
+     0,
+     2.25,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -4.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "creak",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s06",
+   "env": "hallway",
+   "narration": "Nam càng hoảng lại càng nhớ thêm nhiều người nữa.",
+   "subtitle": "Nam càng hoảng lại càng nhớ thêm nhiều người nữa.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "dist": 1.4,
+     "at": 0.15,
+     "span": 0.6
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.5,
+     7.0
+    ],
+    "to": [
+     0,
+     2.25,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -4.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s07",
+   "env": "living_room",
+   "narration": "Linh chợt nhớ người bà đã xa, căn phòng im lặng hẳn.",
+   "subtitle": "Linh chợt nhớ người bà đã xa, căn phòng im lặng hẳn.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.4,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0.1,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s08",
+   "env": "living_room",
+   "narration": "Bà hiện ra mỉm cười, ôm Linh rồi tan vào nắng sớm.",
+   "subtitle": "Bà hiện ra mỉm cười, ôm Linh rồi tan vào nắng sớm.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.4,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0.1,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s09",
+   "env": "door_interior",
+   "narration": "Nếu được gặp một người, bạn sẽ nhớ ai đầu tiên?",
+   "subtitle": "Nếu được gặp một người, bạn sẽ nhớ ai đầu tiên?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.4,
+     6.4
+    ],
+    "to": [
+     0,
+     2.15,
+     5.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -4.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  }
+ ]
+}

@@ -1,0 +1,749 @@
+{
+ "id": "147",
+ "slug": "147_nu-cuoi-lan-truyen",
+ "title": "Nụ Cười Lan Truyền",
+ "hook": "NAM VỪA CƯỜI MỘT TIẾNG THÌ LINH LẬP TỨC CƯ",
+ "rule": "LUẬT: Cười sẽ lan truyền",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam vừa cười một tiếng thì Linh lập tức cười theo không kiểm soát, cả hai lăn ra sàn phòng khách cười đến chảy nước mắt.",
+   "subtitle": "Nam Vừa Cười Một Tiếng Thì Linh Lập Tức Cư",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Cười sẽ lan truyền"
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Mẹ đứng trước cửa nhà nghe tiếng cười của Nam, bỗng cười phá lên, Ông Tư đi ngang qua cũng cười theo dù không biết chuyện gì.",
+   "subtitle": "Mẹ Đứng Trước Cửa Nhà Nghe Tiếng Cười Của",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư cố nhịn cười giải thích luật mới: hôm nay, bất kỳ ai nghe tiếng cười cũng sẽ cười theo, và tiếng cười sẽ lan truyền không ngừng.",
+   "subtitle": "Ông Tư Cố Nhịn Cười Giải Thích Luật Mới",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "hallway",
+   "narration": "Linh đứng trong hành lang cười khúc khích, tiếng cười lan vào phòng ngủ khiến Mẹ đang ngủ cũng bật cười trong mơ.",
+   "subtitle": "Linh Đứng Trong Hành Lang Cười Khúc Khích,",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "Mẹ tỉnh dậy trong phòng ngủ cười không dứt, Linh chạy vào xem thì cũng cười theo, hai mẹ con ôm bụng cười đến đau cả người.",
+   "subtitle": "Mẹ Tỉnh Dậy Trong Phòng Ngủ Cười Không Dứt",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Ông Tư bảo mọi người đeo tai nghe và tránh nhìn mặt nhau, vì chỉ cần nghe một tiếng cười nhỏ cũng đủ lan truyền khắp nhà.",
+   "subtitle": "Ông Tư Bảo Mọi Người Đeo Tai Nghe Và Tránh",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "classroom",
+   "narration": "Nam đến lớp học, một bạn cười nhỏ khiến cả lớp cười ồ lên không ngừng, Linh cười đến mức không thể viết bài được nữa.",
+   "subtitle": "Nam Đến Lớp Học, Một Bạn Cười Nhỏ Khiến Cả",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "supermarket",
+   "narration": "Mẹ đi siêu thị, nghe tiếng cười từ quầy bên cạnh liền cười theo, tiếng cười lan khắp siêu thị khiến mọi người bỏ cả giỏ hàng.",
+   "subtitle": "Mẹ Đi Siêu Thị, Nghe Tiếng Cười Từ Quầy Bê",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "market",
+   "narration": "Nam theo Mẹ ra chợ, một người bán hàng cười lớn khiến cả khu chợ cười theo, rau củ rơi đầy đất vì ai cũng ôm bụng.",
+   "subtitle": "Nam Theo Mẹ Ra Chợ, Một Người Bán Hàng Cườ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "bus_stop",
+   "narration": "Linh đứng ở bến xe cười một tiếng, tiếng cười lan ra khiến mọi người chờ xe đều cười, tài xế cũng cười không lái được.",
+   "subtitle": "Linh Đứng Ở Bến Xe Cười Một Tiếng, Tiếng C",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "street_day",
+   "narration": "Ông Tư đi trên phố cố giữ mặt nghiêm, nhưng nghe tiếng cười của Linh từ xa liền cười phá lên, người đi đường cũng cười theo.",
+   "subtitle": "Ông Tư Đi Trên Phố Cố Giữ Mặt Nghiêm, Nhưn",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "clock_tower",
+   "narration": "Nam leo lên tháp đồng hồ cười lớn, tiếng cười vang vọng khắp thành phố khiến mọi người dưới phố đều cười theo không kiểm soát.",
+   "subtitle": "Nam Leo Lên Tháp Đồng Hồ Cười Lớn, Tiếng C",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Linh chạy vào rừng cười vang, tiếng cười dội lại giữa cây cối khiến Nam cũng cười theo, hai anh em cười đến mệt lả người.",
+   "subtitle": "Linh Chạy Vào Rừng Cười Vang, Tiếng Cười D",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true
+   }
+  },
+  {
+   "id": "s14",
+   "env": "living_room",
+   "narration": "Mẹ cố nghiêm mặt mắng Linh nhưng vừa mở miệng đã cười phá lên, Linh cũng cười theo khiến lời mắng biến thành trận cười lớn.",
+   "subtitle": "Mẹ Cố Nghiêm Mặt Mắng Linh Nhưng Vừa Mở Mi",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "hallway",
+   "narration": "Ông Tư phát cho mọi người nút bịt tai, Nam đeo vào rồi ra hiệu bằng tay, may mắn không còn nghe tiếng cười lan truyền nữa.",
+   "subtitle": "Ông Tư Phát Cho Mọi Người Nút Bịt Tai, Nam",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "bedroom",
+   "narration": "Linh tháo nút bịt tai trong phòng ngủ, cười một tiếng nhỏ khiến Nam ở phòng bên cũng cười theo, hai anh em cười đến khản giọng.",
+   "subtitle": "Linh Tháo Nút Bịt Tai Trong Phòng Ngủ, Cườ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "street_day",
+   "narration": "Nam đứng giữa phố, tiếng cười của hàng nghìn người hòa thành một cơn sóng cười khổng lồ, Mẹ cười đến mức không thể đứng vững nữa.",
+   "subtitle": "Nam Đứng Giữa Phố, Tiếng Cười Của Hàng Ngh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "clock_tower",
+   "narration": "Ông Tư leo lên tháp đồng hồ, rung chuông thật lớn át đi tiếng cười, giải thoát thành phố khỏi cơn cười lan truyền không kiểm soát.",
+   "subtitle": "Ông Tư Leo Lên Tháp Đồng Hồ, Rung Chuông T",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Mẹ, Ông Tư, Nam và Linh ngồi trong phòng khách mỉm cười nhẹ nhàng, không còn cười phá lên nữa, mọi người thở phào nhẹ nhõm.",
+   "subtitle": "Mẹ, Ông Tư, Nam Và Linh Ngồi Trong Phòng K",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Linh hỏi khán giả: nếu tiếng cười lan truyền không kiểm soát, bạn sẽ cười đầu tiên ở đâu để cả thành phố cười theo? Comment địa điểm đó nhé!",
+   "subtitle": "Linh Hỏi Khán Giả",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

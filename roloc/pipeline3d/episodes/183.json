@@ -1,0 +1,741 @@
+{
+ "id": "183",
+ "slug": "183_nu-cuoi-keo-moi-thu-lai-gan",
+ "title": "Nụ Cười Kéo Mọi Thứ Lại Gần",
+ "hook": "NAM VỪA CƯỜI THÌ CHIẾC ĐỒNG HỒ TREO TƯỜNG",
+ "rule": "LUẬT: Mỗi khi một người mỉm cười, tất cả vật thể hình tròn trong phạm vi gần đó sẽ tự ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam vừa cười thì chiếc đồng hồ treo tường bất ngờ rơi xuống, lăn thẳng về phía chân cậu. Ủa, sao nó tự chạy vậy?",
+   "subtitle": "Nam Vừa Cười Thì Chiếc Đồng Hồ Treo Tường",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Mỗi khi một người mỉm cười, tất cả vật thể hình tròn trong phạm vi gần đó sẽ tự "
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Linh cố nhịn cười khi quả bóng trên sàn đột nhiên lăn về phía Nam, khiến Mẹ giật mình. Nam, đừng cười nữa!",
+   "subtitle": "Linh Cố Nhịn Cười Khi Quả Bóng Trên Sàn Độ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư mở cuốn sổ Roloc, phát hiện luật kỳ lạ mới khiến mọi vật hình tròn chuyển động khi có người cười. Mỗi nụ cười kéo chúng lại một mét!",
+   "subtitle": "Ông Tư Mở Cuốn Sổ Roloc",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Nam cố giữ gương mặt nghiêm túc, nhưng Linh vô tình làm mặt hài khiến cậu bật cười. Đừng làm tớ buồn cười nữa!",
+   "subtitle": "Nam Cố Giữ Gương Mặt Nghiêm Túc",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Mẹ phát hiện những quả cam trong rổ đồng loạt lăn về phía mình ngay khi bà mỉm cười. Ngay cả trái cây cũng bị ảnh hưởng!",
+   "subtitle": "Mẹ Phát Hiện Những Quả Cam Trong Rổ Đồng L",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Nam thử cười nhẹ để kiểm tra, khiến chiếc nắp nồi tròn lập tức lăn khỏi bàn về phía cậu. Chỉ cần cười thôi cũng kích hoạt!",
+   "subtitle": "Nam Thử Cười Nhẹ Để Kiểm Tra",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "supermarket",
+   "narration": "Linh nhìn thấy những quả dưa tròn nằm trên kệ, lập tức nhắc mọi người tuyệt đối không được cười. Ở đây có quá nhiều đồ hình tròn!",
+   "subtitle": "Linh Nhìn Thấy Những Quả Dưa Tròn Nằm Trên",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "supermarket",
+   "narration": "Ông Tư thử quan sát một chiếc bánh xe trưng bày, xác nhận nó cũng lăn đúng khoảng cách sau nụ cười. Luật không phân biệt kích thước!",
+   "subtitle": "Ông Tư Thử Quan Sát Một Chiếc Bánh Xe Trưn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "forest",
+   "narration": "Mẹ cố gắng tập trung giữ nét mặt bình thường, nhưng một quả bóng gần đó vẫn nằm im trên mặt đất. May quá, chưa có chuyện gì xảy ra!",
+   "subtitle": "Mẹ Cố Gắng Tập Trung Giữ Nét Mặt Bình Thườ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s10",
+   "env": "forest",
+   "narration": "Nam vô tình nhớ lại trò đùa trong bếp, bật cười khiến quả bóng lập tức lăn về phía cậu. Tớ lại kích hoạt luật rồi!",
+   "subtitle": "Nam Vô Tình Nhớ Lại Trò Đùa Trong Bếp",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s11",
+   "env": "street_day",
+   "narration": "Ông Tư giải thích rằng vật thể chỉ di chuyển một mét mỗi lần, kể cả khi nhiều người cùng cười. Nhiều nụ cười sẽ tạo nhiều lần chuyển động!",
+   "subtitle": "Ông Tư Giải Thích Rằng Vật Thể Chỉ Di Chuy",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "street_day",
+   "narration": "Linh yêu cầu Nam ngừng cười, nhưng cậu phải cố gắng giữ bình tĩnh trước những quả bóng đang nằm gần đó. Tớ đang nghiêm túc hết sức rồi!",
+   "subtitle": "Linh Yêu Cầu Nam Ngừng Cười",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "supermarket",
+   "narration": "Mẹ nhận ra chiếc xe đẩy có bánh tròn cũng bị kéo về phía người vừa mỉm cười gần đó. Chúng ta phải tránh những vật có bánh!",
+   "subtitle": "Mẹ Nhận Ra Chiếc Xe Đẩy Có Bánh Tròn Cũng",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "supermarket",
+   "narration": "Linh cố động viên Nam bằng một nụ cười, vô tình khiến những quả cam gần đó lăn về phía hai người. Ôi không, tớ lại quên mất!",
+   "subtitle": "Linh Cố Động Viên Nam Bằng Một Nụ Cười",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "house_front",
+   "narration": "Ông Tư phát hiện những vật hình tròn có thể được ngăn lại bằng cách đặt chúng trong một chiếc hộp kín. Chúng ta cần một nơi chứa an toàn!",
+   "subtitle": "Ông Tư Phát Hiện Những Vật Hình Tròn Có Th",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Linh gom những quả cam vào hộp, nhưng Nam bất ngờ nhìn thấy chiếc đồng hồ tròn đang chênh vênh. Đừng cười, nó sắp rơi rồi!",
+   "subtitle": "Linh Gom Những Quả Cam Vào Hộp",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Nam hoảng hốt bật cười vì chiếc đồng hồ nghiêng mạnh, khiến toàn bộ vật tròn trong phòng đồng loạt lăn về phía cậu. Mọi người tránh xa tớ ra!",
+   "subtitle": "Nam Hoảng Hốt Bật Cười Vì Chiếc Đồng Hồ Ng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Ông Tư cùng Linh dựng những tấm chắn, chặn quả bóng và đồng hồ trước khi chúng va vào Nam. Đừng để chúng chạm vào cậu ấy!",
+   "subtitle": "Ông Tư Cùng Linh Dựng Những Tấm Chắn",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Mẹ nhẹ nhàng thu dọn những vật tròn vào hộp kín, còn Nam quyết định tập luyện gương mặt không cảm xúc. Từ nay mẹ phải cười thật cẩn thận!",
+   "subtitle": "Mẹ Nhẹ Nhàng Thu Dọn Những Vật Tròn Vào Hộ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "forest",
+   "narration": "Nam nhìn những quả bóng nằm yên trên cỏ, tò mò hỏi khán giả liệu mọi người có dám cười ở Roloc không. Nếu nụ cười kéo mọi thứ đến gần, bạn có dám cười không?",
+   "subtitle": "Nam Nhìn Những Quả Bóng Nằm Yên Trên Cỏ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  }
+ ]
+}

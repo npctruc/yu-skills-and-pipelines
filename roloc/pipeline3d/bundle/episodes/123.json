@@ -1,0 +1,844 @@
+{
+ "id": "123",
+ "slug": "123_hai-chiec-giay-cung-mau",
+ "title": "Hai Chiếc Giày Cùng Màu",
+ "hook": "NAM TÓC XANH VỪA MANG HAI CHIẾC GIÀY CÙNG",
+ "rule": "LUẬT: Cấm mang hai chiếc giày cùng màu",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam tóc xanh vừa mang hai chiếc giày cùng màu thì đôi chân lập tức dính chặt xuống sàn, còn Linh tóc hồng hoảng hốt kéo tay cậu ra.",
+   "subtitle": "Nam Tóc Xanh Vừa Mang Hai Chiếc Giày Cùng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Cấm mang hai chiếc giày cùng màu"
+  },
+  {
+   "id": "s02",
+   "env": "bedroom",
+   "narration": "Sáng nay Nam chuẩn bị ra ngoài thật nhanh, Linh nhắc cậu kiểm tra thông báo mới của Thành phố Roloc trước đã rồi mới mang giày vào chân.",
+   "subtitle": "Sáng Nay Nam Chuẩn Bị Ra Ngoài Thật Nhanh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "hallway",
+   "narration": "Mẹ đọc luật mới rằng mọi người bị cấm mang hai chiếc giày cùng màu, vì đôi giày giống nhau sẽ khóa chặt bước chân người mang chúng đấy.",
+   "subtitle": "Mẹ Đọc Luật Mới Rằng Mọi Người Bị Cấm Mang",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Nam chọn một chiếc giày xanh và một chiếc giày đỏ, Linh kiểm tra kỹ hai màu rồi gật đầu xác nhận cậu đã làm đúng luật rồi.",
+   "subtitle": "Nam Chọn Một Chiếc Giày Xanh Và Một Chiếc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "Linh trêu rằng đôi giày khác màu trông thật nổi bật, Nam bật cười rồi bước thử vài bước quanh phòng để kiểm tra cảm giác chân mình.",
+   "subtitle": "Linh Trêu Rằng Đôi Giày Khác Màu Trông Thậ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Một chiếc giày đỏ bất ngờ đổi thành màu xanh, Nam hoảng hốt đứng yên còn Mẹ nhắc cậu tháo giày ra thật chậm và cẩn thận nhé.",
+   "subtitle": "Một Chiếc Giày Đỏ Bất Ngờ Đổi Thành Màu Xa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "house_front",
+   "narration": "Ông Tư đứng ngoài cửa, bảo Nam luôn mang theo một chiếc giày dự phòng khác màu để thay ngay khi màu giày thay đổi bất ngờ xảy ra.",
+   "subtitle": "Ông Tư Đứng Ngoài Cửa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "street_day",
+   "narration": "Trên phố, Nam bước đi tự tin với hai màu giày khác nhau, Linh quan sát phía sau còn Ông Tư gật đầu hài lòng với cậu bé.",
+   "subtitle": "Trên Phố",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "supermarket",
+   "narration": "Trong siêu thị, ánh đèn làm chiếc giày đỏ trông giống màu xanh, Nam giật mình dừng lại còn Linh cúi xuống kiểm tra thật kỹ càng từng chút.",
+   "subtitle": "Trong Siêu Thị",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "market",
+   "narration": "Ở chợ, bùn đất bám đầy hai chiếc giày khiến màu sắc khó phân biệt, Ông Tư nhắc Nam lau sạch giày trước khi tiếp tục đi tiếp nhé.",
+   "subtitle": "Ở Chợ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "bus_stop",
+   "narration": "Tại bến xe, Linh giúp Nam lau giày thật sạch, hai màu xanh đỏ hiện rõ trở lại khiến cả nhóm yên tâm bước tiếp cùng nhau vui vẻ.",
+   "subtitle": "Tại Bến Xe",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "forest",
+   "narration": "Trong rừng, lá cây phủ kín mặt đất, Nam lo lắng vì chiếc giày xanh gần như hòa lẫn với màu lá xung quanh bước chân cậu đi.",
+   "subtitle": "Trong Rừng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Một vũng nước làm màu giày đỏ nhạt dần, Nam hoảng hốt nhấc chân lên trong lúc Linh vội lấy khăn lau khô chiếc giày ấy ngay lập tức.",
+   "subtitle": "Một Vũng Nước Làm Màu Giày Đỏ Nhạt Dần",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "forest",
+   "narration": "Ông Tư đưa Nam dải ruy băng vàng, bảo cậu buộc quanh chiếc giày đỏ để luôn nhận ra sự khác biệt giữa hai chiếc giày của mình.",
+   "subtitle": "Ông Tư Đưa Nam Dải Ruy Băng Vàng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "clock_tower",
+   "narration": "Đến tháp đồng hồ, ánh sáng kỳ lạ khiến hai chiếc giày cùng chuyển sang màu tím, Nam lập tức đứng yên không dám bước tiếp nữa đâu nhé.",
+   "subtitle": "Đến Tháp Đồng Hồ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s16",
+   "env": "clock_tower",
+   "narration": "Chuông tháp vang lên, đôi chân Nam bắt đầu nặng dần, Linh giữ vai cậu còn Ông Tư nhắc cậu thay giày dự phòng ngay lập tức đi thôi.",
+   "subtitle": "Chuông Tháp Vang Lên",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s17",
+   "env": "clock_tower",
+   "narration": "Linh lấy chiếc giày vàng dự phòng trong túi, Nam thay thật nhanh trước khi hai bàn chân bị khóa chặt hoàn toàn dưới chân tháp đồng hồ cổ.",
+   "subtitle": "Linh Lấy Chiếc Giày Vàng Dự Phòng Trong Tú",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s18",
+   "env": "clock_tower",
+   "narration": "Đôi giày xanh vàng khác màu giúp Nam bước đi trở lại, ánh sáng tím biến mất còn Linh cười vang vì kế hoạch dự phòng thành công rồi.",
+   "subtitle": "Đôi Giày Xanh Vàng Khác Màu Giúp Nam Bước",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Về nhà, Mẹ khen Nam biết chuẩn bị giày dự phòng, Linh xếp các đôi giày khác màu ngay ngắn cạnh cửa cho ngày mai dùng tiếp nhé.",
+   "subtitle": "Về Nhà",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Nếu phải mang hai chiếc giày khác màu mỗi ngày, bạn sẽ chọn màu nào? Hãy comment đôi màu yêu thích của bạn nhé mọi người ơi.",
+   "subtitle": "Nếu Phải Mang Hai Chiếc Giày Khác Màu Mỗi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

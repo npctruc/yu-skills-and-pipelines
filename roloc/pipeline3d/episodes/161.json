@@ -1,0 +1,732 @@
+{
+ "id": "161",
+ "slug": "161_bong-nguoc",
+ "title": "Bóng Ngược",
+ "hook": "NAM ĐỨNG BẤT ĐỘNG GIỮA PHỐ NHƯNG CHIẾC BÓN",
+ "rule": "LUẬT: Mọi chiếc bóng hành động ngược lại mong muốn của chủ nhân",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "street_day",
+   "narration": "Nam đứng bất động giữa phố nhưng chiếc bóng của cậu đã chạy khỏi tháp đồng hồ, cậu hoảng hốt kêu bóng mình tự bỏ đi rồi.",
+   "subtitle": "Nam Đứng Bất Động Giữa Phố Nhưng Chiếc Bón",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "ruleCard": "LUẬT: Mọi chiếc bóng hành động ngược lại mong muốn của chủ nhân"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Linh kéo Nam lùi lại và phát hiện bóng của cô cũng cử động độc lập, nó liên tục chỉ tay về phía khu rừng xa xa.",
+   "subtitle": "Linh Kéo Nam Lùi Lại Và Phát Hiện Bóng Của",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư đọc luật mới của Roloc: mọi chiếc bóng sẽ hành động ngược lại mong muốn của chủ nhân và biến mất nếu bị bắt gặp.",
+   "subtitle": "Ông Tư Đọc Luật Mới Của Roloc",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "hallway",
+   "narration": "Mẹ đóng kín cửa nhà để giữ bóng của bà ở trong, nhưng chiếc bóng vẫn tự mở cửa bước ra ngoài rồi biến mất trong hoàng hôn.",
+   "subtitle": "Mẹ Đóng Kín Cửa Nhà Để Giữ Bóng Của Bà Ở T",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "Nam thử giơ tay chào mọi người, chiếc bóng lập tức quay lưng bỏ chạy, cậu nhận ra mọi hành động đối lập đều đang diễn ra thật.",
+   "subtitle": "Nam Thử Giơ Tay Chào Mọi Người",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "street_sunset",
+   "narration": "Linh cố giữ bình tĩnh nhưng bóng của cô liên tục vẫy gọi Nam, rồi bất ngờ chạy thẳng về phía tháp đồng hồ cao vút kia.",
+   "subtitle": "Linh Cố Giữ Bình Tĩnh Nhưng Bóng Của Cô Li",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "market",
+   "narration": "Ông Tư giải thích những chiếc bóng đang tìm đường thoát khỏi chủ nhân, nếu biến mất hoàn toàn thì người thật sẽ gặp nguy hiểm lớn.",
+   "subtitle": "Ông Tư Giải Thích Những Chiếc Bóng Đang Tì",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "classroom",
+   "narration": "Cả nhóm chạy qua phố và nhìn thấy những chiếc bóng không chủ nhân đang tụ tập thành đám đông kỳ lạ trước tháp đồng hồ của thị trấn.",
+   "subtitle": "Cả Nhóm Chạy Qua Phố Và Nhìn Thấy Những Ch",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "supermarket",
+   "narration": "Mẹ phát hiện bóng của mình đang cầm chiếc chìa khóa nhà, dù bà chưa từng mang nó ra khỏi phòng khách trong ngày hôm nay.",
+   "subtitle": "Mẹ Phát Hiện Bóng Của Mình Đang Cầm Chiếc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "bus_stop",
+   "narration": "Nam quyết định đi ngược hướng chiếc bóng của mình, hy vọng có thể khiến nó quay lại thay vì tiếp tục chạy trốn khỏi cậu nữa.",
+   "subtitle": "Nam Quyết Định Đi Ngược Hướng Chiếc Bóng C",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "forest",
+   "narration": "Linh phát hiện chiếc bóng của cô đang cố viết một ký hiệu kỳ lạ lên mặt đất bằng chính đôi tay vô hình của nó.",
+   "subtitle": "Linh Phát Hiện Chiếc Bóng Của Cô Đang Cố V",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "clock_tower",
+   "narration": "Ông Tư nhận ra ký hiệu ấy giống bản đồ dưới tháp đồng hồ, nơi từng xuất hiện những hiện tượng bất thường nhất của Roloc này.",
+   "subtitle": "Ông Tư Nhận Ra Ký Hiệu Ấy Giống Bản Đồ Dướ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s13",
+   "env": "living_room",
+   "narration": "Mẹ cùng Linh tìm thấy một chiếc bóng nhỏ đang co rúm bên cạnh bức tường, nhưng nó lập tức biến mất khi cả hai nhìn thẳng vào.",
+   "subtitle": "Mẹ Cùng Linh Tìm Thấy Một Chiếc Bóng Nhỏ Đ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "hallway",
+   "narration": "Nam phát hiện chiếc bóng của mình đang đứng trước cánh cửa bí mật dưới tháp, nó liên tục ra hiệu cho cậu tiến lại gần hơn.",
+   "subtitle": "Nam Phát Hiện Chiếc Bóng Của Mình Đang Đứn",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "street_night",
+   "narration": "Ông Tư cảnh báo nếu chạm vào chiếc bóng, Nam có thể bị mắc kẹt trong thế giới đối lập phía sau cánh cửa bí mật kia.",
+   "subtitle": "Ông Tư Cảnh Báo Nếu Chạm Vào Chiếc Bóng",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "market",
+   "narration": "Nam vẫn quyết định tiến tới, còn Linh và Mẹ phối hợp giữ những chiếc bóng khác khỏi tiếp tục chạy trốn khỏi chủ nhân của chúng.",
+   "subtitle": "Nam Vẫn Quyết Định Tiến Tới",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "clock_tower",
+   "narration": "Cánh cửa bật mở, hàng trăm chiếc bóng đồng loạt lao ra kéo Nam về phía bên kia trong sự kinh hoàng của mọi người xung quanh.",
+   "subtitle": "Cánh Cửa Bật Mở",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s18",
+   "env": "clock_tower",
+   "narration": "Linh nắm chặt tay Nam, Mẹ giữ lấy Linh, còn Ông Tư dùng chiếc chìa khóa bí mật đóng sập cánh cửa đang rung chuyển dữ dội.",
+   "subtitle": "Linh Nắm Chặt Tay Nam",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Những chiếc bóng lập tức trở về đúng vị trí, nhưng từ đó tất cả đều xuất hiện thêm một vết nứt nhỏ hình tia sét kỳ lạ.",
+   "subtitle": "Những Chiếc Bóng Lập Tức Trở Về Đúng Vị Tr",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Nam nhìn chiếc bóng vừa trở lại rồi thấy nó mỉm cười trước mình, theo bạn cả nhóm nên kiểm tra hay bỏ chạy, comment nhé.",
+   "subtitle": "Nam Nhìn Chiếc Bóng Vừa Trở Lại Rồi Thấy N",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

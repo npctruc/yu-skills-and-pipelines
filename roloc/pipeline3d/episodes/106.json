@@ -1,0 +1,2955 @@
+{
+ "id": "106",
+ "slug": "106_cuoi-them-mot-ngay",
+ "title": "Cười Thật Một Lần, Được Thêm Một Ngày",
+ "hook": "ÔNG TƯ CÒN 1 NGÀY!",
+ "rule": "LUẬT: Nụ cười thật đổi được một ngày sống",
+ "philosophy": "Niềm vui không sản xuất hàng loạt được; cười để diễn và cười vì thật lòng là hai thứ khác nhau",
+ "philosophyScore": 8.4,
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "market",
+   "narration": "Bảng trên cổng chợ hiện số một: ông Tư chỉ còn một ngày nữa. Cả thị trấn im lặng, còn ông Tư thì cười, bảo một ngày là đủ dài rồi.",
+   "subtitle": "Bảng trên cổng chợ hiện số một: ông Tư chỉ còn một ngày nữa.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "bittersweet",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "cry",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "CÒN 1 NGÀY",
+    "after": "ĐỦ DÀI RỒI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10600,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bảng trên cổng chợ hiện số một: ông Tư chỉ còn một ngày nữa."
+    },
+    {
+     "at": 0.52,
+     "text": "Cả thị trấn im lặng, còn ông Tư thì cười, bảo một ngày là đủ dài rồi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1060,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 1,
+    "from": 1,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Mẹ cười mỗi sáng khi nấu cháo, cười khi Nam làm rơi bát, cười cả khi đau lưng. Số ngày của mẹ lúc nào cũng đầy một trăm.",
+   "subtitle": "Mẹ cười mỗi sáng khi nấu cháo, cười khi Nam làm rơi bát, cười cả khi đau lưng.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.65,
+       "endRy": -0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "MẸ: 100 NGÀY",
+    "after": "CƯỜI MỖI SÁNG",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants",
+    "dust"
+   ],
+   "detailSeed": 10601,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ cười mỗi sáng khi nấu cháo, cười khi Nam làm rơi bát, cười cả khi đau lưng."
+    },
+    {
+     "at": 0.52,
+     "text": "Số ngày của mẹ lúc nào cũng đầy một trăm."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 100,
+    "from": 100,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s03",
+   "env": "market",
+   "narration": "Ông Tư giảng luật: ở thị trấn Mười Ba, mỗi nụ cười thật lòng đổi được một ngày sống, cười giả thì không tính. Ông nói xong, số ngày của ông là năm mươi.",
+   "subtitle": "Ông Tư giảng luật: ở thị trấn Mười Ba, mỗi nụ cười thật lòng đổi được một ngày sống, cười giả thì không tính.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "blank",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "confused",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": 0.7,
+     "z": -2.2,
+     "ry": -0.4,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "CƯỜI THẬT +1",
+    "after": "CƯỜI GIẢ: 0",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10602,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư giảng luật: ở thị trấn Mười Ba, mỗi nụ cười thật lòng đổi được một ngày sống, cười giả thì không tính."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông nói xong, số ngày của ông là năm mươi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1062,
+    "crowdEdge": true
+   },
+   "ruleCard": "LUẬT: Nụ cười thật đổi được một ngày sống",
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 50,
+    "from": 50,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s04",
+   "env": "classroom",
+   "narration": "Nam cố cười thật to trước lớp để kiếm thêm ngày cho ông Tư, nhưng bảng không nhúc nhích. Linh nói cậu đang diễn, không phải đang vui.",
+   "subtitle": "Nam cố cười thật to trước lớp để kiếm thêm ngày cho ông Tư, nhưng bảng không nhúc nhích.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "grin",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "linh",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "worried",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": -0.2,
+     "z": -2.45,
+     "ry": -0.45,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "student"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "CƯỜI TO",
+    "after": "KHÔNG TÍNH",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 10603,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam cố cười thật to trước lớp để kiếm thêm ngày cho ông Tư, nhưng bảng không nhúc nhích."
+    },
+    {
+     "at": 0.52,
+     "text": "Linh nói cậu đang diễn, không phải đang vui."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 5,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1063,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "turn",
+    "at": 0.3
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 49,
+    "from": 50,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s05",
+   "env": "street_day",
+   "narration": "Cậu thuê người kể chuyện cười, mua bóng bay, múa giữa phố cho ông Tư xem. Ông Tư cười lịch sự, số ngày vẫn tụt xuống bốn mươi tám.",
+   "subtitle": "Cậu thuê người kể chuyện cười, mua bóng bay, múa giữa phố cho ông Tư xem.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "determined",
+     "action": "dance",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "dance",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "ongTu",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": 0.3,
+     "z": -2.1,
+     "ry": -0.35,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "balloon",
+    "label": "",
+    "before": "48 NGÀY",
+    "after": "CƯỜI LỊCH SỰ",
+    "effect": "float",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10604,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cậu thuê người kể chuyện cười, mua bóng bay, múa giữa phố cho ông Tư xem."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông Tư cười lịch sự, số ngày vẫn tụt xuống bốn mươi tám."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1064,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 48,
+    "from": 49,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s06",
+   "env": "supermarket",
+   "narration": "Nam mua đủ thứ ngon mang đến cho ông Tư, mong ông cười một cái thật lòng. Ông cảm ơn, ăn một miếng, rồi lại nhìn ra cửa sổ.",
+   "subtitle": "Nam mua đủ thứ ngon mang đến cho ông Tư, mong ông cười một cái thật lòng.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "hesitant",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -2.05,
+       "endRy": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "ongTu",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "basket",
+    "label": "",
+    "before": "47 NGÀY",
+    "after": "NHÌN RA CỬA SỔ",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "carts",
+    "priceTags",
+    "plants"
+   ],
+   "detailSeed": 10605,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam mua đủ thứ ngon mang đến cho ông Tư, mong ông cười một cái thật lòng."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông cảm ơn, ăn một miếng, rồi lại nhìn ra cửa sổ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1065,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 47,
+    "from": 48,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s07",
+   "env": "house_front",
+   "narration": "Linh hỏi ông Tư lần cuối ông cười thật là khi nào, ông bảo từ ngày vợ ông còn sống. Bà hay giấu dép của ông, rồi cười trước cả ông.",
+   "subtitle": "Linh hỏi ông Tư lần cuối ông cười thật là khi nào, ông bảo từ ngày vợ ông còn sống.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "bittersweet",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "linh",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "tender",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "photo",
+    "label": "",
+    "before": "LẦN CUỐI CƯỜI THẬT",
+    "after": "BÀ GIẤU DÉP",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 10606,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh hỏi ông Tư lần cuối ông cười thật là khi nào, ông bảo từ ngày vợ ông còn sống."
+    },
+    {
+     "at": 0.52,
+     "text": "Bà hay giấu dép của ông, rồi cười trước cả ông."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 46,
+    "from": 47,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s08",
+   "env": "market",
+   "narration": "Cả chợ tổ chức lễ hội cười, ai cũng cười, bảng ngày của mọi người đều tăng. Chỉ riêng ông Tư ngồi ở góc chợ, số ngày tụt còn bốn mươi lăm.",
+   "subtitle": "Cả chợ tổ chức lễ hội cười, ai cũng cười, bảng ngày của mọi người đều tăng.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "grin",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "teacher"
+    },
+    {
+     "who": "ongTu",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "nam",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "worried",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "stall",
+    "label": "",
+    "before": "45 NGÀY",
+    "after": "GÓC CHỢ",
+    "effect": "spin",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10607,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cả chợ tổ chức lễ hội cười, ai cũng cười, bảng ngày của mọi người đều tăng."
+    },
+    {
+     "at": 0.52,
+     "text": "Chỉ riêng ông Tư ngồi ở góc chợ, số ngày tụt còn bốn mươi lăm."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1067,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 45,
+    "from": 46,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s09",
+   "env": "street_night",
+   "narration": "Nam giận, nói luật này bất công, người buồn nhất lại là người cần ngày nhất. Linh nắm tay cậu, bảo niềm vui không ép được đâu.",
+   "subtitle": "Nam giận, nói luật này bất công, người buồn nhất lại là người cần ngày nhất.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "worried",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "44 NGÀY",
+    "after": "KHÔNG ÉP ĐƯỢC",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "lampGlow"
+   ],
+   "detailSeed": 10608,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam giận, nói luật này bất công, người buồn nhất lại là người cần ngày nhất."
+    },
+    {
+     "at": 0.52,
+     "text": "Linh nắm tay cậu, bảo niềm vui không ép được đâu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 44,
+    "from": 45,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s10",
+   "env": "living_room",
+   "narration": "Mẹ kể ngày xưa ông Tư từng cười đến rơi nước mắt vì một bát cháo loãng của vợ. Mẹ nói ông không thiếu chuyện cười, ông thiếu người để cười cùng.",
+   "subtitle": "Mẹ kể ngày xưa ông Tư từng cười đến rơi nước mắt vì một bát cháo loãng của vợ.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "tender",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "THIẾU NGƯỜI CƯỜI CÙNG",
+    "after": "BÁT CHÁO LOÃNG",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants",
+    "dust"
+   ],
+   "detailSeed": 10609,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ kể ngày xưa ông Tư từng cười đến rơi nước mắt vì một bát cháo loãng của vợ."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ nói ông không thiếu chuyện cười, ông thiếu người để cười cùng."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 30,
+    "from": 44,
+    "delta": -14,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s11",
+   "env": "house_front",
+   "narration": "Nam đến nhà ông Tư mỗi chiều, không mang quà, chỉ ngồi nghe ông kể chuyện cũ. Số ngày vẫn tụt, nhưng ông bắt đầu kể nhiều hơn.",
+   "subtitle": "Nam đến nhà ông Tư mỗi chiều, không mang quà, chỉ ngồi nghe ông kể chuyện cũ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "ongTu",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "blank",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "29 NGÀY",
+    "after": "NGỒI NGHE KỂ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 10610,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam đến nhà ông Tư mỗi chiều, không mang quà, chỉ ngồi nghe ông kể chuyện cũ."
+    },
+    {
+     "at": 0.52,
+     "text": "Số ngày vẫn tụt, nhưng ông bắt đầu kể nhiều hơn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 29,
+    "from": 30,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s12",
+   "env": "street_day",
+   "narration": "Một hôm Nam làm rơi chiếc dép xuống mương, lội xuống vớt, ướt sũng như chuột. Ông Tư nhìn, khóe miệng nhích lên, nhưng chưa thành nụ cười.",
+   "subtitle": "Một hôm Nam làm rơi chiếc dép xuống mương, lội xuống vớt, ướt sũng như chuột.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "embarrassed",
+     "action": "fall",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "fall",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "ongTu",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": 0.2,
+     "z": -1.7,
+     "ry": -0.6,
+     "expr": "smile",
+     "action": "clap",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "clap",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "footstep",
+    "label": "",
+    "before": "28 NGÀY",
+    "after": "ƯỚT SŨNG",
+    "effect": "fall",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10611,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Một hôm Nam làm rơi chiếc dép xuống mương, lội xuống vớt, ướt sũng như chuột."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông Tư nhìn, khóe miệng nhích lên, nhưng chưa thành nụ cười."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1071,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 28,
+    "from": 29,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s13",
+   "env": "market",
+   "narration": "Số ngày của ông Tư còn hai mươi, cả chợ bắt đầu lo lắng thật sự. Nam hứa sẽ làm ông cười trước khi hết ngày, dù phải làm trò gì đi nữa.",
+   "subtitle": "Số ngày của ông Tư còn hai mươi, cả chợ bắt đầu lo lắng thật sự.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "determined",
+     "action": "raise_hand",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "raise_hand",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "ongTu",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "sad",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "worried",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "20 NGÀY",
+    "after": "NAM HỨA",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10612,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Số ngày của ông Tư còn hai mươi, cả chợ bắt đầu lo lắng thật sự."
+    },
+    {
+     "at": 0.52,
+     "text": "Nam hứa sẽ làm ông cười trước khi hết ngày, dù phải làm trò gì đi nữa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1072,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 20,
+    "from": 28,
+    "delta": -8,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s14",
+   "env": "classroom",
+   "narration": "Nam tập kể chuyện cười cả tuần, kể cho lớp nghe, ai cũng cười trừ ông Tư. Ông bảo chuyện cười của cháu hay, nhưng ông nghe bằng tai, không nghe bằng lòng.",
+   "subtitle": "Nam tập kể chuyện cười cả tuần, kể cho lớp nghe, ai cũng cười trừ ông Tư.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "grin",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "ongTu",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "npc",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "student"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "12 NGÀY",
+    "after": "NGHE BẰNG TAI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 10613,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam tập kể chuyện cười cả tuần, kể cho lớp nghe, ai cũng cười trừ ông Tư."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông bảo chuyện cười của cháu hay, nhưng ông nghe bằng tai, không nghe bằng lòng."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 5,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1073,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 12,
+    "from": 20,
+    "delta": -8,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s15",
+   "env": "street_sunset",
+   "narration": "Còn năm ngày, ông Tư tự tay sửa lại chiếc ghế cũ của vợ, đặt cạnh ghế của mình. Ông nói nếu còn ít ngày, ông muốn ngồi đúng chỗ cũ.",
+   "subtitle": "Còn năm ngày, ông Tư tự tay sửa lại chiếc ghế cũ của vợ, đặt cạnh ghế của mình.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "tender",
+     "action": "kneel_look",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "kneel_look",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "5 NGÀY",
+    "after": "GHẾ CỦA BÀ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10614,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Còn năm ngày, ông Tư tự tay sửa lại chiếc ghế cũ của vợ, đặt cạnh ghế của mình."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông nói nếu còn ít ngày, ông muốn ngồi đúng chỗ cũ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1074,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 5,
+    "from": 12,
+    "delta": -7,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s16",
+   "env": "house_front",
+   "narration": "Còn hai ngày, Nam mang đến bát cháo loãng nấu theo cách của mẹ, đặt trước mặt ông Tư. Ông nếm một muỗng, tay run run, mắt đỏ lên.",
+   "subtitle": "Còn hai ngày, Nam mang đến bát cháo loãng nấu theo cách của mẹ, đặt trước mặt ông Tư.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "hesitant",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "ongTu",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "cry",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "2 NGÀY",
+    "after": "CHÁO LOÃNG",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 10615,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Còn hai ngày, Nam mang đến bát cháo loãng nấu theo cách của mẹ, đặt trước mặt ông Tư."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông nếm một muỗng, tay run run, mắt đỏ lên."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 2,
+    "from": 5,
+    "delta": -3,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s17",
+   "env": "market",
+   "narration": "Ngày cuối cùng, bảng trên cổng chợ hiện số một, cả thị trấn nín thở. Ông Tư ngồi giữa chợ, chiếc ghế của bà đặt ngay bên cạnh.",
+   "subtitle": "Ngày cuối cùng, bảng trên cổng chợ hiện số một, cả thị trấn nín thở.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": 0.3,
+     "z": -2.1,
+     "ry": -0.35,
+     "expr": "cry",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "1 NGÀY",
+    "after": "NÍN THỞ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10616,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ngày cuối cùng, bảng trên cổng chợ hiện số một, cả thị trấn nín thở."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông Tư ngồi giữa chợ, chiếc ghế của bà đặt ngay bên cạnh."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1076,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 1,
+    "from": 2,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s18",
+   "env": "market",
+   "narration": "Nam chạy đến, dép văng một chiếc, ngã sõng soài trước mặt ông Tư đúng như bà ngày xưa giấu dép. Ông Tư bật cười thật to, nước mắt chảy xuống, bảng nhảy lên hai ngày.",
+   "subtitle": "Nam chạy đến, dép văng một chiếc, ngã sõng soài trước mặt ông Tư đúng như bà ngày xưa giấu dép.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "embarrassed",
+     "action": "fall",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "fall",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "ongTu",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "grin",
+     "action": "laugh",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "laugh",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "linh",
+     "x": 0.2,
+     "z": -1.7,
+     "ry": -0.6,
+     "expr": "smile",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "2 NGÀY",
+    "after": "CƯỜI THẬT RỒI",
+    "effect": "appear",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10617,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam chạy đến, dép văng một chiếc, ngã sõng soài trước mặt ông Tư đúng như bà ngày xưa giấu dép."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông Tư bật cười thật to, nước mắt chảy xuống, bảng nhảy lên hai ngày."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1077,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 2,
+    "from": 1,
+    "delta": 1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s19",
+   "env": "house_front",
+   "narration": "Chiều ấy ông Tư cười thêm lần nữa khi Linh giấu chiếc dép còn lại của Nam. Số ngày thành ba, ít thôi, nhưng là ba ngày ông tự cười mà có.",
+   "subtitle": "Chiều ấy ông Tư cười thêm lần nữa khi Linh giấu chiếc dép còn lại của Nam.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "smile",
+     "action": "laugh",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "laugh",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "smile",
+     "action": "shrug",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "shrug",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "3 NGÀY",
+    "after": "TỰ CƯỜI MÀ CÓ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 10618,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Chiều ấy ông Tư cười thêm lần nữa khi Linh giấu chiếc dép còn lại của Nam."
+    },
+    {
+     "at": 0.52,
+     "text": "Số ngày thành ba, ít thôi, nhưng là ba ngày ông tự cười mà có."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 3,
+    "from": 2,
+    "delta": 1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s20",
+   "env": "market",
+   "narration": "Nam hỏi bạn: lần cuối bạn cười thật lòng, không diễn cho ai xem, là khi nào? Comment nhé.",
+   "subtitle": "Nam hỏi bạn: lần cuối bạn cười thật lòng, không diễn cho ai xem, là khi nào? Comment nhé.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "ongTu",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "CƯỜI THẬT LẦN CUỐI",
+    "after": "COMMENT!",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10619,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam hỏi bạn: lần cuối bạn cười thật lòng, không diễn cho ai xem, là khi nào? Comment nhé."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1079,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "😊 NGÀY CỦA ÔNG TƯ",
+    "max": 100,
+    "total": 3,
+    "from": 3,
+    "delta": 0,
+    "at": 0.52
+   }
+  }
+ ]
+}

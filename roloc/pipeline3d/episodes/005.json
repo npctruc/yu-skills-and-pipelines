@@ -1,0 +1,481 @@
+{
+ "id": "005",
+ "slug": "005_nha-khong-so",
+ "title": "Nhà không số",
+ "hook": "NGÔI NHÀ KHÔNG SỐ, GÕ CỬA LÀ CÓ NGƯỜI MỞ.",
+ "rule": "LUẬT: GÕ NHÀ KHÔNG SỐ LÀ GẶP BẠN NGÀY MAI",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "street_day",
+   "narration": "Ở thế giới này nè, nhà nào không có số thì đừng gõ cửa, nhất là buổi sáng.",
+   "subtitle": "Ở thế giới này, nhà không có số thì đừng gõ cửa.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "ruleCard": "LUẬT: GÕ NHÀ KHÔNG SỐ LÀ GẶP BẠN NGÀY MAI"
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Nam tò mò gõ ba cái, ông Tư ngăn không kịp, cửa đã hé mở.",
+   "subtitle": "Nam gõ ba cái, ông Tư ngăn không kịp, cửa hé mở.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "knock"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.0
+    ],
+    "to": [
+     0,
+     2.35,
+     7.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.6
+    ]
+   },
+   "sfx": [
+    {
+     "name": "knock",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "props": {
+    "noNumber": true
+   }
+  },
+  {
+   "id": "s03",
+   "env": "door_interior",
+   "narration": "Người mở cửa là chính Nam, tóc xanh dựng nổi, chỉ khác là mặc áo ngày mai.",
+   "subtitle": "Người mở cửa là chính Nam của ngày mai.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "dist": 1.4,
+     "at": 0.15,
+     "span": 0.6
+    },
+    {
+     "who": "banSao",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "appear",
+     "at": 0.45
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.4,
+     6.4
+    ],
+    "to": [
+     0,
+     2.15,
+     5.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -4.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "creak",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s04",
+   "env": "door_interior",
+   "narration": "Nam hỏi đề kiểm tra ngày mai, bản kia cười bảo, học bài trang mười ba nha.",
+   "subtitle": "Nam hỏi đề kiểm tra, bản kia bảo học trang mười ba.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "banSao",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.4,
+     6.4
+    ],
+    "to": [
+     0,
+     2.15,
+     5.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -4.0
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s05",
+   "env": "classroom",
+   "narration": "Hôm sau Nam làm bài ngon lành, còn khoe Linh là mình biết trước tương lai.",
+   "subtitle": "Hôm sau Nam làm bài ngon, khoe biết trước tương lai.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.7,
+     7.6
+    ],
+    "to": [
+     0,
+     2.45,
+     6.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Chiều đó Nam dẫn Linh quay lại, gõ cửa lần nữa để hỏi chuyện tình cảm.",
+   "subtitle": "Chiều đó Nam dẫn Linh quay lại gõ cửa lần nữa.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "knock"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "dist": 1.4,
+     "at": 0.15,
+     "span": 0.6
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.0
+    ],
+    "to": [
+     0,
+     2.35,
+     7.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.6
+    ]
+   },
+   "sfx": [
+    {
+     "name": "knock",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "props": {
+    "noNumber": true
+   }
+  },
+  {
+   "id": "s07",
+   "env": "door_interior",
+   "narration": "Cửa mở, Linh ngày mai bước ra, mắt đỏ hoe, bảo đừng tin Nam của hôm nay.",
+   "subtitle": "Linh ngày mai bước ra: đừng tin Nam của hôm nay.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "appear",
+     "at": 0.45
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.4,
+     6.4
+    ],
+    "to": [
+     0,
+     2.15,
+     5.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -4.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s08",
+   "env": "street_dawn",
+   "narration": "Sáng hôm sau Linh vẫn vui vẻ, chẳng nhớ gì, chỉ Nam là lo lắng cả ngày.",
+   "subtitle": "Sáng hôm sau Linh vui vẻ, chỉ Nam lo cả ngày.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": -0.40000000000000013,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": 1.2,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": -0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.2
+    ],
+    "to": [
+     0,
+     2.4,
+     8.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s09",
+   "env": "house_front",
+   "narration": "Ông Tư hỏi, nếu ngày mai gõ cửa nhà cháu, cháu có dám mở không?",
+   "subtitle": "Ông Tư hỏi: ngày mai gõ cửa, cháu dám mở không?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0,
+     "expr": "scared",
+     "action": "turn",
+     "toRy": 2.6,
+     "at": 0.35,
+     "span": 0.45
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.0
+    ],
+    "to": [
+     0,
+     2.35,
+     7.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.6
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "props": {
+    "noNumber": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,597 @@
+{
+ "id": "172",
+ "slug": "172_ngay-bong-cua-ai-cung-di-truoc-mot-buoc",
+ "title": "Ngày bóng của ai cũng đi trước một bước",
+ "hook": "BÓNG CỦA NAM TỰ BƯỚC RA CỔNG TRƯỚC KHI CẬU",
+ "rule": "LUẬT: Hôm nay ở Roloc, bóng của mỗi người sẽ đi trước chủ nhân đúng một bước và làm tr",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Bóng của Nam tự bước ra cổng trước khi cậu nhúc nhích. Nam nói: Bóng của con đi đâu vậy, con còn chưa bước mà!",
+   "subtitle": "Bóng Của Nam Tự Bước Ra Cổng Trước Khi Cậu",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Hôm nay ở Roloc, bóng của mỗi người sẽ đi trước chủ nhân đúng một bước và làm tr"
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Bóng Linh giơ tay chào trước, Linh mới giơ tay theo sau. Linh nói: Bóng em chào trước em luôn, nhanh dữ vậy trời?",
+   "subtitle": "Bóng Linh Giơ Tay Chào Trước, Linh Mới Giơ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Mẹ nhìn bóng mình rót nước trước rồi mỉm cười. Mẹ nói: Luật hôm nay: bóng đi trước chủ một bước, làm trước mọi việc.",
+   "subtitle": "Mẹ Nhìn Bóng Mình Rót Nước Trước Rồi Mỉm C",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Bóng Ông Tư nhảy điệu lạ, ông cười rồi nhảy theo. Ông Tư nói: Bóng già mà nhảy sung hơn ông nữa, hay thiệt!",
+   "subtitle": "Bóng Ông Tư Nhảy Điệu Lạ, Ông Cười Rồi Nhả",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Bóng Nam mở tủ lạnh trước, cậu vội chạy theo đóng lại. Nam nói: Con chưa đói mà bóng đã đòi ăn rồi kìa mẹ!",
+   "subtitle": "Bóng Nam Mở Tủ Lạnh Trước, Cậu Vội Chạy Th",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Bóng Linh lấy bánh trước, Linh cầm bánh theo sau y hệt. Linh nói: Bóng chọn bánh ngon nhất, em đành ăn theo bóng thôi.",
+   "subtitle": "Bóng Linh Lấy Bánh Trước, Linh Cầm Bánh Th",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "house_front",
+   "narration": "Bóng Mẹ bước ra đường trước, xe đạp thắng gấp né tránh. Mẹ nói: Bóng đi trước nguy hiểm quá, mọi người phải cẩn thận.",
+   "subtitle": "Bóng Mẹ Bước Ra Đường Trước, Xe Đạp Thắng",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "house_front",
+   "narration": "Ông Tư đứng yên, bóng ông cũng dừng lại chờ. Ông Tư nói: Muốn bóng ngoan thì mình phải bình tĩnh trước đã. Cả nhà nhìn nhau đầy ngạc nhiên trước luật kỳ lạ hôm nay.",
+   "subtitle": "Ông Tư Đứng Yên, Bóng Ông Cũng Dừng Lại Ch",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "street_day",
+   "narration": "Bóng Nam chạy trước kéo cậu chạy theo không kịp thở. Nam nói: Bóng chạy nhanh vậy, con đuổi theo muốn đứt hơi! Ai cũng tò mò muốn xem chuyện lạ này sẽ đi tới đâu.",
+   "subtitle": "Bóng Nam Chạy Trước Kéo Cậu Chạy Theo Khôn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "market",
+   "narration": "Bóng Linh chỉ vào sạp trái cây trước, Linh mua theo. Linh nói: Bóng em mê xoài chín, em mua luôn cho khỏi cãi.",
+   "subtitle": "Bóng Linh Chỉ Vào Sạp Trái Cây Trước, Linh",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "market",
+   "narration": "Mẹ nhìn bóng người bán cân hàng trước để kiểm tra. Mẹ nói: Nhìn bóng làm trước, mình biết ngay cân có đúng không.",
+   "subtitle": "Mẹ Nhìn Bóng Người Bán Cân Hàng Trước Để K",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "forest",
+   "narration": "Bóng Ông Tư tập dưỡng sinh trước, ông tập theo nhịp nhàng. Ông Tư nói: Có bóng tập mẫu, ông khỏi cần huấn luyện viên nữa!",
+   "subtitle": "Bóng Ông Tư Tập Dưỡng Sinh Trước, Ông Tập",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Nam nhảy lên, bóng đã nhảy từ trước một giây. Nam nói: Bóng biết trước con nhảy, cứ như đọc được suy nghĩ vậy!",
+   "subtitle": "Nam Nhảy Lên, Bóng Đã Nhảy Từ Trước Một Gi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s14",
+   "env": "supermarket",
+   "narration": "Bóng Linh đưa tiền trước, Linh lục túi mãi mới thấy ví. Linh nói: Bóng trả tiền nhanh hơn em, em quê quá đi mất.",
+   "subtitle": "Bóng Linh Đưa Tiền Trước, Linh Lục Túi Mãi",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "supermarket",
+   "narration": "Mẹ dặn hai con đi chậm để bóng không gây rối. Mẹ nói: Đi chậm thôi các con, bóng đi trước nhưng mình quyết định.",
+   "subtitle": "Mẹ Dặn Hai Con Đi Chậm Để Bóng Không Gây R",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "bus_stop",
+   "narration": "Bóng mọi người xếp hàng trước, người thật đứng sau ngơ ngác. Ông Tư nói: Hàng bóng ngay ngắn hơn hàng người, nhìn buồn cười ghê!",
+   "subtitle": "Bóng Mọi Người Xếp Hàng Trước, Người Thật",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "bus_stop",
+   "narration": "Nam nhìn bóng tài xế giơ tay trước nên kịp lên xe. Nam nói: Nhờ bóng báo trước, con không bị lỡ chuyến xe rồi!",
+   "subtitle": "Nam Nhìn Bóng Tài Xế Giơ Tay Trước Nên Kịp",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Cả nhà ngồi xem bóng của mình diễn kịch trên tường. Mẹ nói: Bóng đi trước một bước, nhưng gia đình vẫn đi cùng nhau.",
+   "subtitle": "Cả Nhà Ngồi Xem Bóng Của Mình Diễn Kịch Tr",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Bóng Ông Tư cúi chào trước, ông cúi theo thật trang trọng. Ông Tư nói: Bóng lịch sự vậy, ông cũng phải lịch sự theo thôi!",
+   "subtitle": "Bóng Ông Tư Cúi Chào Trước, Ông Cúi Theo T",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Linh đứng cạnh bóng mình, cả hai cùng vẫy tay. Linh nói: Nếu bóng của bạn đi trước bạn một bước, bạn muốn nó làm gì trước? Comment nha!",
+   "subtitle": "Linh Đứng Cạnh Bóng Mình, Cả Hai Cùng Vẫy",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

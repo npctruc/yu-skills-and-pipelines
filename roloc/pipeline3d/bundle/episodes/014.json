@@ -1,0 +1,464 @@
+{
+ "id": "014",
+ "slug": "014_an-la-nho",
+ "title": "Ăn là nhớ",
+ "hook": "NAM ĂN MỘT MIẾNG BÁNH, BỖNG NHỚ CHUYỆN CỦA ÔNG TƯ THỜI TRẺ.",
+ "rule": "LUẬT: ĂN MÓN AI NẤU LÀ NHỚ KỶ NIỆM CỦA NGƯỜI ĐÓ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Ở thế giới này, cứ ăn món ai nấu là nhớ kỷ niệm đẹp nhất của người đó nè.",
+   "subtitle": "Ở thế giới này, ăn là nhớ kỷ niệm!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0.4,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0.1,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55,
+   "ruleCard": "LUẬT: ĂN MÓN AI NẤU LÀ NHỚ KỶ NIỆM CỦA NGƯỜI ĐÓ"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Nam ăn canh Mẹ nấu, thấy Mẹ trẻ trung cười bên bố dưới phố đầy nắng.",
+   "subtitle": "Kỷ niệm của mẹ thật đẹp.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.4,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0.1,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s03",
+   "env": "street_day",
+   "narration": "Linh ăn bánh Nam làm, nhớ cảnh cậu tập xe đạp ngã mà vẫn cười toe.",
+   "subtitle": "Nam từng ngã xe đạp!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "nam",
+     "x": -0.40000000000000013,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": 1.2,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": -0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s04",
+   "env": "house_front",
+   "narration": "Hai đứa rủ ông Tư nấu chè, hy vọng ăn xong sẽ biết bí mật thời trẻ của ông.",
+   "subtitle": "Bí mật của ông Tư là gì?",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.0
+    ],
+    "to": [
+     0,
+     2.35,
+     7.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.6
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55,
+   "props": {
+    "noNumber": true
+   }
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Ăn miếng đầu, Nam thấy ông Tư trẻ đứng chờ một cô gái ở bến xe buýt.",
+   "subtitle": "Ông Tư từng chờ ai?",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "back_away",
+     "dist": 1.4,
+     "at": 0.15,
+     "span": 0.6
+    }
+   ],
+   "camera": {
+    "from": [
+     0.4,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0.1,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s06",
+   "env": "bus_stop",
+   "narration": "Cô gái không tới, ông vẫn giữ chiếc khăn hồng suốt mấy chục năm trời luôn nha.",
+   "subtitle": "Ông giữ khăn mấy chục năm.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0,
+     "expr": "sad",
+     "action": "turn",
+     "toRy": 2.6,
+     "at": 0.35,
+     "span": 0.45
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s07",
+   "env": "living_room",
+   "narration": "Linh nhìn khăn, bỗng nhận ra bà ngoại mình cũng giữ chiếc khăn giống hệt vậy.",
+   "subtitle": "Khăn giống hệt của bà!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.4,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0.1,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s08",
+   "env": "house_front",
+   "narration": "Mẹ mời bà tới, hai người già gặp lại, cười như chưa từng xa cách ngày nào.",
+   "subtitle": "Gặp lại sau mấy chục năm!",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.0
+    ],
+    "to": [
+     0,
+     2.35,
+     7.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.6
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "props": {
+    "noNumber": true
+   }
+  },
+  {
+   "id": "s09",
+   "env": "street_dawn",
+   "narration": "Một món ăn giữ cả đời người, bạn muốn nếm kỷ niệm đẹp nhất của ai nhất?",
+   "subtitle": "Bạn muốn nếm kỷ niệm của ai?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": -0.40000000000000013,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": 1.2,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": -0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.2
+    ],
+    "to": [
+     0,
+     2.4,
+     8.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  }
+ ]
+}

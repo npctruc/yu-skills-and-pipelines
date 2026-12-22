@@ -1,0 +1,629 @@
+{
+ "id": "180",
+ "slug": "180_ngay-moi-nguoi-chi-noi-duoc-bang-cau-hoi",
+ "title": "Ngày mọi người chỉ nói được bằng câu hỏi",
+ "hook": "NAM ĐỊNH NÓI CHÀO BUỔI SÁNG, MIỆNG TỰ THÀN",
+ "rule": "LUẬT: Hôm nay ở Roloc, mọi người chỉ nói được bằng câu hỏi, ai nói câu khẳng định sẽ b",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam định nói chào buổi sáng, miệng tự thành câu hỏi. Nam nói: Sao con chỉ nói được câu hỏi vậy mẹ ơi? Ai cũng tò mò muốn xem chuyện lạ này sẽ đi tới đâu.",
+   "subtitle": "Nam Định Nói Chào Buổi Sáng, Miệng Tự Thàn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Hôm nay ở Roloc, mọi người chỉ nói được bằng câu hỏi, ai nói câu khẳng định sẽ b"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Linh hỏi Nam có đói không, cười khúc khích. Linh nói: Anh Nam có muốn ăn sáng với em không nè? Nam và Linh liếc nhau, vừa hồi hộp vừa thích thú vô cùng.",
+   "subtitle": "Linh Hỏi Nam Có Đói Không, Cười Khúc Khích",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Mẹ đọc thông báo luật mới bằng một câu hỏi dài. Mẹ nói: Luật hôm nay là mọi người chỉ nói bằng câu hỏi phải không?",
+   "subtitle": "Mẹ Đọc Thông Báo Luật Mới Bằng Một Câu Hỏi",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Ông Tư hỏi ai muốn uống trà, cười ha hả. Ông Tư nói: Ai muốn uống trà với ông cho vui buổi sáng không?",
+   "subtitle": "Ông Tư Hỏi Ai Muốn Uống Trà, Cười Ha Hả",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "house_front",
+   "narration": "Nam nói khẳng định trời đẹp, lập tức nấc cụt ba lần. Nam nói: Sao con nói một câu mà nấc cụt ba lần vậy?",
+   "subtitle": "Nam Nói Khẳng Định Trời Đẹp, Lập Tức Nấc C",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Linh hỏi Nam có cần nước không, đưa ly nước. Linh nói: Anh uống nước cho hết nấc cụt được không nè? Cả nhà ngắm nhìn thật kỹ, sợ bỏ lỡ khoảnh khắc kỳ lạ này.",
+   "subtitle": "Linh Hỏi Nam Có Cần Nước Không, Đưa Ly Nướ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "house_front",
+   "narration": "Mẹ hỏi hàng xóm hôm nay có khỏe không, mỉm cười. Mẹ nói: Hôm nay chị có khỏe không, có cần em giúp gì không?",
+   "subtitle": "Mẹ Hỏi Hàng Xóm Hôm Nay Có Khỏe Không, Mỉm",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "house_front",
+   "narration": "Ông Tư hỏi cháu có nhớ nói bằng câu hỏi không. Ông Tư nói: Các cháu nhớ nói bằng câu hỏi để khỏi nấc cụt chưa?",
+   "subtitle": "Ông Tư Hỏi Cháu Có Nhớ Nói Bằng Câu Hỏi Kh",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "street_day",
+   "narration": "Cả phố toàn tiếng hỏi nhau, ai cũng cười vui. Nam nói: Sao cả phố hôm nay ai cũng hỏi nhau vậy trời? Khoảnh khắc ấy khiến cả nhà gần nhau hơn bao giờ hết.",
+   "subtitle": "Cả Phố Toàn Tiếng Hỏi Nhau, Ai Cũng Cười V",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "market",
+   "narration": "Linh hỏi người bán xoài có ngọt không, mắt sáng rực. Linh nói: Cô ơi, xoài hôm nay có ngọt và thơm không cô?",
+   "subtitle": "Linh Hỏi Người Bán Xoài Có Ngọt Không, Mắt",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "market",
+   "narration": "Mẹ hỏi giá rau bằng câu hỏi lịch sự, người bán cười. Mẹ nói: Rau này bao nhiêu một bó vậy chị bán hàng ơi?",
+   "subtitle": "Mẹ Hỏi Giá Rau Bằng Câu Hỏi Lịch Sự, Người",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "forest",
+   "narration": "Ông Tư hỏi bạn cờ có muốn chơi thêm ván nữa không. Ông Tư nói: Ông bạn có muốn chơi thêm một ván cờ nữa không?",
+   "subtitle": "Ông Tư Hỏi Bạn Cờ Có Muốn Chơi Thêm Ván Nữ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Nam hỏi Linh có mệt không, Linh lắc đầu cười. Nam nói: Em có mệt không, mình nghỉ một chút được không? Cả góc phố xôn xao, người đi đường cũng dừng lại nhìn theo.",
+   "subtitle": "Nam Hỏi Linh Có Mệt Không, Linh Lắc Đầu Cư",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s14",
+   "env": "supermarket",
+   "narration": "Linh nói khẳng định mua sữa, nấc cụt ba lần liên tục. Linh nói: Sao em nói mua sữa mà nấc cụt hoài vậy bác?",
+   "subtitle": "Linh Nói Khẳng Định Mua Sữa, Nấc Cụt Ba Lầ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "supermarket",
+   "narration": "Mẹ hỏi Linh có đỡ nấc chưa, xoa lưng cho con. Mẹ nói: Con đỡ nấc cụt chưa, mẹ mua nước cho con nhé?",
+   "subtitle": "Mẹ Hỏi Linh Có Đỡ Nấc Chưa, Xoa Lưng Cho C",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "bus_stop",
+   "narration": "Hành khách hỏi nhau xe tới chưa, bến xe rộn tiếng hỏi. Ông Tư nói: Xe buýt sắp tới chưa vậy mọi người ơi?",
+   "subtitle": "Hành Khách Hỏi Nhau Xe Tới Chưa, Bến Xe Rộ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "bus_stop",
+   "narration": "Nam hỏi tài xế xe có còn chỗ không, được gật đầu. Nam nói: Bác tài ơi, xe mình còn chỗ cho cả nhà con không?",
+   "subtitle": "Nam Hỏi Tài Xế Xe Có Còn Chỗ Không, Được G",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Cả nhà ăn cơm, hỏi thăm nhau bằng câu hỏi ấm áp. Mẹ nói: Hôm nay cả nhà mình có vui không các con?",
+   "subtitle": "Cả Nhà Ăn Cơm, Hỏi Thăm Nhau Bằng Câu Hỏi",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Ông Tư hỏi ai là người vui tính nhất nhà, cả nhà cười. Ông Tư nói: Ai là người vui tính nhất nhà mình vậy các cháu?",
+   "subtitle": "Ông Tư Hỏi Ai Là Người Vui Tính Nhất Nhà,",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Linh vẫy tay, hỏi khán giả bằng câu hỏi cuối ngày. Linh nói: Nếu chỉ nói được bằng câu hỏi, bạn sẽ hỏi gì đầu tiên? Comment cho mình biết được không?",
+   "subtitle": "Linh Vẫy Tay, Hỏi Khán Giả Bằng Câu Hỏi Cu",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

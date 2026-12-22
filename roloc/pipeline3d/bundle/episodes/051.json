@@ -1,0 +1,732 @@
+{
+ "id": "051",
+ "slug": "051_bua-com-thieu-mot-nguoi",
+ "title": "Bữa Cơm Thiếu Một Người",
+ "hook": "BÀ ĐÃ MẤT 3 NĂM.",
+ "rule": "LUẬT: Khi một gia đình vô tình dọn thừa một bộ bát đũa, người thân đã bị lãn",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Mẹ: “Nhà mình chỉ có bốn người… sao bà lại ngồi đây? Cả nhà nhìn bà nội đang ngồi ở ghế trống, tay cầm đũa.",
+   "subtitle": "Bà Đã Mất 3 Năm.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Khi một gia đình vô tình dọn thừa một bộ bát đũa, người thân đã bị lãn"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Nam: “Con chỉ dọn thêm một bộ bát thôi mà! Nam lùi khỏi bàn, làm rơi chiếc thìa. Zoom nhanh vào bộ bát thứ năm.",
+   "subtitle": "Một Bộ Bát Thừa.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Bà nội: “Ghế thừa gọi người bị quên. Trước khi cơm nguội, phải gọi đúng tên bà. Hơi nóng trên bát cơm bắt đầu tan.",
+   "subtitle": "Luật: Gọi Tên Trước Khi Cơm Nguội.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Bố: “Mẹ… mẹ tên là gì? Bố đưa tay nhưng không dám chạm vào bà. Âm thanh trầm xuống. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Bố Không Nhớ Tên Bà.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "Linh: “Ảnh của bà đâu rồi? Hai anh em mở album, mọi khuôn mặt bà đều mờ trắng. Ảnh nhiễu sóng. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Ký Ức Đang Biến Mất.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "hallway",
+   "narration": "Mẹ: “Ngày xưa bà hay gọi con bằng biệt danh gì? Nam nhìn những vết bút chì đo chiều cao trên tường.",
+   "subtitle": "Biệt Danh Tuổi Thơ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "living_room",
+   "narration": "Bà nội: “Linh còn nhớ món bà nấu mỗi Tết không? Linh nhìn nồi canh, lắc đầu. Mùi hương hiện thành vệt sáng mờ.",
+   "subtitle": "Món Ăn Cũng Bị Quên.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "house_front",
+   "narration": "Hàng xóm: “Nhà cháu từ trước đến nay chỉ có bốn người mà. Hàng xóm đóng cửa, không nhận ra bà đang đứng sau Nam.",
+   "subtitle": "Người Ngoài Đã Quên Bà.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "living_room",
+   "narration": "Bố: “Mẹ họ Trần… tên bắt đầu bằng chữ H? Mỗi lần đoán sai, một chiếc ghế mất bóng. Bóng ghế tan thành bụi.",
+   "subtitle": "Đoán Sai: Mất Thêm Ký Ức.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "bedroom",
+   "narration": "Nam: “Sao mình không nhớ giọng bà nữa? Nam nghe đoạn ghi âm cũ nhưng chỉ còn tiếng rè. Sóng âm phẳng dần.",
+   "subtitle": "Giọng Nói Biến Mất.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "Mẹ: “Mẹ từng dạy con khâu chiếc áo này. Mẹ chạm vào đường chỉ vụng về trên tay áo. Ánh sáng ấm quanh tay mẹ.",
+   "subtitle": "Ký Ức Trong Đường Chỉ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "hallway",
+   "narration": "Linh: “Em nhớ bà hay giấu kẹo trong hộp thiếc. Linh mở hộp thiếc cũ, bên trong có một mảnh giấy.",
+   "subtitle": "Hộp Kẹo Của Bà.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "hallway",
+   "narration": "Nam: “Giấy chỉ ghi: ‘Cho thằng Tí Mít’. Nam ôm mảnh giấy vào ngực. Hồi ức tuổi thơ lóe sáng. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Tí Mít Là Minh.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "living_room",
+   "narration": "Bà nội: “Con nhớ biệt danh, nhưng chưa nhớ tên bà. Hơi nóng trên bát cơm gần như biến mất. Nhiệt độ phòng giảm, hơi thở hóa sương.",
+   "subtitle": "Cơm Sắp Nguội.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Bố: “Ngày cưới, mẹ ký tên vào khăn tay của anh. Bố lấy chiếc khăn thêu trong ngăn kéo. Camera zoom vào góc khăn.",
+   "subtitle": "Chữ Ký Của Bà.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Mẹ: “Chữ thêu bị tháo mất một nét… Cả nhà ghép các mảnh ký ức: họ Trần, chữ H, biệt danh Tí Mít.",
+   "subtitle": "Ghép Lại Ký Ức.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Nam: “Bà là Trần Thu Hà! Bà nội bật khóc, mọi bức ảnh trong nhà hiện rõ trở lại. Ánh sáng vàng lan khắp phòng.",
+   "subtitle": "Đã Gọi Đúng Tên.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Bà nội: “Mẹ không giận vì bị quên. Mẹ chỉ sợ các con quên nhau. Bố quỳ xuống ôm lấy bà nhưng vòng tay xuyên qua khoảng không.",
+   "subtitle": "Đừng Quên Nhau.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Linh: “Từ nay mình vẫn để một ghế cho bà nhé? Cả nhà cùng ăn, chiếc ghế trống vẫn được đặt ngay ngắn.",
+   "subtitle": "Một Chỗ Cho Người Thương.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Nam: “Nếu tối nay nhà bạn thừa một bộ bát, bạn sẽ gọi tên ai đầu tiên? Nam nhìn vào camera, phía sau là bóng bà nội mỉm cười.",
+   "subtitle": "Bạn Sẽ Gọi Tên Ai? Comment Nhé.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

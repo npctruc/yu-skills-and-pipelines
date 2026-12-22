@@ -1,0 +1,727 @@
+{
+ "id": "029",
+ "slug": "029_phong-cho-ky-uc",
+ "title": "Phòng chờ ký ức",
+ "hook": "NAM MỞ MẮT RA, CẬU THÀNH BÉ TÓC HỒNG ĐANG KHÓC Ở GA.",
+ "rule": "LUẬT: NGỒI GHẾ NHÀ GA, SỐNG LẠI KÝ ỨC NGƯỜI TRƯỚC",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "bus_stop",
+   "narration": "Nam ngồi xuống ghế nhà ga, mở mắt ra cậu thành bé tóc hồng đang khóc nức nở giữa sân ga. Tim cậu đập loạn lên.",
+   "subtitle": "Nam thành bé tóc hồng khóc ở ga!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "sit"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "ruleCard": "LUẬT: NGỒI GHẾ NHÀ GA, SỐNG LẠI KÝ ỨC NGƯỜI TRƯỚC"
+  },
+  {
+   "id": "s02",
+   "env": "bus_stop",
+   "narration": "Linh kéo cậu dậy thật nhanh: Đừng ngồi lâu, đó là ký ức của tớ, cậu không được xem đâu! Nam ngơ ngác chưa hiểu gì.",
+   "subtitle": "Đó là ký ức của tớ, đừng xem!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s03",
+   "env": "clock_tower",
+   "narration": "Ông Tư bảo ngồi ghế nhà ga là sống lại ký ức người từng ngồi, đứng dậy muộn ba phút là mất. Hai đứa nhìn nhau lo lắng.",
+   "subtitle": "Ngồi ghế ga là sống lại ký ức người trước!",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "15:00",
+    "crowd": 6,
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "15:00"
+     },
+     {
+      "at_frac": 0.55,
+      "text": "15:03"
+     },
+     {
+      "at_frac": 0.85,
+      "text": "MUỘN!"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "env": "clock_tower",
+   "narration": "Ký ức ấy sẽ ở lại trong đầu người ngồi sau, còn người chủ cũ thì quên sạch như chưa từng có. Linh quay mặt đi chỗ khác.",
+   "subtitle": "Ký ức ở lại, chủ cũ quên sạch!",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s05",
+   "env": "bus_stop",
+   "narration": "Nhiều người đến đây để hiểu quá khứ của cha mẹ, ông bà, những chuyện chẳng ai kể lại bao giờ nữa. Ai cũng lặng lẽ chờ đợi.",
+   "subtitle": "Người ta đến để hiểu quá khứ gia đình!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 10
+   }
+  },
+  {
+   "id": "s06",
+   "env": "bus_stop",
+   "narration": "Có người ngồi ghế để tìm người thân thất lạc, thấy lại bến ga cuối cùng họ từng đứng chờ nhau. Ông cụ rưng rưng nước mắt.",
+   "subtitle": "Ngồi ghế để tìm người thân thất lạc!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "sit",
+     "job": "farmer"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s07",
+   "env": "bus_stop",
+   "narration": "Nam tò mò ngồi lại lần nữa, lần này cậu thấy Linh bé xíu nắm tay mẹ, chờ tàu rất lâu. Không gian bỗng mờ đi.",
+   "subtitle": "Nam thấy Linh bé nắm tay mẹ chờ tàu!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "sit"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "bus_stop",
+   "narration": "Trong ký ức, mẹ Linh buông tay cô giữa đám đông, Linh bé khóc gọi mãi mà tàu cứ rời ga dần. Tiếng tàu xa dần mãi.",
+   "subtitle": "Mẹ buông tay, Linh bé khóc gọi mãi!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "tremble",
+     "at": 0.2,
+     "span": 0.6
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "vanish",
+     "at": 0.6
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 10,
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s09",
+   "env": "bus_stop",
+   "narration": "Nam giật mình đứng dậy, nhưng đã muộn hơn ba phút, ký ức ấy ở lại trong đầu cậu mất rồi. Linh chạy đến đỡ cậu.",
+   "subtitle": "Muộn ba phút, ký ức ở lại trong Nam!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "freeze",
+     "at": 0.3,
+     "span": 0.4
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "shake": 0.02,
+   "shakeAt": 0.5
+  },
+  {
+   "id": "s10",
+   "env": "classroom",
+   "narration": "Hôm sau Nam nhớ rõ vị kẹo mẹ Linh từng cho, nhớ cả bài hát ru mà cậu chưa từng nghe. Linh sững người nhìn cậu.",
+   "subtitle": "Nam nhớ chuyện mình chưa từng trải qua!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "classroom",
+   "narration": "Còn Linh thì quên sạch ngày hôm đó, quên cả lý do mình sợ tiếng tàu mỗi khi đêm xuống nữa. Cô cười mà mắt buồn.",
+   "subtitle": "Linh quên sạch ngày hôm đó!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "living_room",
+   "narration": "Nam bắt đầu quên chuyện thật của mình, quên sinh nhật mẹ, quên cả đường về nhà mình ở đâu nữa. Mẹ lo lắng nhìn cậu.",
+   "subtitle": "Nam quên cả chuyện thật của mình!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "tremble",
+     "at": 0.2,
+     "span": 0.6
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "street_night",
+   "narration": "Đêm đó Nam mơ mình là Linh bé, khóc ở ga, tỉnh dậy nước mắt vẫn còn chảy dài trên má. Mồ hôi lạnh toát cả người.",
+   "subtitle": "Nam mơ mình là Linh bé khóc ở ga!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "tremble",
+     "at": 0.2,
+     "span": 0.6
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s14",
+   "env": "bus_stop",
+   "narration": "Linh thú nhận cô từng cố tình ngồi thật lâu ở ga, để quên ký ức đau nhất của đời mình đi. Giọng cô run run buồn.",
+   "subtitle": "Linh cố tình ngồi lâu để quên ký ức đau!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 5
+   }
+  },
+  {
+   "id": "s15",
+   "env": "bus_stop",
+   "narration": "Cô bảo: Tớ không chịu nổi nữa, nên tớ để nó lại đây, ai ngờ cậu lại ngồi đúng ghế đó. Nam lặng người không nói.",
+   "subtitle": "Tớ để nó lại đây, ai ngờ cậu ngồi đúng ghế!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "clock_tower",
+   "narration": "Nam hỏi: Vậy giờ ký ức đó đang ở trong tớ, cậu có muốn tớ trả lại cho cậu không? Không khí lặng đi hẳn.",
+   "subtitle": "Cậu muốn tớ trả lại ký ức không?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "sunset": true
+   }
+  },
+  {
+   "id": "s17",
+   "env": "clock_tower",
+   "narration": "Linh im lặng rất lâu, nhìn đoàn tàu đi qua, rồi khẽ lắc đầu: Chưa, tớ chưa sẵn sàng đâu Nam. Tiếng tàu lại vang lên.",
+   "subtitle": "Chưa, tớ chưa sẵn sàng đâu Nam!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "sunset": true,
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s18",
+   "env": "street_sunset",
+   "narration": "Nam gật đầu: Vậy tớ giữ hộ, khi nào cậu sẵn sàng thì tớ trả, tớ hứa không xem thêm nữa. Linh mỉm cười thật khẽ.",
+   "subtitle": "Tớ giữ hộ, sẵn sàng thì tớ trả!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 4
+   }
+  },
+  {
+   "id": "s19",
+   "env": "bus_stop",
+   "narration": "Hai đứa ngồi cạnh nhau ở ghế thường, không ai nói gì, chỉ nghe tiếng tàu xa dần trong chiều muộn. Chiều buông xuống thật chậm.",
+   "subtitle": "Hai đứa ngồi yên nghe tiếng tàu xa dần!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "sit"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "sit"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 4
+   }
+  },
+  {
+   "id": "s20",
+   "env": "street_dawn",
+   "narration": "Linh khẽ nói: Cảm ơn cậu đã giữ hộ tớ. Còn bạn, bạn muốn quên ký ức nào nhất vậy? Nam cười gật đầu theo.",
+   "subtitle": "Còn bạn, muốn quên ký ức nào nhất?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,784 @@
+{
+ "id": "068",
+ "slug": "068_nguoi-den-sau-quyet-dinh-truoc",
+ "title": "Người Đến Sau Quyết Định Trước",
+ "hook": "NGƯỜI CUỐI QUYẾT ĐỊNH",
+ "rule": "LUẬT: Ở thị trấn này, trong mọi hàng chờ, người đến cuối cùng có quyền quyết",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "market",
+   "narration": "Nam đứng đầu hàng, người cuối hàng giơ tay quyết định: \"Tớ chỉ mua một quả táo, sao phải mua cả sạp?!\" Cả hai sững sờ.",
+   "subtitle": "Người Cuối Quyết Định",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "ruleCard": "LUẬT: Ở thị trấn này, trong mọi hàng chờ, người đến cuối cùng có quyền quyết"
+  },
+  {
+   "id": "s02",
+   "env": "market",
+   "narration": "Tí chỉ vào giỏ táo lớn, Nam bị đẩy lùi lại phía sau: \"Tớ đứng cuối hàng nên tớ được chọn thay cậu!\" Thật kỳ lạ.",
+   "subtitle": "Quyền Lực Ở Cuối Hàng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s03",
+   "env": "market",
+   "narration": "Ông Tư chỉ hàng người xếp trước sạp táo ngoài chợ: \"Người cuối quyết định thay người đầu, nhưng phải nhận hậu quả tương ứng!\"",
+   "subtitle": "Luật Hàng Chờ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s04",
+   "env": "market",
+   "narration": "Linh bước ra phía cuối hàng, Nam kéo tay cô lại: \"Nếu tớ đứng cuối, tớ chọn giúp cậu được không Nam?\" Cả hai sững sờ.",
+   "subtitle": "Ai Đứng Cuối?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s05",
+   "env": "market",
+   "narration": "Tí: \"Muốn đổi chỗ phải đợi hàng kết thúc đã!\" Linh đứng sau Tí, cả hàng người lập tức dịch chuyển theo ngay. Thật kỳ lạ.",
+   "subtitle": "Vị Trí Đã Đổi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s06",
+   "env": "market",
+   "narration": "Linh giơ tay quyết định thay cho Nam ở đầu hàng: \"Tớ quyết định Nam chỉ mua đúng một quả táo thôi nhé!\" Thật kỳ lạ.",
+   "subtitle": "Chỉ 1 Quả Táo",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s07",
+   "env": "market",
+   "narration": "Một quả táo xuất hiện trong giỏ Nam, nhưng giỏ Linh đầy ắp: \"Khoan, sao giỏ của tớ lại nặng thế này?!\" Cả hai sững sờ.",
+   "subtitle": "Hậu Quả Cho Người Quyết Định",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "market",
+   "narration": "Nam cố nhấc giỏ táo giúp Linh nhưng giỏ không nhúc nhích: \"Tớ không muốn cậu gánh hết hậu quả thay tớ đâu Linh!\" Thật lạ!",
+   "subtitle": "Giúp Có Cái Giá",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "market",
+   "narration": "Tí tiến đến cuối hàng, giơ tấm bảng đổi chỗ lên cao: \"Tớ giúp được, nhưng phải đổi quyền quyết định với tớ!\" Thật kỳ lạ.",
+   "subtitle": "Đổi Quyền",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "market",
+   "narration": "Tí giơ tay về phía sạp hàng, giỏ táo rung lên bần bật: \"Tớ quyết định thì cậu mua hết sạp này luôn đấy!\" Thật lạ!",
+   "subtitle": "Mua Cả Sạp",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "market",
+   "narration": "Nam nhìn hàng người kéo dài đến cuối chợ đông đúc kia: \"Không còn hàng chờ thì không còn người cuối nữa Linh!\" Thật kỳ lạ.",
+   "subtitle": "Kết Thúc Hàng Chờ?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "market",
+   "narration": "Linh: \"Người cuối cùng phải tự nguyện nhường quyền mới được.\" Hai đứa quay về phía Tí, ra hiệu mọi người đứng yên. Thật kỳ lạ.",
+   "subtitle": "Nhường Quyền",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "market",
+   "narration": "Nam: \"Tí, cậu nhường quyền cho người đầu tiên được không?\" Tí khoanh tay đứng chắn trước sạp: \"Tại sao tớ phải thế?\" Thật kỳ lạ.",
+   "subtitle": "Tí Không Đồng Ý",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "market",
+   "narration": "Linh đặt giỏ táo xuống, chỉ những người đang chờ đợi: \"Cậu không cần chịu hậu quả thay ai, hãy để mọi người tự quyết.\"",
+   "subtitle": "Quyền Chọn Hay Quyền Làm Chủ?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "market",
+   "narration": "Nam đưa tay ra, Tí nhìn bàn tay ấy một lúc lâu: \"Nhường quyền thì cậu không phải chịu hậu quả thay người khác.\" Thật lạ!",
+   "subtitle": "Lựa Chọn Cuối",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "market",
+   "narration": "Tí hạ tay xuống, bảng quyền quyết định biến mất hẳn: \"Được rồi, tớ nhường quyền cho người đầu tiên trong hàng này.\" Thật kỳ lạ.",
+   "subtitle": "Đã Nhường Quyền",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "market",
+   "narration": "Hàng người tự tách ra, mỗi người tự chọn món mình muốn: \"Giờ mọi người tự quyết định, không ai gánh thay ai nữa!\" Thật lạ!",
+   "subtitle": "Quyền Chọn Được Trả Lại",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "market",
+   "narration": "Giỏ táo của Linh nhẹ bẫng, Tí lấy một quả táo ăn: \"Không còn ai quyết định thay, mọi thứ bình thường rồi!\" Thật kỳ lạ.",
+   "subtitle": "Hàng Chờ Đã Tự Do",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s19",
+   "env": "market",
+   "narration": "Mẹ và Ông Tư nhìn Tí xếp hàng như mọi người: \"Có quyền quyết định không nghĩa là quyết định thay người khác.\" Thật kỳ lạ.",
+   "subtitle": "Tự Quyết Định",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 1.6,
+     "z": -3.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s20",
+   "env": "market",
+   "narration": "Nam và Linh nhường lượt cho người phía trước mình: \"Đứng cuối hàng được quyết định thay người đầu, bạn sẽ chọn gì?\" Thật kỳ lạ.",
+   "subtitle": "Bạn Sẽ Quyết Định Gì?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": -1.6,
+     "z": -3.4,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  }
+ ]
+}

@@ -1,0 +1,765 @@
+{
+ "id": "137",
+ "slug": "137_chiec-tay-bi-cam",
+ "title": "Chiếc Tay Bị Cấm",
+ "hook": "NAM LÀM RƠI TÚI ĐỒ XUỐNG ĐẤT DÙ TAY PHẢI V",
+ "rule": "LUẬT: Chỉ được sử dụng tay trái để làm mọi việc",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "market",
+   "narration": "Nam làm rơi túi đồ xuống đất dù tay phải vẫn khỏe mạnh bình thường, cậu giật mình hỏi sao tay phải của mình không hoạt động vậy.",
+   "subtitle": "Nam Làm Rơi Túi Đồ Xuống Đất Dù Tay Phải V",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "ruleCard": "LUẬT: Chỉ được sử dụng tay trái để làm mọi việc"
+  },
+  {
+   "id": "s02",
+   "env": "market",
+   "narration": "Linh thử nhặt quả táo nhưng cả hai tay đều bị kéo ra phía sau, cô bé sợ hãi kêu lên chúng ta bị khóa tay rồi Nam.",
+   "subtitle": "Linh Thử Nhặt Quả Táo Nhưng Cả Hai Tay Đều",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s03",
+   "env": "market",
+   "narration": "Ông Tư đọc bảng luật mới của Roloc: mọi người chỉ được sử dụng tay trái để làm mọi việc, tay phải sẽ bị khóa hoàn toàn.",
+   "subtitle": "Ông Tư Đọc Bảng Luật Mới Của Roloc",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s04",
+   "env": "market",
+   "narration": "Mẹ cố giữ túi đồ bằng tay trái nhưng đồ đạc liên tục rơi xuống, bà bực bội than việc này khó hơn mẹ tưởng nhiều lắm.",
+   "subtitle": "Mẹ Cố Giữ Túi Đồ Bằng Tay Trái Nhưng Đồ Đạ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s05",
+   "env": "market",
+   "narration": "Nam thử mở khóa túi đồ chỉ bằng tay trái một cách vụng về, cậu cười nói mình phải tập lại từ đầu thôi Linh à.",
+   "subtitle": "Nam Thử Mở Khóa Túi Đồ Chỉ Bằng Tay Trái M",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s06",
+   "env": "market",
+   "narration": "Linh phát hiện cánh cửa quầy hàng chỉ mở ra bằng tay trái, cô bé ngạc nhiên nói luật này kiểm soát cả cánh cửa nữa sao.",
+   "subtitle": "Linh Phát Hiện Cánh Cửa Quầy Hàng Chỉ Mở R",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s07",
+   "env": "market",
+   "narration": "Ông Tư dùng tay trái kéo một chiếc xe hàng nặng nề, ông đắc ý nói đừng chống lại luật, hãy tận dụng nó cho mình.",
+   "subtitle": "Ông Tư Dùng Tay Trái Kéo Một Chiếc Xe Hàng",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "market",
+   "narration": "Mẹ nhìn thấy chiếc cân lớn sắp đổ xuống chỗ Nam đang đứng, bà hoảng hốt hét lên Nam tránh ra ngay kẻo bị đè trúng đấy.",
+   "subtitle": "Mẹ Nhìn Thấy Chiếc Cân Lớn Sắp Đổ Xuống Ch",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "market",
+   "narration": "Nam dùng tay trái đẩy chiếc cân lệch khỏi hướng rơi nguy hiểm, cậu quyết tâm nói mình vẫn cứu được mọi người bằng một tay.",
+   "subtitle": "Nam Dùng Tay Trái Đẩy Chiếc Cân Lệch Khỏi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "market",
+   "narration": "Linh phát hiện nút tắt luật nằm trên kệ hàng cao chót vót, cô bé buồn bã nói chúng ta không với tới được nó đâu.",
+   "subtitle": "Linh Phát Hiện Nút Tắt Luật Nằm Trên Kệ Hà",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "market",
+   "narration": "Ông Tư phát hiện chiếc thang chỉ có thể kéo ra bằng tay trái, ông bình tĩnh nói để ông thử kéo nó ra xem sao nhé.",
+   "subtitle": "Ông Tư Phát Hiện Chiếc Thang Chỉ Có Thể Ké",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "market",
+   "narration": "Mẹ giữ chặt thang bằng tay trái trong khi Linh trèo lên kệ cao, bà mỉm cười nhắc con cẩn thận nhé đừng để ngã đấy.",
+   "subtitle": "Mẹ Giữ Chặt Thang Bằng Tay Trái Trong Khi",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "market",
+   "narration": "Linh cảm thấy chiếc kệ hàng nghiêng mạnh sang một bên nguy hiểm, cô bé sợ hãi kêu lên mình sắp ngã xuống rồi Nam ơi.",
+   "subtitle": "Linh Cảm Thấy Chiếc Kệ Hàng Nghiêng Mạnh S",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "market",
+   "narration": "Nam dùng tay trái đỡ chặt chân thang đang rung lắc dữ dội, cậu nghiến răng nói mình giữ được rồi Linh cứ yên tâm nhé.",
+   "subtitle": "Nam Dùng Tay Trái Đỡ Chặt Chân Thang Đang",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "market",
+   "narration": "Ông Tư phát hiện nút tắt luật có tới hai lớp khóa bảo vệ, ông giật mình nói còn một khóa nữa cần phải mở ra.",
+   "subtitle": "Ông Tư Phát Hiện Nút Tắt Luật Có Tới Hai L",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "market",
+   "narration": "Mẹ nhìn thấy các món hàng bắt đầu rơi xuống như mưa khắp chợ, bà hoảng hốt giục mọi người mau kết thúc chuyện này đi thôi.",
+   "subtitle": "Mẹ Nhìn Thấy Các Món Hàng Bắt Đầu Rơi Xuốn",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "market",
+   "narration": "Linh trượt khỏi kệ hàng và chỉ còn một tay trái bám vào mép kệ, cô bé khóc nói mình không giữ nổi nữa rồi.",
+   "subtitle": "Linh Trượt Khỏi Kệ Hàng Và Chỉ Còn Một Tay",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "market",
+   "narration": "Nam dùng tay trái nắm chặt lấy Linh và kéo cô bé lên kệ an toàn, cậu hét lớn không ai bị bỏ lại phía sau đâu.",
+   "subtitle": "Nam Dùng Tay Trái Nắm Chặt Lấy Linh Và Kéo",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s19",
+   "env": "market",
+   "narration": "Linh nhấn nút cuối cùng bằng tay trái, mọi thứ trở lại bình thường, Ông Tư mỉm cười nói chúng ta đã vượt qua rồi các cháu.",
+   "subtitle": "Linh Nhấn Nút Cuối Cùng Bằng Tay Trái",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Mẹ hỏi khán giả nếu chỉ được dùng tay trái để làm mọi việc cả ngày dài, bạn có làm được không, hãy comment nhé mọi người.",
+   "subtitle": "Mẹ Hỏi Khán Giả Nếu Chỉ Được Dùng Tay Trái",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

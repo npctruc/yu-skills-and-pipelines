@@ -1,0 +1,828 @@
+{
+ "id": "065",
+ "slug": "065_mon-hang-khong-co-gia",
+ "title": "Món Hàng Không Có Giá",
+ "hook": "MUA MỘT MÓN, MẤT MỘT KÝ ỨC",
+ "rule": "LUẬT: Ở siêu thị này, mọi món hàng không có giá đều có thể mua bằng một kỷ v",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "supermarket",
+   "narration": "Linh giơ tấm ảnh gia đình, Nam nhìn mà không nhận ra ai: \"Nam! Cậu quên mất mẹ mình rồi sao vậy hả?\" Thật kỳ lạ.",
+   "subtitle": "Mua Một Món, Mất Một Ký Ức",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "ruleCard": "LUẬT: Ở siêu thị này, mọi món hàng không có giá đều có thể mua bằng một kỷ v"
+  },
+  {
+   "id": "s02",
+   "env": "supermarket",
+   "narration": "Nam cầm chiếc hộp nhạc phát sáng bên kệ trống: \"Tớ vừa mua hộp nhạc này, nó không có giá tiền đâu.\" Cả hai sững sờ.",
+   "subtitle": "Món Hàng Không Giá",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s03",
+   "env": "supermarket",
+   "narration": "Ông Tư chỉ quầy thanh toán đầy kỷ vật trong hộp kính: \"Món không giá mua bằng kỷ vật, mất kèm ký ức tương đương!\"",
+   "subtitle": "Luật Món Hàng Vô Giá",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s04",
+   "env": "supermarket",
+   "narration": "Linh: \"Cậu mua hộp nhạc bằng gì vậy Nam?\" Nam nhìn cổ tay trống trơn: \"Tớ đưa chiếc vòng tay cũ của mình.\" Thật kỳ lạ.",
+   "subtitle": "Đã Thanh Toán",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s05",
+   "env": "supermarket",
+   "narration": "Linh chỉ người phụ nữ trong ảnh, mắt Nam trống rỗng: \"Cậu không chỉ mất đồ, cậu mất cả ký ức về mẹ!\" Thật kỳ lạ.",
+   "subtitle": "Cái Giá Thật Sự",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s06",
+   "env": "supermarket",
+   "narration": "Nam: \"Trả lại món hàng được không ông?\" Ông Tư đóng hộp kính: \"Không hoàn tiền, chỉ mua bằng kỷ vật khác thôi.\" Thật kỳ lạ.",
+   "subtitle": "Không Hoàn Tiền",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s07",
+   "env": "supermarket",
+   "narration": "Linh nhìn những món hàng không giá trên kệ siêu thị: \"Phải tìm cách lấy lại ký ức cho cậu mới được Nam.\" Thật kỳ lạ.",
+   "subtitle": "Tìm Cách Khôi Phục",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "supermarket",
+   "narration": "Linh nhấc chiếc đồng hồ giống của Ông Tư lên xem: \"Nhìn kìa, mặt kính hiện hình Ông Tư, nó cũng không giá!\" Thật kỳ lạ.",
+   "subtitle": "Món Đồ Của Người Khác",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "supermarket",
+   "narration": "Linh đặt đồng hồ lên quầy mà không đưa kỷ vật: \"Nếu cháu không cần sở hữu nó thì sao hả ông Tư?\" Thật kỳ lạ.",
+   "subtitle": "Không Cần Sở Hữu",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "supermarket",
+   "narration": "Linh đẩy đồng hồ về phía hộp kính đồ thất lạc: \"Cháu không nhận miễn phí, cháu chỉ trả nó về đúng chủ.\" Thật kỳ lạ.",
+   "subtitle": "Trả Lại Chủ Nhân",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "supermarket",
+   "narration": "Ông Tư ngạc nhiên nhìn ngăn kính tự mở ra: \"Cháu không mua mà trả lại, quầy này không tính tiền đâu cháu.\" Thật kỳ lạ.",
+   "subtitle": "Trả Lại ≠ Mua",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "supermarket",
+   "narration": "Chiếc đồng hồ trở về hộp đồ thất lạc an toàn: \"Vì tớ đâu có mua nó, tớ chỉ trả lại thôi mà.\" Thật kỳ lạ.",
+   "subtitle": "Kẽ Hở Được Tìm Thấy",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "supermarket",
+   "narration": "Nam đặt hộp nhạc lên quầy thanh toán, nhìn Ông Tư: \"Vậy nếu cháu trả hộp nhạc lại thì sao hả ông?\" Cả hai sững sờ.",
+   "subtitle": "Trả Lại Hộp Nhạc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "supermarket",
+   "narration": "Nam đặt hộp nhạc vào ngăn đồ thất lạc, tay không: \"Cháu không cần sở hữu, chỉ muốn trả về đúng chỗ của nó.\" Thật lạ!",
+   "subtitle": "Không Cần Sở Hữu",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "supermarket",
+   "narration": "Ông Tư chỉ hộp kính chứa những kỷ vật đã mất: \"Trả đồ rồi, nhưng ký ức không tự quay về đâu cháu.\" Thật kỳ lạ.",
+   "subtitle": "Ký Ức Vẫn Chưa Trở Lại",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "supermarket",
+   "narration": "Linh mở tấm ảnh gia đình, chỉ người phụ nữ trong ảnh: \"Cậu không cần mua lại ký ức, cậu tạo ra nó đi!\" Thật lạ!",
+   "subtitle": "Tạo Ký Ức Mới",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "supermarket",
+   "narration": "Nam đặt tay lên tấm ảnh, hộp nhạc phát giai điệu quen thuộc: \"Tớ không nhớ bà ấy, nhưng tớ muốn gặp bà.\" Thật kỳ lạ.",
+   "subtitle": "Một Ký Ức Mới",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "supermarket",
+   "narration": "Ông Tư đóng hộp kính, vòng tay hiện lại trong ngăn thất lạc: \"Cháu chọn giữ điều quan trọng bằng cách khác rồi.\" Thật kỳ lạ.",
+   "subtitle": "Không Cần Đánh Đổi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s19",
+   "env": "supermarket",
+   "narration": "Linh: \"Cậu nhớ mẹ chưa Nam?\" Nam nắm tấm ảnh, bước ra siêu thị: \"Chưa, nhưng tớ biết mình muốn về với ai.\" Thật kỳ lạ.",
+   "subtitle": "Đôi Khi Không Cần Mua",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": -1.6,
+     "z": -3.4,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.6,
+     "z": -3.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s20",
+   "env": "supermarket",
+   "narration": "Nam cất ảnh vào túi áo, cùng Linh rời siêu thị: \"Chọn món đồ muốn có hay ký ức yêu quý, bạn giữ gì?\" Thật lạ!",
+   "subtitle": "Món Đồ Hay Ký Ức?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": -1.6,
+     "z": -3.4,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.6,
+     "z": -3.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  }
+ ]
+}

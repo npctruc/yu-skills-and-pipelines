@@ -1,0 +1,412 @@
+{
+ "id": "007",
+ "slug": "007_ngu-la-doi-cho",
+ "title": "Ngủ là đổi chỗ",
+ "hook": "Ở THỊ TRẤN NÀY, NGỦ TRƯA LÀ TỈNH DẬY Ở NHÀ NGƯỜI KHÁC!",
+ "rule": "LUẬT: NGỦ TRƯA LÀ TỈNH DẬY Ở NHÀ NGƯỜI KHÁC",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "bedroom",
+   "narration": "Ở thế giới này nè, cứ ngủ trưa là bạn tỉnh dậy ở nhà người khác nha!",
+   "subtitle": "Ở thế giới này, cứ ngủ trưa là tỉnh dậy ở nhà người khác!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.3,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "ruleCard": "LUẬT: NGỦ TRƯA LÀ TỈNH DẬY Ở NHÀ NGƯỜI KHÁC"
+  },
+  {
+   "id": "s02",
+   "env": "bedroom",
+   "narration": "Nam phát hiện ra, thế là trưa nào cậu cũng chợp mắt đúng mười phút.",
+   "subtitle": "Nam cố tình ngủ trưa mỗi ngày.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0.3,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s03",
+   "env": "bedroom",
+   "narration": "Lần đầu, Nam tỉnh dậy ngay trên giường của Linh, Linh la muốn bể nhà.",
+   "subtitle": "Nam tỉnh dậy trên giường của Linh!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "appear",
+     "at": 0.45
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.3,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Cơ mà hay nha, Nam khỏi đi bộ, ngủ một giấc là tới nhà bạn chơi game.",
+   "subtitle": "Ngủ một giấc là tới nhà bạn chơi game.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "phone",
+     "phone": true
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.4,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0.1,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "Rồi một trưa, Nam mở mắt ra thấy ông Tư đang ngồi nhìn mình chằm chằm.",
+   "subtitle": "Nam tỉnh dậy ở nhà ông Tư.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.3,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [
+    {
+     "name": "creak",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Ông Tư cười, trưa nào ông cũng ngủ để sang nhà Nam ăn cơm ké đó.",
+   "subtitle": "Ông Tư cũng lợi dụng luật này!",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.4,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0.1,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s07",
+   "env": "living_room",
+   "narration": "Về nhà, Nam thấy Mẹ đang ngủ trưa trên ghế, còn giường mình thì trống trơn.",
+   "subtitle": "Mẹ cũng đang ngủ trưa.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.4,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0.1,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s08",
+   "env": "bedroom",
+   "narration": "Nam chợt hiểu, nếu Mẹ tỉnh dậy trong phòng mình, Mẹ sẽ thấy đống đồ chưa dọn!",
+   "subtitle": "Mẹ sắp tỉnh dậy trong phòng Nam!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "tremble",
+     "at": 0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0.3,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s09",
+   "env": "bedroom",
+   "narration": "Mẹ mở mắt ngay trên giường Nam, cười nhẹ, ngủ ngon ha con? Còn bạn, dám ngủ trưa ở đây không?",
+   "subtitle": "Dám ngủ trưa ở thị trấn này không?",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "dist": 1.4,
+     "at": 0.15,
+     "span": 0.6
+    }
+   ],
+   "camera": {
+    "from": [
+     0.3,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  }
+ ]
+}

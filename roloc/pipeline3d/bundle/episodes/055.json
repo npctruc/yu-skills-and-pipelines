@@ -1,0 +1,734 @@
+{
+ "id": "055",
+ "slug": "055_chuyen-xe-khong-nguoi-don",
+ "title": "Chuyến Xe Không Người Đón",
+ "hook": "CHUYẾN XE CUỐI.",
+ "rule": "LUẬT: Ở bến xe Roloc, hành khách nào không có người chờ sẽ bị chuyến xe cuối",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "bus_stop",
+   "narration": "Tài xế: “Chuyến này chỉ chở người không ai đón. Khang nhìn quanh bến xe vắng tanh lúc nửa đêm. Đèn bến xe nhấp nháy.",
+   "subtitle": "Chuyến Xe Cuối.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "ruleCard": "LUẬT: Ở bến xe Roloc, hành khách nào không có người chờ sẽ bị chuyến xe cuối"
+  },
+  {
+   "id": "s02",
+   "env": "bus_stop",
+   "narration": "Khang: “Tôi đặt xe rồi mà, sao không ai đến? Điện thoại của Khang mất sóng. Màn hình điện thoại tối dần.",
+   "subtitle": "Không Ai Đón.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s03",
+   "env": "bus_stop",
+   "narration": "Tài xế: “Không người chờ thì xe chở về ngày cậu rời nhà. Muốn xuống, gọi người từng hứa đón cậu. Cửa xe tự mở, bên trong.",
+   "subtitle": "Luật: Gọi Người Từng Hứa Đón.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s04",
+   "env": "bus_stop",
+   "narration": "Hành khách: “Tôi chờ con tôi gọi mười năm rồi. Người phụ nữ già ôm chiếc túi cũ. Đồng hồ bến xe quay ngược.",
+   "subtitle": "Hành Khách Mười Năm.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s05",
+   "env": "street_day",
+   "narration": "Bố: “Khi nào về, bố ra bến đón con. Hồi ức ngày Khang rời quê hiện qua cửa kính xe. Hình ảnh qua kính mờ sương.",
+   "subtitle": "Lời Hứa Của Bố.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s06",
+   "env": "bus_stop",
+   "narration": "Khang: “Bố yếu rồi, mình không muốn làm phiền bố. Khang nhìn số điện thoại của bố nhưng không gọi.",
+   "subtitle": "Không Dám Gọi.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s07",
+   "env": "bus_stop",
+   "narration": "Tài xế: “Xe sắp chạy. Cậu chọn ở lại quá khứ hay gọi điện? Động cơ xe nổ lớn. Khói xe bao quanh.",
+   "subtitle": "Xe Sắp Chạy.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "street_day",
+   "narration": "Mẹ: “Đi xa nhớ gọi về, đừng im lặng như bố con. Mẹ dúi vào tay Khang gói xôi. Hồi ức chuyển màu ấm.",
+   "subtitle": "Lời Dặn Của Mẹ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "bus_stop",
+   "narration": "Hành khách trẻ: “Em cũng không gọi cho chị gái vì sợ chị mắng. Cô gái trẻ ôm ba lô, điện thoại đầy cuộc gọi nhỡ.",
+   "subtitle": "Ai Cũng Sợ Làm Phiền.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "bus_stop",
+   "narration": "Khang: “Bố ơi… bố còn thức không? Khang bấm gọi, sóng điện thoại bất ngờ trở lại. Một vạch sóng sáng lên.",
+   "subtitle": "Cuộc Gọi Đầu Tiên.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "Bố: “Khang à? Bố chờ điện thoại của con cả tối. Bố ngồi cạnh điện thoại, mặc sẵn áo khoác. Đèn phòng khách ấm sáng.",
+   "subtitle": "Bố Vẫn Đang Chờ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "bus_stop",
+   "narration": "Tài xế: “Có người chờ rồi thì cậu được xuống. Cửa xe mở ra, bến xe trở lại đông đúc. Âm thanh bến xe trở lại.",
+   "subtitle": "Được Xuống Xe.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "bus_stop",
+   "narration": "Khang: “Bác gọi cho con bác đi, cháu ngồi cạnh bác. Khang đưa điện thoại cho người phụ nữ già. Ánh sáng dịu quanh hai người.",
+   "subtitle": "Giúp Người Khác Gọi Về.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "bus_stop",
+   "narration": "Hành khách già: “Con ơi, mẹ đang ở bến xe… Đầu dây bên kia im lặng rồi bật khóc. Tiếng khóc qua điện thoại.",
+   "subtitle": "Cuộc Gọi Sau Mười Năm.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "bus_stop",
+   "narration": "Hành khách trẻ: “Chị ơi, em về rồi, chị đón em nhé? Cô gái trẻ gọi điện, xe ma dần trống chỗ. Ghế xe phát sáng rồi trống.",
+   "subtitle": "Từng Người Được Đón.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "bus_stop",
+   "narration": "Tài xế: “Xe này chỉ chạy khi người ta quên gọi về nhà. Tài xế đóng cửa xe trống. Xe tan vào sương.",
+   "subtitle": "Chuyến Xe Của Sự Im Lặng.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "bus_stop",
+   "narration": "Bố: “Khang! Bố ở đây! Bố chạy tới, tay cầm chiếc áo mưa cũ. Mưa nhẹ bắt đầu rơi. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Bố Đã Đến Đón.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "bus_stop",
+   "narration": "Khang: “Con xin lỗi vì đã không gọi sớm hơn. Hai bố con ôm nhau giữa bến xe. Đèn bến xe sáng ấm.",
+   "subtitle": "Lời Xin Lỗi Muộn.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s19",
+   "env": "street_day",
+   "narration": "Bố: “Về nhà ăn cơm, mẹ chờ. Hai bố con đi bộ dưới một chiếc ô. Tiếng mưa dịu lại. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Đường Về Nhà.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Khang: “Lần cuối bạn gọi cho bố mẹ là khi nào? Mẹ mở cửa ôm Khang, Khang nhìn vào camera. Đèn trong nhà sáng lên.",
+   "subtitle": "Hôm Nay Hãy Gọi Về Nhà. Comment Nhé.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

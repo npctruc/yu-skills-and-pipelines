@@ -1,0 +1,765 @@
+{
+ "id": "024",
+ "slug": "024_noi-gia-nhu-la-quay-lai",
+ "title": "Nói giá như là quay lại",
+ "hook": "VÒNG TAY LINH VỠ TAN, NAM NÓI “GIÁ NHƯ”... VÒNG LẠI NGUYÊN!",
+ "rule": "LUẬT: NÓI “GIÁ NHƯ” LÀ QUAY LẠI BA MƯƠI GIÂY",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "street_day",
+   "narration": "Chiếc vòng tay Linh tặng Nam rơi xuống đất, vỡ tan thành ba mảnh. Linh sững người, mắt đỏ hoe nhìn những mảnh vỡ.",
+   "subtitle": "Vòng tay vỡ tan!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "shake": 0.03,
+   "shakeAt": 0.5,
+   "ruleCard": "LUẬT: NÓI “GIÁ NHƯ” LÀ QUAY LẠI BA MƯƠI GIÂY"
+  },
+  {
+   "id": "s02",
+   "env": "street_day",
+   "narration": "Nam buột miệng: “Giá như nó không vỡ”. Chớp mắt một cái, vòng nguyên vẹn trên tay, nhưng Linh vẫn nhớ hết mọi chuyện.",
+   "subtitle": "Vòng nguyên, Linh vẫn nhớ hết",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "VÒNG VỠ",
+    "priceX": 2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     2.3,
+     1.75,
+     -2.2
+    ],
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "VÒNG VỠ"
+     },
+     {
+      "at_frac": 0.55,
+      "text": "VÒNG NGUYÊN"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "env": "school_hall",
+   "narration": "Ông Tư giải thích: nói “giá như” là quay lại ba mươi giây, nhưng người khác vẫn nhớ dòng thời gian cũ nguyên vẹn.",
+   "subtitle": "Quay lại 30 giây, người khác vẫn nhớ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 2.7,
+     "z": -2.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Nam lỡ lời làm mẹ buồn, vội nói “giá như”. Quay lại ba mươi giây, cậu nói nhẹ nhàng hơn, mẹ cười hiền lành.",
+   "subtitle": "Nam sửa lời với mẹ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "street_day",
+   "narration": "Linh suýt ngã giữa phố đông, Nam nói “giá như” rồi kéo cô lại kịp lúc. Linh thở phào, nhưng mắt vẫn còn hoảng.",
+   "subtitle": "Nam kéo Linh lại kịp lúc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 8
+   }
+  },
+  {
+   "id": "s06",
+   "env": "classroom",
+   "narration": "Trong lớp, Nam viết sai đáp án, nói “giá như” sửa lại trong chớp mắt. Cả lớp chẳng ai hay biết gì hết.",
+   "subtitle": "Sửa đáp án trong chớp mắt",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s07",
+   "env": "school_hall",
+   "narration": "Nam khoái chí sửa mọi lỗi nhỏ: nói hớ, đi trễ, quên bài. Cậu cười toe: “Có luật này, đời dễ ợt luôn!”",
+   "subtitle": "Có luật này, đời dễ ợt!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s08",
+   "env": "street_sunset",
+   "narration": "Nhưng Linh ngày càng mệt. Cô nhớ cả hai dòng thời gian, nhớ những chuyện với mọi người thì chưa từng xảy ra bao giờ.",
+   "subtitle": "Linh nhớ cả hai dòng thời gian",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "tremble"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s09",
+   "env": "house_front",
+   "narration": "Hai đứa cãi nhau, Linh nói hết nỗi lòng. Nam nói “giá như”, câu nói của cô biến mất như chưa từng được nói.",
+   "subtitle": "Câu nói của Linh biến mất",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "house_front",
+   "narration": "Linh nhìn Nam, giọng run run: “Cậu không chỉ xóa lời tớ nói. Cậu xóa luôn cảm xúc của tớ rồi đó, Nam.”",
+   "subtitle": "Cậu xóa luôn cảm xúc của tớ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "tremble"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "market",
+   "narration": "Ra chợ, Nam nói “giá như” để mua được món cuối cùng. Cô bán hàng ngơ ngác, còn Linh ngồi sụp xuống bên sạp.",
+   "subtitle": "Linh ngồi sụp xuống bên sạp",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle",
+     "job": "vendor"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "priceBoard": "CÒN 1 MÓN",
+    "priceX": 2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     2.3,
+     1.75,
+     -2.2
+    ],
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "CÒN 1 MÓN"
+     },
+     {
+      "at_frac": 0.55,
+      "text": "HẾT HÀNG"
+     }
+    ],
+    "crowd": 8
+   }
+  },
+  {
+   "id": "s12",
+   "env": "market",
+   "narration": "Linh ôm đầu khóc: “Đầu tớ đầy những ký ức mà không ai khác nhớ. Tớ mệt lắm rồi, Nam ơi, mệt lắm.”",
+   "subtitle": "Tớ mệt lắm rồi, Nam ơi",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "sit"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 8
+   }
+  },
+  {
+   "id": "s13",
+   "env": "street_night",
+   "narration": "Hóa ra Linh đã sống qua hàng trăm lần “giá như” của Nam. Mỗi lần quay lại, chỉ mình cô phải nhớ thêm một lần.",
+   "subtitle": "Hàng trăm lần giá như...",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "LẦN 1",
+    "priceX": 2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     2.3,
+     1.75,
+     -2.2
+    ],
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "LẦN 1"
+     },
+     {
+      "at_frac": 0.45,
+      "text": "LẦN 100"
+     },
+     {
+      "at_frac": 0.8,
+      "text": "LẦN 237"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s14",
+   "env": "street_night",
+   "narration": "Cô nhớ những lời tổn thương không còn tồn tại, những lần khóc mà với cả thế giới thì chưa từng xảy ra.",
+   "subtitle": "Tổn thương không còn tồn tại",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s15",
+   "env": "street_night",
+   "narration": "Nam sững người, lần đầu hiểu ra: mỗi lần cậu sửa sai cho nhẹ lòng, là một lần Linh phải gánh thêm ký ức nặng.",
+   "subtitle": "Mỗi lần sửa sai, Linh gánh thêm",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "tremble"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s16",
+   "env": "street_dawn",
+   "narration": "Nam mở miệng định nói “giá như” để sửa cả chuyện này, rồi khựng lại. Không. Lần này cậu không trốn nữa đâu.",
+   "subtitle": "Lần này cậu không trốn nữa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "freeze"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "street_dawn",
+   "narration": "Nam cúi đầu, nói chậm rãi: “Tớ xin lỗi thật lòng. Tớ sẽ không quay lại nữa, tớ ở đây chịu trách nhiệm với cậu.”",
+   "subtitle": "Tớ xin lỗi thật lòng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "street_dawn",
+   "narration": "Linh khóc rồi cười: “Lần đầu tiên lời xin lỗi của cậu ở lại với tớ, không bị xóa đi nữa. Cảm ơn cậu.”",
+   "subtitle": "Lời xin lỗi ở lại với tớ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s19",
+   "env": "street_sunset",
+   "narration": "Chiều hoàng hôn, hai đứa đi tiếp bên nhau. Nam học cách chịu trách nhiệm, thay vì quay lại sửa mọi thứ cho xong.",
+   "subtitle": "Học cách chịu trách nhiệm",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "endRy": 0.3,
+     "at": 0.05,
+     "span": 0.7
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s20",
+   "env": "street_sunset",
+   "narration": "Nếu quay lại ba mươi giây nhưng người thương nhớ hết, bạn có dám nói “giá như” không? Comment cho mình biết nhé!",
+   "subtitle": "Bạn có dám nói giá như không?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  }
+ ]
+}

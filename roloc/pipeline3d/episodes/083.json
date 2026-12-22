@@ -1,0 +1,2153 @@
+{
+ "id": "083",
+ "slug": "083_canh-cua-chi-mo-khi-noi-that",
+ "title": "Cánh Cửa Chỉ Mở Khi Nói Thật",
+ "hook": "NAM BỊ KẸT TRONG PHÒNG NGỦ",
+ "rule": "LUẬT: Mọi cánh cửa trong thành phố chỉ mở khi người đứng trước cửa nói một điều thật l",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "bedroom",
+   "narration": "Nam bị kẹt trong phòng ngủ. Cậu nói “Con dậy rồi” nhưng cửa không mở. Linh đứng ngoài: “Anh nói dối, cửa biết đấy!”",
+   "subtitle": "Con dậy rồi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "shockjump",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "NÓI THẬT!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "lampGlow"
+   ],
+   "detailSeed": 8300,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Con dậy rồi"
+    },
+    {
+     "at": 0.68,
+     "text": "Anh nói dối, cửa biết đấy!"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s02",
+   "env": "hallway",
+   "narration": "Mẹ gõ cửa: “Nam, con có thức khuya không?” Nam im lặng, tay nắm cửa càng lạnh hơn. Không ai dám nói trước.",
+   "subtitle": "Nam, con có thức khuya không?",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "knock",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "NÓI THẬT!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 8301,
+   "subtitles": [
+    {
+     "at": 0.09,
+     "text": "Nam, con có thức khuya không?"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s03",
+   "env": "hallway",
+   "narration": "Ông Tư đọc luật dán trên cửa: “Cửa chỉ mở khi nói thật. Nói dối, khóa thêm mười ba phút.” Linh nuốt nước bọt.",
+   "subtitle": "Cửa chỉ mở khi nói thật. Nói dối, khóa thêm mười ba phút.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "LUẬT MỚI!",
+    "after": "NÓI THẬT!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 8302,
+   "subtitles": [
+    {
+     "at": 0.25,
+     "text": "Cửa chỉ mở khi nói thật. Nói dối, khóa thêm mười ba phút."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s04",
+   "env": "bedroom",
+   "narration": "Nam thú nhận: “Con chơi game đến khuya.” Cửa bật mở. Mẹ khoanh tay nhưng không mắng ngay. Bóng người kéo dài trên nền.",
+   "subtitle": "Nam: Con chơi game đến khuya.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "CỬA MỞ!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "lampGlow"
+   ],
+   "detailSeed": 8303,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam: Con chơi game đến khuya."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Linh muốn vào bếp lấy bánh. Cô nói thật: “Con muốn ăn thêm một cái.” Cửa bếp mở, Mẹ bật cười. Nỗi sợ không gọi thành tên.",
+   "subtitle": "Con muốn ăn thêm một cái.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "laugh",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "CỬA MỞ!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 8304,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Con muốn ăn thêm một cái."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Cửa nhà hỏi bằng tiếng kêu kẽo kẹt. Nam nói: “Con sợ đi học muộn.” Cửa mở ra. Câu chuyện chưa dừng ở đó.",
+   "subtitle": "Nam: Con sợ đi học muộn.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "CỬA MỞ!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "plants",
+    "windowLight"
+   ],
+   "detailSeed": 8305,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam: Con sợ đi học muộn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s07",
+   "env": "street_day",
+   "narration": "Trên phố, mọi người xếp hàng trước các cửa hàng, lần lượt nói thật để được vào. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Trên phố, mọi người xếp hàng trước các cửa hàng, lần lượt ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "talk",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 1
+   },
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "CỬA MỞ!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 8306,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Trên phố, mọi người xếp hàng trước các cửa hàng, lần lượt "
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "classroom",
+   "narration": "Cửa lớp không mở khi Nam nói “Em làm bài rồi”. Nam cúi đầu: “Em quên làm câu cuối.” Cửa mở. Tiếng chuông xa vang lên lạnh lẽo.",
+   "subtitle": "Em làm bài rồi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "CỬA MỞ!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books"
+   ],
+   "detailSeed": 8307,
+   "subtitles": [
+    {
+     "at": 0.21,
+     "text": "Em làm bài rồi"
+    },
+    {
+     "at": 0.43,
+     "text": "Em quên làm câu cuối."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s09",
+   "env": "classroom",
+   "narration": "Linh giận Nam vì cậu giấu chuyện quên bài. Nam viết lời xin lỗi lên giấy, Linh vẫn chưa nguôi. Cả nhà nhìn nhau, lặng đi.",
+   "subtitle": "Linh giận Nam vì cậu giấu chuyện quên bài.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "talk",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "CỬA MỞ!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books"
+   ],
+   "detailSeed": 8308,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh giận Nam vì cậu giấu chuyện quên bài."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s10",
+   "env": "hallway",
+   "narration": "Ông Tư đứng trước cửa kho, nói: “Tôi giấu kẹo trong túi.” Cửa mở, ông chia kẹo cho hai anh em. Gió lạ thổi qua thị trấn.",
+   "subtitle": "Tôi giấu kẹo trong túi.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "CỬA MỞ!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 8309,
+   "subtitles": [
+    {
+     "at": 0.24,
+     "text": "Tôi giấu kẹo trong túi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s11",
+   "env": "supermarket",
+   "narration": "Cửa siêu thị đóng chặt. Mẹ nói: “Tôi đang lo hết tiền chợ.” Cửa mở, Linh nắm tay Mẹ. Đồng hồ vẫn chạy từng giây.",
+   "subtitle": "Mẹ: Tôi đang lo hết tiền chợ.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "CỬA MỞ!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "carts",
+    "priceTags"
+   ],
+   "detailSeed": 8310,
+   "subtitles": [
+    {
+     "at": 0.18,
+     "text": "Mẹ: Tôi đang lo hết tiền chợ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "supermarket",
+   "narration": "Nam định nói dối để vào khu đồ chơi, cửa lập tức khóa. Linh: “Đáng đời anh!” Không ai dám nói trước.",
+   "subtitle": "Linh: Đáng đời anh!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "CỬA MỞ!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "carts",
+    "priceTags"
+   ],
+   "detailSeed": 8311,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh: Đáng đời anh!"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "market",
+   "narration": "Ở chợ, Mẹ nói thật rằng bà mua rau vì nhớ món canh của bà ngoại. Cửa quầy hàng mở, người bán tặng thêm hành.",
+   "subtitle": "Ở chợ, Mẹ nói thật rằng bà mua rau vì nhớ món canh của bà ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 1
+   },
+   "event": {
+    "kind": "stall",
+    "label": "",
+    "before": "CHƯA MUA",
+    "after": "ĐÃ MUA!",
+    "effect": "glow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 8312,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở chợ, Mẹ nói thật rằng bà mua rau vì nhớ món canh của bà "
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "bus_stop",
+   "narration": "Cửa xe buýt không mở. Linh thú nhận: “Em sợ say xe.” Cửa xe mở, Nam nhường ghế gần cửa sổ. Bóng người kéo dài trên nền.",
+   "subtitle": "Linh: Em sợ say xe.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "recoil",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "busExtras",
+    "streetExtras"
+   ],
+   "detailSeed": 8313,
+   "subtitles": [
+    {
+     "at": 0.15,
+     "text": "Linh: Em sợ say xe."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "clock_tower",
+   "narration": "Trước cửa tháp đồng hồ, Ông Tư nói: “Tôi nhớ người bạn cũ.” Cánh cửa cũ kỹ từ từ mở ra. Nỗi sợ không gọi thành tên.",
+   "subtitle": "Tôi nhớ người bạn cũ.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00",
+    "crowd": 0
+   },
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "CỬA MỞ!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "towerExtras",
+    "dust"
+   ],
+   "detailSeed": 8314,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi nhớ người bạn cũ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "clock_tower",
+   "narration": "Bên trong tháp có bức ảnh cũ của Ông Tư và bạn. Linh nhẹ nhàng đặt tay lên vai ông. Câu chuyện chưa dừng ở đó.",
+   "subtitle": "Bên trong tháp có bức ảnh cũ của Ông Tư và bạn.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00",
+    "crowd": 1
+   },
+   "event": {
+    "kind": "photo",
+    "label": "",
+    "before": "MỜ DẦN",
+    "after": "RÕ LẠI!",
+    "effect": "appear",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "towerExtras",
+    "dust"
+   ],
+   "detailSeed": 8315,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bên trong tháp có bức ảnh cũ của Ông Tư và bạn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "house_front",
+   "narration": "Về nhà, cửa chính khóa chặt. Mẹ nói: “Mẹ mệt nhưng không muốn các con lo.” Cửa vẫn chưa mở. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Mẹ: Mẹ mệt nhưng không muốn các con lo.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "NÓI THẬT!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "plants",
+    "windowLight"
+   ],
+   "detailSeed": 8316,
+   "subtitles": [
+    {
+     "at": 0.2,
+     "text": "Mẹ: Mẹ mệt nhưng không muốn các con lo."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Nam nói: “Con biết Mẹ mệt.” Linh nói: “Con thương Mẹ.” Cửa mở tung, cả nhà ôm nhau. Tiếng chuông xa vang lên lạnh lẽo.",
+   "subtitle": "Nam: Con biết Mẹ mệt.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "me",
+     "x": 0.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "NÓI THẬT!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "plants",
+    "windowLight"
+   ],
+   "detailSeed": 8317,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam: Con biết Mẹ mệt."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Ông Tư nói: “Tôi thích ăn cơm nhà này nhất.” Cửa bếp tự mở, mùi cơm thơm lan ra. Cả nhà nhìn nhau, lặng đi.",
+   "subtitle": "Ông Tư: Tôi thích ăn cơm nhà này nhất.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "laugh",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "NÓI THẬT!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 8318,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư: Tôi thích ăn cơm nhà này nhất."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Linh hỏi khán giả: “Nếu cửa nhà chỉ mở khi bạn nói thật, bạn sẽ nói điều gì đầu tiên? Comment nhé!” Gió lạ thổi qua thị trấn.",
+   "subtitle": "Linh hỏi khán giả: “Nếu cửa nhà chỉ mở khi bạn nói thật, b",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "NÓI THẬT!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "plants",
+    "windowLight"
+   ],
+   "detailSeed": 8319,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh hỏi khán giả: “Nếu cửa nhà chỉ mở khi bạn nói thật, b"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  }
+ ],
+ "philosophy": "Sự thật là cánh cửa duy nhất mở được nhà; điều chưa nói giữ người ta ngoài cửa",
+ "philosophyScore": 8.0
+}

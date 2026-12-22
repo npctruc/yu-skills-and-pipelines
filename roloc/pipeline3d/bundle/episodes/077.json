@@ -1,0 +1,766 @@
+{
+ "id": "077",
+ "slug": "077_mua-keo-ngot",
+ "title": "Mưa Kẹo Ngọt",
+ "hook": "MƯA KẸO?!",
+ "rule": "LUẬT: Trời Roloc mưa kẹo trong 1 giờ; kẹo nào rơi xuống đất quá 10 giây sẽ b",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "street_day",
+   "narration": "Nam: “Trời mưa kẹo kìa!” Linh: “Hứng mau! Kẹo rơi như mưa, hai đứa há miệng hứng. Kẹo đầy trời, nhạc vui.",
+   "subtitle": "Mưa Kẹo?!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "ruleCard": "LUẬT: Trời Roloc mưa kẹo trong 1 giờ; kẹo nào rơi xuống đất quá 10 giây sẽ b"
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Mẹ: “Đừng ăn kẹo dưới đất!” Nam: “Sao vậy mẹ? Kẹo dưới đất hóa đá, Nam suýt cắn. Kẹo xám lại, tiếng “cạch”.",
+   "subtitle": "Kẹo Hóa Đá!",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Ông Tư: “Luật hôm nay: mưa kẹo 1 giờ, kẹo chạm đất 10 giây là đá! Ông Tư cầm ô hứng kẹo. Bảng luật hình kẹo.",
+   "subtitle": "Luật Mưa Kẹo",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Mẹ: “Lấy thau hứng kẹo đi con.” Linh: “Dạ, thau lớn nhất! Linh ôm thau chạy ra. Thau kêu leng keng.",
+   "subtitle": "Thau Hứng Kẹo",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "street_day",
+   "narration": "Nam: “Kẹo cầu vồng kìa!” Linh: “Của tớ! Hai đứa tranh hứng kẹo hiếm. Kẹo phát sáng bảy màu.",
+   "subtitle": "Kẹo Cầu Vồng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s06",
+   "env": "market",
+   "narration": "Mẹ: “Chợ toàn kẹo đá rồi.” Nam: “Đi cẩn thận kẻo trượt! Đường chợ đầy kẹo đá trơn. Tiếng trượt chân.",
+   "subtitle": "Đường Kẹo Đá",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s07",
+   "env": "supermarket",
+   "narration": "Ông Tư: “Trong nhà không mưa kẹo.” Linh: “Vậy ra ngoài hứng tiếp! Linh chạy ra cửa siêu thị. Cửa tự động mở.",
+   "subtitle": "Ra Ngoài Hứng Kẹo",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "classroom",
+   "narration": "Nam: “Kẹo rơi qua cửa sổ lớp!” Linh: “Hứng bằng hộp bút! Hai đứa hứng kẹo qua cửa sổ. Kẹo bay qua cửa sổ.",
+   "subtitle": "Kẹo Vào Lớp",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "forest",
+   "narration": "Linh: “Kẹo mắc trên lá cây!” Nam: “Rung cây đi! Hai đứa rung cây, kẹo rơi như thác. Kẹo rơi rào rào.",
+   "subtitle": "Thác Kẹo",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s10",
+   "env": "bus_stop",
+   "narration": "Mẹ: “Xe buýt bị kẹo đá chặn rồi.” Nam: “Đẩy đá ra thôi! Ba mẹ con đẩy kẹo đá khỏi đường. Đá lăn ầm ầm.",
+   "subtitle": "Đẩy Kẹo Đá",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "hallway",
+   "narration": "Nam: “Đếm kẹo xem ai nhiều hơn.” Linh: “Tớ 50 viên! Hai đứa đổ kẹo ra đếm. Số đếm tăng nhanh.",
+   "subtitle": "Đếm Kẹo",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "bedroom",
+   "narration": "Mẹ: “Ăn ít thôi kẻo sâu răng.” Linh: “Dạ, con để dành. Linh cất kẹo vào hộp. Hộp kẹo đóng lại.",
+   "subtitle": "Để Dành Kẹo",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "clock_tower",
+   "narration": "Ông Tư: “Còn 10 phút mưa kẹo.” Nam: “Hứng đợt cuối! Ba người giơ thau dưới tháp. Đồng hồ đếm ngược.",
+   "subtitle": "Đợt Kẹo Cuối",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "street_day",
+   "narration": "Linh: “Kẹo khổng lồ kìa!” Nam: “To như quả bóng! Viên kẹo khổng lồ rơi xuống. Bóng kẹo che cả phố.",
+   "subtitle": "Kẹo Khổng Lồ!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "street_day",
+   "narration": "Mẹ: “Đừng để nó chạm đất!” Nam: “Mọi người đỡ cùng! Cả phố giơ tay đỡ kẹo khổng lồ. Đếm ngược 10 giây.",
+   "subtitle": "Đỡ Kẹo Khổng Lồ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "street_day",
+   "narration": "Ông Tư: “Còn 3 giây!” Linh: “Sắp chạm đất rồi! Kẹo khổng lồ hạ thấp dần. Tim đập mạnh.",
+   "subtitle": "Còn 3 Giây!",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "street_day",
+   "narration": "Nam: “Đẩy lên!” Linh: “Được rồi! Mọi người đẩy kẹo lên thau lớn đúng lúc. Pháo giấy, kẹo phát sáng.",
+   "subtitle": "Cao Trào: Cứu Kẹo Khổng Lồ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Mẹ: “Chia kẹo cho cả phố nhé.” Linh: “Ai cũng có phần! Cả nhà chia kẹo khổng lồ. Tim bay.",
+   "subtitle": "Chia Kẹo Cho Cả Phố",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "house_front",
+   "narration": "Nam: “Mưa kẹo hết rồi.” Linh: “Nhưng kẹo đá còn đầy đường. Hai đứa nhìn đường kẹo đá lấp lánh. Nắng lên.",
+   "subtitle": "Sau Cơn Mưa Kẹo",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Linh: “Nếu trời mưa kẹo, bạn sẽ hứng bằng gì? Comment nhé! Giơ thau về camera. Kẹo rơi quanh khung hình.",
+   "subtitle": "Comment: Hứng Kẹo Bằng Gì?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

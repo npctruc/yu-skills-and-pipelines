@@ -1,0 +1,700 @@
+{
+ "id": "134",
+ "slug": "134_bong-ma-cua-chinh-minh",
+ "title": "Bóng Ma Của Chính Mình",
+ "hook": "NAM NHÌN THẤY BÓNG CỦA MÌNH ĐANG TỰ VẪY TA",
+ "rule": "LUẬT: Không ai được nhìn vào bóng của chính mình",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam nhìn thấy bóng của mình đang tự vẫy tay dù cơ thể không hề cử động, cậu giật mình hỏi bóng của mình đang làm gì vậy.",
+   "subtitle": "Nam Nhìn Thấy Bóng Của Mình Đang Tự Vẫy Ta",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Không ai được nhìn vào bóng của chính mình"
+  },
+  {
+   "id": "s02",
+   "env": "hallway",
+   "narration": "Linh nhìn xuống sàn nhà và thấy bóng của mình đã biến mất hoàn toàn, cô bé sợ hãi hỏi bóng của mình đâu rồi thế này.",
+   "subtitle": "Linh Nhìn Xuống Sàn Nhà Và Thấy Bóng Của M",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư đọc thông báo luật mới: không ai được nhìn vào bóng của chính mình, nếu nhìn sẽ bị chiếc bóng kéo đi mất.",
+   "subtitle": "Ông Tư Đọc Thông Báo Luật Mới",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Mẹ vội quay mặt đi khi bóng dưới chân bắt đầu bò lên tường, bà hoảng hốt nhắc mọi người đừng nhìn xuống đất nữa nhé.",
+   "subtitle": "Mẹ Vội Quay Mặt Đi Khi Bóng Dưới Chân Bắt",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "hallway",
+   "narration": "Nam nghe tiếng bước chân lạ phía sau lưng nhưng quay lại không thấy ai, cậu tức giận nói có thứ gì đang theo mình vậy.",
+   "subtitle": "Nam Nghe Tiếng Bước Chân Lạ Phía Sau Lưng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "bedroom",
+   "narration": "Linh phát hiện bóng của Nam đang kéo dài dần về phía cánh cửa, cô bé buồn bã nói bóng cậu đang rời khỏi cơ thể rồi.",
+   "subtitle": "Linh Phát Hiện Bóng Của Nam Đang Kéo Dài D",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "living_room",
+   "narration": "Ông Tư dùng một tấm vải lớn che kín sàn nhà, ông đắc ý nói không nhìn thấy bóng thì sẽ không bị luật bắt đâu.",
+   "subtitle": "Ông Tư Dùng Một Tấm Vải Lớn Che Kín Sàn Nh",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "hallway",
+   "narration": "Mẹ nghe tiếng Nam kêu cứu vọng ra từ phía góc khuất tối tăm, bà hoảng hốt hỏi Nam đang ở đâu vậy con ơi.",
+   "subtitle": "Mẹ Nghe Tiếng Nam Kêu Cứu Vọng Ra Từ Phía",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "bedroom",
+   "narration": "Nam bị chiếc bóng đen kéo sát vào bức tường lạnh lẽo, cậu sợ hãi kêu lên nó đang cố thay thế mình thật rồi cứu với.",
+   "subtitle": "Nam Bị Chiếc Bóng Đen Kéo Sát Vào Bức Tườn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "bedroom",
+   "narration": "Linh dùng chiếc gương hướng ánh sáng ra khỏi phòng ngủ, cô bé quyết tâm nói mình sẽ không để nó bắt cậu đâu Nam.",
+   "subtitle": "Linh Dùng Chiếc Gương Hướng Ánh Sáng Ra Kh",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "Ông Tư phát hiện bóng ma chỉ xuất hiện dưới ánh sáng chiếu trực tiếp, ông nói cả nhà phải thay đổi hướng ánh sáng ngay lập tức.",
+   "subtitle": "Ông Tư Phát Hiện Bóng Ma Chỉ Xuất Hiện Dướ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "hallway",
+   "narration": "Mẹ đóng chặt rèm cửa để ngăn ánh sáng chiếu vào sàn nhà, bà mỉm cười nói bây giờ chúng ta có thể đi lại được rồi.",
+   "subtitle": "Mẹ Đóng Chặt Rèm Cửa Để Ngăn Ánh Sáng Chiế",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "bedroom",
+   "narration": "Nam nhận ra bóng của mình vẫn đang bị mắc kẹt trong tường, cậu buồn bã nói nếu không cứu nó mình sẽ không trở lại bình thường.",
+   "subtitle": "Nam Nhận Ra Bóng Của Mình Vẫn Đang Bị Mắc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "living_room",
+   "narration": "Linh nghe tiếng gõ kỳ lạ phát ra từ bên trong bức tường, cô bé sợ hãi nói nó đang ở ngay sau tường này thôi.",
+   "subtitle": "Linh Nghe Tiếng Gõ Kỳ Lạ Phát Ra Từ Bên Tr",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "bedroom",
+   "narration": "Ông Tư phát hiện một khe sáng nhỏ nối liền với căn phòng, ông nói chỉ cần chiếu sáng vào đúng chỗ là sẽ cứu được Nam.",
+   "subtitle": "Ông Tư Phát Hiện Một Khe Sáng Nhỏ Nối Liền",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Mẹ bật đèn sáng khiến các bóng đen đổ dồn về một góc phòng, bà giật mình kêu lên tất cả đang tập trung ở kia kìa.",
+   "subtitle": "Mẹ Bật Đèn Sáng Khiến Các Bóng Đen Đổ Dồn",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "bedroom",
+   "narration": "Chiếc bóng khổng lồ trùm lấy Nam và kéo cậu dần vào trong tường, Nam khóc và kêu lên mình không thoát được nữa rồi.",
+   "subtitle": "Chiếc Bóng Khổng Lồ Trùm Lấy Nam Và Kéo Cậ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "bedroom",
+   "narration": "Linh xoay gương phản chiếu ánh sáng thẳng vào chiếc bóng đen, cô bé hét lớn trả Nam lại đây ngay lập tức cho tôi.",
+   "subtitle": "Linh Xoay Gương Phản Chiếu Ánh Sáng Thẳng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Chiếc bóng trở lại đúng vị trí và mọi người thoát nạn an toàn, Ông Tư cười nói đôi khi không nhìn thấy lại là cách an toàn nhất.",
+   "subtitle": "Chiếc Bóng Trở Lại Đúng Vị Trí Và Mọi Ngườ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Nam hỏi khán giả nếu bóng của bạn tự hoạt động và đi lại khắp nơi, bạn có dám nhìn thẳng vào nó không, comment nhé.",
+   "subtitle": "Nam Hỏi Khán Giả Nếu Bóng Của Bạn Tự Hoạt",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

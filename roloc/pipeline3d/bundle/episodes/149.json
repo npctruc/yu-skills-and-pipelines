@@ -1,0 +1,752 @@
+{
+ "id": "149",
+ "slug": "149_moi-thu-deu-co-gia-bang-ky-uc",
+ "title": "Mọi Thứ Đều Có Giá Bằng Ký Ức",
+ "hook": "NAM CẦM MỘT MÓN ĐỒ CHƠI TRONG SIÊU THỊ THÌ",
+ "rule": "LUẬT: Mua đồ bằng ký ức",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "supermarket",
+   "narration": "Nam cầm một món đồ chơi trong siêu thị thì nhân viên nói cậu phải trả bằng một ký ức tuổi thơ, Linh hoảng hốt kéo anh trai ra.",
+   "subtitle": "Nam Cầm Một Món Đồ Chơi Trong Siêu Thị Thì",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "ruleCard": "LUẬT: Mua đồ bằng ký ức"
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Mẹ đứng trước cửa nhà thấy một tấm bảng ghi mọi thứ hôm nay đều phải mua bằng ký ức, Ông Tư vội kéo bà vào trong.",
+   "subtitle": "Mẹ Đứng Trước Cửa Nhà Thấy Một Tấm Bảng Gh",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư giải thích luật mới: hôm nay, tiền không còn giá trị, mọi giao dịch đều phải trả bằng một ký ức của người mua.",
+   "subtitle": "Ông Tư Giải Thích Luật Mới",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "hallway",
+   "narration": "Linh chạy khắp hành lang đòi mua kẹo bằng ký ức về bài kiểm tra điểm kém, Nam mắng em vì coi thường ký ức của chính mình.",
+   "subtitle": "Linh Chạy Khắp Hành Lang Đòi Mua Kẹo Bằng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "Mẹ ngồi trong phòng ngủ nhớ lại ký ức về ngày Linh chào đời, bà thề sẽ không bao giờ dùng ký ức quý giá đó để mua bất cứ thứ gì.",
+   "subtitle": "Mẹ Ngồi Trong Phòng Ngủ Nhớ Lại Ký Ức Về N",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Ông Tư bảo mọi người chỉ dùng những ký ức không quan trọng để mua đồ cần thiết, tuyệt đối giữ lại ký ức về gia đình và người thân.",
+   "subtitle": "Ông Tư Bảo Mọi Người Chỉ Dùng Những Ký Ức",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "classroom",
+   "narration": "Nam đến lớp học phải trả ký ức về một buổi học nhàm chán để mua bút mới, Linh cười nói đó là giao dịch quá hời.",
+   "subtitle": "Nam Đến Lớp Học Phải Trả Ký Ức Về Một Buổi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "supermarket",
+   "narration": "Mẹ đi siêu thị mua rau bằng ký ức về một ngày mưa buồn, Linh đi theo và ngạc nhiên vì Mẹ vẫn nhớ rõ mọi thứ khác.",
+   "subtitle": "Mẹ Đi Siêu Thị Mua Rau Bằng Ký Ức Về Một N",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "market",
+   "narration": "Nam theo Mẹ ra chợ, một người bán hàng đòi ký ức về sinh nhật của Nam để đổi lấy con cá lớn, Mẹ lập tức từ chối.",
+   "subtitle": "Nam Theo Mẹ Ra Chợ, Một Người Bán Hàng Đòi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "bus_stop",
+   "narration": "Linh đứng ở bến xe đòi mua vé bằng ký ức về lần bị ngã xe đạp, Nam hoảng hốt ngăn em lại vì sợ em quên mất bài học.",
+   "subtitle": "Linh Đứng Ở Bến Xe Đòi Mua Vé Bằng Ký Ức V",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "street_day",
+   "narration": "Ông Tư đi trên phố thấy nhiều người ngơ ngác vì đã bán quá nhiều ký ức, không còn nhớ mình là ai hay nhà ở đâu.",
+   "subtitle": "Ông Tư Đi Trên Phố Thấy Nhiều Người Ngơ Ng",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "clock_tower",
+   "narration": "Nam leo lên tháp đồng hồ nhìn xuống thành phố, thấy mọi người trao đổi ký ức khắp nơi, Linh nói thành phố trông thật kỳ lạ hôm nay.",
+   "subtitle": "Nam Leo Lên Tháp Đồng Hồ Nhìn Xuống Thành",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Linh chạy vào rừng thấy một người lạ đòi mua ký ức về gia đình của em với giá rất cao, Nam lao tới kéo em chạy trốn.",
+   "subtitle": "Linh Chạy Vào Rừng Thấy Một Người Lạ Đòi M",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true
+   }
+  },
+  {
+   "id": "s14",
+   "env": "living_room",
+   "narration": "Mẹ nghiêm khắc cấm Linh bán bất kỳ ký ức nào về gia đình, Linh cúi đầu hứa sẽ giữ gìn mọi kỷ niệm quý giá của mình.",
+   "subtitle": "Mẹ Nghiêm Khắc Cấm Linh Bán Bất Kỳ Ký Ức N",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "hallway",
+   "narration": "Ông Tư phát cho mọi người danh sách những ký ức không quan trọng có thể dùng để mua đồ, Nam gật đầu ghi nhớ thật kỹ.",
+   "subtitle": "Ông Tư Phát Cho Mọi Người Danh Sách Những",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "bedroom",
+   "narration": "Linh nằm trong phòng ngủ liệt kê những ký ức nhàm chán nhất của mình để mua đồ chơi, Nam giật mình vì danh sách dài đến bất ngờ.",
+   "subtitle": "Linh Nằm Trong Phòng Ngủ Liệt Kê Những Ký",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "street_day",
+   "narration": "Nam đứng giữa phố thấy Mẹ sắp bán ký ức về ngày cưới để mua thuốc cho Ông Tư, Linh khóc lớn ngăn Mẹ lại.",
+   "subtitle": "Nam Đứng Giữa Phố Thấy Mẹ Sắp Bán Ký Ức Về",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "clock_tower",
+   "narration": "Ông Tư leo lên tháp đồng hồ, rung chuông thật lớn kết thúc luật mua bán bằng ký ức, mọi ký ức đã bán đều trở lại với chủ nhân.",
+   "subtitle": "Ông Tư Leo Lên Tháp Đồng Hồ, Rung Chuông T",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Mẹ, Ông Tư, Nam và Linh ngồi trong phòng khách ôn lại kỷ niệm gia đình, mọi người cười hạnh phúc vì ký ức vẫn còn nguyên vẹn.",
+   "subtitle": "Mẹ, Ông Tư, Nam Và Linh Ngồi Trong Phòng K",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Linh hỏi khán giả: nếu phải mua đồ bằng ký ức, bạn sẽ bán ký ức nào đầu tiên và giữ lại ký ức nào nhất? Comment chia sẻ nhé!",
+   "subtitle": "Linh Hỏi Khán Giả",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

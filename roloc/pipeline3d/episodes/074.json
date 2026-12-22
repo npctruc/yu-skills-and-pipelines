@@ -1,0 +1,1013 @@
+{
+ "id": "074",
+ "slug": "074_an-gi-noi-giong-do",
+ "title": "Ăn Gì Nói Giọng Đó",
+ "hook": "GIỌNG ỚT?!",
+ "rule": "LUẬT: Ăn món gì ở Roloc sẽ nói giọng của món đó trong 5 phút: ăn ớt giọng kh",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam: “Mẹ ơi, con nóng quáaa!” Mẹ: “Giọng con sao khàn vậy? Nam vừa ăn ớt, miệng phun khói nhỏ. Khói đỏ từ miệng.",
+   "subtitle": "Giọng Ớt?!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Ăn món gì ở Roloc sẽ nói giọng của món đó trong 5 phút: ăn ớt giọng kh",
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Linh: “Để tớ ăn kem!” Nam: “Đừng! Linh ăn kem, giọng run cầm cập. Bông tuyết quanh miệng Linh.",
+   "subtitle": "Giọng Kem Run",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Ông Tư: “Luật hôm nay: ăn gì nói giọng đó 5 phút! Ông Tư giơ bảng luật. Bảng luật hiện hình món ăn.",
+   "subtitle": "Luật Ăn Gì Nói Giọng Đó",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "clock",
+    "label": "ĐỒNG HỒ",
+    "before": "LUẬT MỚI!",
+    "after": "ĐÚNG GIỜ!",
+    "effect": "count",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "classroom",
+   "narration": "Nam: “Thưa cô, em… ngọt quá ạ.” Linh: “Cậu ăn mật ong hả? Giọng Nam ngọt lịm, cả lớp cười. Tim vàng bay.",
+   "subtitle": "Giọng Mật Ong",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "supermarket",
+   "narration": "Mẹ: “Con nếm thử chanh không?” Linh: “Chuaaa quá mẹ ơi! Linh ăn chanh, giọng chua chát, mặt nhăn. Mặt Linh nhăn như chanh.",
+   "subtitle": "Giọng Chanh Chua",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "market",
+   "narration": "Ông Tư: “Ăn gừng cho ấm giọng.” Nam: “Giọng cháu… cay nồng rồi! Nam ăn gừng, giọng trầm ấm. Hơi ấm vàng.",
+   "subtitle": "Giọng Gừng Ấm",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "bedroom",
+   "narration": "Linh: “Tớ ăn kẹo dẻo, giọng dính quá.” Nam: “Nói chậm thôi! Giọng Linh kéo dài dính dính. Chữ thoại kéo giãn.",
+   "subtitle": "Giọng Kẹo Dẻo",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "hallway",
+   "narration": "Mẹ: “Con ăn tỏi hả?” Nam: “Giọng con… nồng quá mẹ! Mẹ bịt mũi lùi lại. Làn khói xanh.",
+   "subtitle": "Giọng Tỏi Nồng",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "classroom",
+   "narration": "Linh: “Giờ thuyết trình, cấm ăn linh tinh.” Nam: “Tớ chỉ ăn bánh mì thôi. Nam nói giọng bình thường, hơi khô.",
+   "subtitle": "Giọng Bánh Mì Khô",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "bus_stop",
+   "narration": "Nam: “Tớ khát, uống nước lọc thôi.” Linh: “Giọng trong veo rồi! Nam uống nước, giọng trong trẻo. Giọt nước lấp lánh.",
+   "subtitle": "Giọng Nước Lọc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "forest",
+   "narration": "Linh: “Quả dại này ngọt quá!” Nam: “Giọng cậu ngọt như chim hót. Linh ăn quả rừng, giọng líu lo. Chim bay quanh.",
+   "subtitle": "Giọng Quả Rừng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog"
+   },
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "supermarket",
+   "narration": "Ông Tư: “Đừng ăn mù tạt!” Nam: “Xộc lên mũi rồi ông ơi! Nam ăn mù tạt, nước mắt chảy, giọng nghẹn. Khói xanh bốc lên đầu.",
+   "subtitle": "Giọng Mù Tạt",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "living_room",
+   "narration": "Mẹ: “Ăn cháo cho giọng dịu lại.” Linh: “Giọng con mềm rồi mẹ. Linh ăn cháo, giọng nhẹ nhàng. Hơi cháo ấm.",
+   "subtitle": "Giọng Cháo Dịu",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "market",
+   "narration": "Nam: “Thi giọng hay nhất không?” Linh: “Tớ ăn mật ong, cậu ăn kem! Hai đứa chuẩn bị thi giọng. Micro hiện lên.",
+   "subtitle": "Thi Giọng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "street_day",
+   "narration": "Ông Tư: “Linh thắng giọng ngọt!” Nam: “Giọng tớ run quá! Linh hát ngọt, Nam run cầm cập. Cúp vàng hiện lên.",
+   "subtitle": "Linh Thắng!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "clock_tower",
+   "narration": "Mẹ: “Sắp hết luật rồi, ăn bữa tối bình thường nhé. Cả nhà nhìn đồng hồ tháp. Kim đồng hồ quay.",
+   "subtitle": "Sắp Hết Luật",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "clock",
+    "label": "ĐỒNG HỒ",
+    "before": "CHƯA TỚI GIỜ",
+    "after": "ĐÚNG GIỜ!",
+    "effect": "count",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Nam: “Con lỡ ăn ớt trong canh!” Linh: “Giọng lửa trở lại! Nam phun khói, cả nhà né. Lửa nhỏ phun ra.",
+   "subtitle": "Cao Trào: Giọng Lửa Trở Lại",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Mẹ: “Uống sữa đi con.” Nam: “Giọng con… dịu rồi mẹ. Nam uống sữa, khói tan. Khói tan thành tim.",
+   "subtitle": "Sữa Dập Lửa",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "bedroom",
+   "narration": "Linh: “Mai ăn gì cũng phải nghĩ trước.” Nam: “Ừ, nhất là ớt. Hai đứa cười, cất lọ ớt xa. Lọ ớt bị khóa.",
+   "subtitle": "Nghĩ Trước Khi Ăn",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "bedroom",
+   "narration": "Linh: “Nếu ăn gì nói giọng đó, bạn sẽ ăn món gì đầu tiên? Comment nhé! Chỉ vào camera. Món ăn bay quanh.",
+   "subtitle": "Comment: Ăn Món Gì?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  }
+ ]
+}

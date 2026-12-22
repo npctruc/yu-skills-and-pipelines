@@ -1,0 +1,703 @@
+{
+ "id": "049",
+ "slug": "049_nguoi-doi-ky-uc",
+ "title": "Người Đổi Ký Ức",
+ "hook": "KÝ ỨC CỦA NGƯỜI KHÁC",
+ "rule": "LUẬT: ĐỔI KÝ ỨC, SỐNG THAY MỘT NGÀY",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "classroom",
+   "narration": "Linh: “Sao em nhớ mình từng là vận động viên?” Linh nhìn huy chương lạ trong cặp.",
+   "subtitle": "Ký ức của người khác",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   },
+   "ruleCard": "LUẬT: ĐỔI KÝ ỨC, SỐNG THAY MỘT NGÀY"
+  },
+  {
+   "id": "s02",
+   "env": "classroom",
+   "narration": "Bạn học: “Tớ lại nhớ mình từng học piano.” Bạn học gõ nhịp trên bàn.",
+   "subtitle": "Tớ lại nhớ mình từng học piano.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "job": "student",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s03",
+   "env": "hallway",
+   "narration": "Bà Tám: “Đổi ký ức thì phải sống thử một ngày của người kia.” Bà Tám tráo hai tấm ảnh.",
+   "subtitle": "Đổi ký ức thì phải sống thử một ngày của…",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "street_day",
+   "narration": "Người lạ: “Muốn quên nỗi buồn không?” Người lạ mở vali đầy ảnh. Không ai nói thêm lời nào, bởi ai cũng hiểu rằng ở thị trấn.",
+   "subtitle": "Muốn quên nỗi buồn không?",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "job": "farmer",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s05",
+   "env": "street_day",
+   "narration": "Linh: “Ông đã đổi ký ức của cả lớp.” Linh chỉ vào vali. Không khí ở thị trấn Mười Ba bỗng lặng đi, như thể cả con.",
+   "subtitle": "Ông đã đổi ký ức của cả lớp.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s06",
+   "env": "supermarket",
+   "narration": "Nam: “Anh nhớ mình từng làm đầu bếp.” Nam nấu ăn thành thạo bất thường.",
+   "subtitle": "Anh nhớ mình từng làm đầu bếp.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s07",
+   "env": "living_room",
+   "narration": "Linh: “Ký ức vui của người khác cũng có nỗi đau riêng.” Linh khóc vì nhớ một người mẹ lạ.",
+   "subtitle": "Ký ức vui của người khác cũng có nỗi đau…",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "market",
+   "narration": "Người lạ: “Ai cũng muốn cuộc đời tốt hơn.” Ông ta thu tiền. Không ai nói thêm lời nào, bởi ai cũng hiểu rằng ở thị trấn.",
+   "subtitle": "Ai cũng muốn cuộc đời tốt hơn.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "point",
+     "job": "farmer",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s09",
+   "env": "bus_stop",
+   "narration": "Nam: “Có người quên mất nhà mình.” Một cụ già đứng lạc. Không khí ở thị trấn Mười Ba bỗng lặng đi, như thể cả con phố.",
+   "subtitle": "Có người quên mất nhà mình.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "house_front",
+   "narration": "Cụ già: “Đây có phải nhà tôi không?” Cụ nhìn cửa nhà lạ. Ở Mười Ba, những chuyện kỳ lạ chưa bao giờ đến một mình, và.",
+   "subtitle": "Đây có phải nhà tôi không?",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "job": "farmer",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "Linh: “Phải đổi lại tất cả.” Linh mở vali ảnh. Mọi ánh mắt xung quanh đều đổ dồn về phía họ, còn tiếng chuông tháp đồng hồ.",
+   "subtitle": "Phải đổi lại tất cả.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "street_day",
+   "narration": "Người lạ: “Đổi lại thì phải chịu nỗi buồn ban đầu.” Ông ta đóng vali.",
+   "subtitle": "Đổi lại thì phải chịu nỗi buồn ban đầu.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "job": "farmer",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s13",
+   "env": "classroom",
+   "narration": "Bạn học: “Tớ muốn ký ức của mình.” Bạn học giơ tay. Không khí ở thị trấn Mười Ba bỗng lặng đi, như thể cả con phố.",
+   "subtitle": "Tớ muốn ký ức của mình.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "job": "student",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s14",
+   "env": "classroom",
+   "narration": "Cả lớp: “Chúng em cũng vậy.” Mọi người đứng lên. Ở Mười Ba, những chuyện kỳ lạ chưa bao giờ đến một mình, và lần này cũng.",
+   "subtitle": "Chúng em cũng vậy.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "job": "student",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s15",
+   "env": "hallway",
+   "narration": "Linh: “Mở vali đi.” Linh đối mặt người lạ. Mọi ánh mắt xung quanh đều đổ dồn về phía họ, còn tiếng chuông tháp đồng hồ thì.",
+   "subtitle": "Mở vali đi.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "hallway",
+   "narration": "Người lạ: “Tôi cũng đã đổi ký ức của mình.” Ông lấy ảnh của chính mình ra.",
+   "subtitle": "Tôi cũng đã đổi ký ức của mình.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "job": "farmer",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s17",
+   "env": "street_day",
+   "narration": "Người lạ: “Tôi quên mất mình từng có gia đình.” Ông mở vali, ảnh bay về chủ.",
+   "subtitle": "Tôi quên mất mình từng có gia đình.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "job": "farmer",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s18",
+   "env": "street_sunset",
+   "narration": "Linh: “Ký ức buồn cũng là của mình.” Linh nhận lại ký ức, nước mắt rơi.",
+   "subtitle": "Ở MƯỜI BA, KHÔNG CÓ GÌ MIỄN PHÍ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s19",
+   "env": "classroom",
+   "narration": "Nam: “Anh lại nấu ăn dở rồi.” Nam làm cháy bánh. Mọi ánh mắt xung quanh đều đổ dồn về phía họ, còn tiếng chuông tháp đồng.",
+   "subtitle": "Anh lại nấu ăn dở rồi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s20",
+   "env": "classroom",
+   "narration": "Linh: “Nếu đổi được một ký ức buồn, bạn có đổi không?” Một tấm ảnh trống xuất hiện trên bàn.",
+   "subtitle": "Nếu đổi được một ký ức buồn, bạn có đổi…",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "appear"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  }
+ ]
+}

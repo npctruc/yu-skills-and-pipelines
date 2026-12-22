@@ -1,0 +1,2032 @@
+{
+ "id": "100",
+ "slug": "100_goi-ten-vi-thuong",
+ "title": "Gọi Tên Vì Thương",
+ "hook": "ĐỒNG HỒ 19",
+ "rule": "LUẬT: Gia đình chứng minh họ gọi tên nhau vì tình thương, khiến luật Người Thân biến t",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Đồng hồ 19:00, cả nhà vẫn cười, không vội gọi tên. Tiếng chuông xa xa vang lên, lạnh đến rợn người.",
+   "subtitle": "Đồng hồ 19:00, cả nhà vẫn cười, không vội gọi tên.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "ongTu",
+     "x": 0.2,
+     "z": -2.45,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "ĐỨNG YÊN",
+    "after": "CHẠY RỒI!",
+    "effect": "count",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "plants",
+    "windowLight"
+   ],
+   "detailSeed": 10000,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Đồng hồ 19:00, cả nhà vẫn cười, không vội gọi tên."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Linh ôm Mẹ: “Mẹ ơi, con gọi mẹ vì con thương mẹ.” Cả nhà nhìn nhau, không ai dám nói trước.",
+   "subtitle": "Mẹ ơi, con gọi mẹ vì con thương mẹ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "cup",
+    "label": "",
+    "before": "BỐN CỐC",
+    "after": "VÌ THƯƠNG!",
+    "effect": "glow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 10001,
+   "subtitles": [
+    {
+     "at": 0.12,
+     "text": "Mẹ ơi, con gọi mẹ vì con thương mẹ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Nam nắm tay Linh: “Linh, anh ở đây.” Một cơn gió lạ thổi qua, mang theo mùi ký ức cũ.",
+   "subtitle": "Linh, anh ở đây.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "cup",
+    "label": "",
+    "before": "LUẬT MỚI!",
+    "after": "VÌ THƯƠNG!",
+    "effect": "glow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 10002,
+   "subtitles": [
+    {
+     "at": 0.19,
+     "text": "Linh, anh ở đây."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Mẹ nhìn Ông Tư: “Ông Tư, nhà này có chỗ cho ông.” Đồng hồ vẫn chạy, từng giây nặng như đá.",
+   "subtitle": "Ông Tư, nhà này có chỗ cho ông.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "ĐỨNG YÊN",
+    "after": "CHẠY RỒI!",
+    "effect": "count",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 10003,
+   "subtitles": [
+    {
+     "at": 0.16,
+     "text": "Ông Tư, nhà này có chỗ cho ông."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Ông Tư khóc: “Ông nghe rồi. Lần này không phải vì luật.” Không ai biết ngày mai luật sẽ đòi thêm điều gì.",
+   "subtitle": "Ông Tư: Ông nghe rồi. Lần này không phải vì luật.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "cup",
+    "label": "",
+    "before": "CỐC TRỐNG",
+    "after": "CÓ NGƯỜI!",
+    "effect": "glow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 10004,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư: Ông nghe rồi. Lần này không phải vì luật."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s06",
+   "env": "clock_tower",
+   "narration": "Chuông tháp rung nhẹ, không còn tiếng loa đe dọa. Nhưng lần này, họ quyết không bỏ nhau lại phía sau.",
+   "subtitle": "Chuông tháp rung nhẹ, không còn tiếng loa đe dọa.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "shockjump",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00",
+    "crowd": 0
+   },
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "ĐỨNG YÊN",
+    "after": "CHẠY RỒI!",
+    "effect": "count",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "towerExtras",
+    "dust"
+   ],
+   "detailSeed": 10005,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Chuông tháp rung nhẹ, không còn tiếng loa đe dọa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "street_day",
+   "narration": "Trên phố, các gia đình mở cửa gọi tên nhau bằng giọng dịu dàng. Ánh đèn chập chờn, bóng người kéo dài trên nền nhà.",
+   "subtitle": "Trên phố, các gia đình mở cửa gọi tên nhau bằng giọng dịu ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 1
+   },
+   "event": {
+    "kind": "nameplate",
+    "label": "",
+    "before": "MẤT TÊN",
+    "after": "CÓ TÊN!",
+    "effect": "appear",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 10006,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Trên phố, các gia đình mở cửa gọi tên nhau bằng giọng dịu "
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "market",
+   "narration": "Ở chợ, người phụ nữ từng quên sinh nhật con bỗng nhớ lại và bật khóc. Trong lòng mỗi người đều có một nỗi sợ không gọi thành tên.",
+   "subtitle": "Ở chợ, người phụ nữ từng quên sinh nhật con bỗng nhớ lại v",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "event": {
+    "kind": "stall",
+    "label": "",
+    "before": "CHƯA MUA",
+    "after": "ĐÃ MUA!",
+    "effect": "glow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 10007,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở chợ, người phụ nữ từng quên sinh nhật con bỗng nhớ lại v"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "classroom",
+   "narration": "Nam viết bài văn mới: “Gia đình là nơi người ta gọi tên nhau bằng tình thương.” Và câu chuyện của gia đình này vẫn chưa dừng lại ở đó.",
+   "subtitle": "Gia đình là nơi người ta gọi tên nhau bằng tình thương.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "talk",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "letter",
+    "label": "",
+    "before": "CHƯA VIẾT",
+    "after": "ĐÃ VIẾT!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books"
+   ],
+   "detailSeed": 10008,
+   "subtitles": [
+    {
+     "at": 0.15,
+     "text": "Gia đình là nơi người ta gọi tên nhau bằng tình thương."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s10",
+   "env": "classroom",
+   "narration": "Linh vẽ bốn người nắm tay, không ai bị mờ mặt. Ở thị trấn Mười Ba, không có gì miễn phí.",
+   "subtitle": "Linh vẽ bốn người nắm tay, không ai bị mờ mặt.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "cup",
+    "label": "",
+    "before": "CỐC TRỐNG",
+    "after": "CÓ NGƯỜI!",
+    "effect": "glow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books"
+   ],
+   "detailSeed": 10009,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh vẽ bốn người nắm tay, không ai bị mờ mặt."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s11",
+   "env": "supermarket",
+   "narration": "Ông Tư mua bánh, người bán nhớ đúng món ông thích. Tiếng chuông xa xa vang lên, lạnh đến rợn người.",
+   "subtitle": "Ông Tư mua bánh, người bán nhớ đúng món ông thích.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "event": {
+    "kind": "stall",
+    "label": "",
+    "before": "CHƯA MUA",
+    "after": "ĐÃ MUA!",
+    "effect": "glow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "carts",
+    "priceTags"
+   ],
+   "detailSeed": 10010,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư mua bánh, người bán nhớ đúng món ông thích."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "bus_stop",
+   "narration": "Mẹ đứng ở bến xe, không còn sợ trễ giờ gọi tên. Cả nhà nhìn nhau, không ai dám nói trước.",
+   "subtitle": "Mẹ đứng ở bến xe, không còn sợ trễ giờ gọi tên.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "event": {
+    "kind": "bus",
+    "label": "",
+    "before": "CHƯA TỚI",
+    "after": "XE TỚI!",
+    "effect": "move",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "busExtras",
+    "streetExtras"
+   ],
+   "detailSeed": 10011,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ đứng ở bến xe, không còn sợ trễ giờ gọi tên."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Nam và Linh vào bìa rừng, sợi chỉ đỏ hiện lại dẫn đường về. Một cơn gió lạ thổi qua, mang theo mùi ký ức cũ.",
+   "subtitle": "Nam và Linh vào bìa rừng, sợi chỉ đỏ hiện lại dẫn đường về",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "thread",
+    "label": "",
+    "before": "ĐÃ HỨA",
+    "after": "GIỮ LỜI!",
+    "effect": "grow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 10012,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam và Linh vào bìa rừng, sợi chỉ đỏ hiện lại dẫn đường về"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "bedroom",
+   "narration": "Linh đặt chiếc nơ hồng cạnh ảnh gia đình bốn người. Đồng hồ vẫn chạy, từng giây nặng như đá.",
+   "subtitle": "Linh đặt chiếc nơ hồng cạnh ảnh gia đình bốn người.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "run",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "ĐỨNG YÊN",
+    "after": "CHẠY RỒI!",
+    "effect": "count",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "lampGlow"
+   ],
+   "detailSeed": 10013,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh đặt chiếc nơ hồng cạnh ảnh gia đình bốn người."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Ký ức học đi xe đạp trở về: Mẹ chạy phía sau, Ông Tư đứng cổ vũ. Không ai biết ngày mai luật sẽ đòi thêm điều gì.",
+   "subtitle": "Ký ức học đi xe đạp trở về: Mẹ chạy phía sau, Ông Tư đứng ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "cup",
+    "label": "",
+    "before": "CỐC TRỐNG",
+    "after": "CÓ NGƯỜI!",
+    "effect": "glow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 10014,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ký ức học đi xe đạp trở về: Mẹ chạy phía sau, Ông Tư đứng "
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Nam ôm Mẹ: “Con nhớ rồi. Mẹ là người giữ con không ngã.” Nhưng lần này, họ quyết không bỏ nhau lại phía sau.",
+   "subtitle": "Con nhớ rồi. Mẹ là người giữ con không ngã.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "cup",
+    "label": "",
+    "before": "CỐC TRỐNG",
+    "after": "CÓ NGƯỜI!",
+    "effect": "glow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 10015,
+   "subtitles": [
+    {
+     "at": 0.09,
+     "text": "Con nhớ rồi. Mẹ là người giữ con không ngã."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s17",
+   "env": "hallway",
+   "narration": "Ông Tư gõ cửa ba lần, nhưng lần này cửa đã mở sẵn. Ánh đèn chập chờn, bóng người kéo dài trên nền nhà.",
+   "subtitle": "Ông Tư gõ cửa ba lần, nhưng lần này cửa đã mở sẵn.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "knock",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "cup",
+    "label": "",
+    "before": "BỐN CỐC",
+    "after": "VÌ THƯƠNG!",
+    "effect": "glow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 10016,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư gõ cửa ba lần, nhưng lần này cửa đã mở sẵn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Linh cười: “Ông vào đi, nhà mình chờ ông ăn cơm.” Trong lòng mỗi người đều có một nỗi sợ không gọi thành tên.",
+   "subtitle": "Linh: Ông vào đi, nhà mình chờ ông ăn cơm.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "laugh",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "cup",
+    "label": "",
+    "before": "BỐN CỐC",
+    "after": "VÌ THƯƠNG!",
+    "effect": "glow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "plants",
+    "windowLight"
+   ],
+   "detailSeed": 10017,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh: Ông vào đi, nhà mình chờ ông ăn cơm."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Bốn chiếc cốc đặt cạnh nhau. Mẹ: “Từ nay, gọi tên nhau là để nhớ mình thương nhau.” Và câu chuyện của gia đình này vẫn chưa dừng lại ở đó.",
+   "subtitle": "Mẹ: Từ nay, gọi tên nhau là để nhớ mình thương nhau.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "heart_hands",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "ongTu",
+     "x": 0.2,
+     "z": -2.45,
+     "ry": 0.0,
+     "expr": "love",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "cup",
+    "label": "",
+    "before": "BỐN CỐC",
+    "after": "VÌ THƯƠNG!",
+    "effect": "glow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 10018,
+   "subtitles": [
+    {
+     "at": 0.18,
+     "text": "Mẹ: Từ nay, gọi tên nhau là để nhớ mình thương nhau."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s20",
+   "env": "clock_tower",
+   "narration": "Chuông tháp ngân vang ấm áp. Linh nói: “Roloc không còn lấy ký ức nữa. Roloc giữ ký ức bằng tình thân.”",
+   "subtitle": "Linh: Roloc không còn lấy ký ức nữa. Roloc giữ ký ức bằng tình t",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "me",
+     "x": 0.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "ongTu",
+     "x": 0.2,
+     "z": -2.45,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00",
+    "crowd": 0
+   },
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "ĐỨNG YÊN",
+    "after": "CHẠY RỒI!",
+    "effect": "count",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "towerExtras",
+    "dust"
+   ],
+   "detailSeed": 10019,
+   "subtitles": [
+    {
+     "at": 0.24,
+     "text": "Linh: Roloc không còn lấy ký ức nữa. Roloc giữ ký ức bằng tình t"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  }
+ ],
+ "philosophy": "Gọi tên vì thương chứ không vì sợ: tình thân giữ ký ức",
+ "philosophyScore": 8.5
+}

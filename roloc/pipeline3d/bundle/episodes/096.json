@@ -1,0 +1,2010 @@
+{
+ "id": "096",
+ "slug": "096_rung-khong-ten",
+ "title": "Rừng Không Tên",
+ "hook": "CẢ NHÀ BƯỚC VÀO RỪNG, TIẾNG LOA THÀNH PHỐ",
+ "rule": "LUẬT: Trong rừng, luật gọi tên không hoạt động; nhưng ai ở lại quá lâu sẽ quên đường v",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "forest",
+   "narration": "Cả nhà bước vào rừng, tiếng loa thành phố tắt hẳn. Ánh đèn chập chờn, bóng người kéo dài trên nền nhà.",
+   "subtitle": "Cả nhà bước vào rừng, tiếng loa thành phố tắt hẳn.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "recoil",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "me",
+     "x": 0.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "ongTu",
+     "x": 0.2,
+     "z": -2.45,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "tree",
+    "label": "",
+    "before": "RỪNG GIỮ",
+    "after": "LẠC ĐƯỜNG",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 9600,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cả nhà bước vào rừng, tiếng loa thành phố tắt hẳn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "env": "forest",
+   "narration": "Linh reo: “Ở đây không ai đòi ký ức!” Mẹ vẫn nắm chặt tay Linh. Trong lòng mỗi người đều có một nỗi sợ không gọi thành tên.",
+   "subtitle": "Ở đây không ai đòi ký ức!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "tree",
+    "label": "",
+    "before": "RỪNG GIỮ",
+    "after": "LẠC ĐƯỜNG",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 9601,
+   "subtitles": [
+    {
+     "at": 0.07,
+     "text": "Ở đây không ai đòi ký ức!"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "forest",
+   "narration": "Ông Tư cảnh báo: “Rừng giữ ký ức, nhưng lấy phương hướng.” Và câu chuyện của gia đình này vẫn chưa dừng lại ở đó.",
+   "subtitle": "Rừng giữ ký ức, nhưng lấy phương hướng.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "tree",
+    "label": "",
+    "before": "LUẬT MỚI!",
+    "after": "LẠC ĐƯỜNG",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 9602,
+   "subtitles": [
+    {
+     "at": 0.14,
+     "text": "Rừng giữ ký ức, nhưng lấy phương hướng."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "forest",
+   "narration": "Nam buộc sợi chỉ đỏ vào cây. Nam: “Vậy mình đánh dấu đường về.” Ở thị trấn Mười Ba, không có gì miễn phí.",
+   "subtitle": "Nam: Vậy mình đánh dấu đường về.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "thread",
+    "label": "",
+    "before": "ĐÃ HỨA",
+    "after": "GIỮ LỜI!",
+    "effect": "grow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 9603,
+   "subtitles": [
+    {
+     "at": 0.23,
+     "text": "Nam: Vậy mình đánh dấu đường về."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "forest",
+   "narration": "Mẹ kể chuyện ngày Nam mới sinh. Nam nghe như lần đầu. Tiếng chuông xa xa vang lên, lạnh đến rợn người.",
+   "subtitle": "Mẹ kể chuyện ngày Nam mới sinh.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "heart_hands",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "tree",
+    "label": "",
+    "before": "RỪNG SÂU",
+    "after": "CÓ ĐƯỜNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 9604,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ kể chuyện ngày Nam mới sinh."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "forest",
+   "narration": "Linh cười lớn, tiếng cười không bị thành phố cắt mất. Cả nhà nhìn nhau, không ai dám nói trước.",
+   "subtitle": "Linh cười lớn, tiếng cười không bị thành phố cắt mất.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "laugh",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "tree",
+    "label": "",
+    "before": "RỪNG SÂU",
+    "after": "CÓ ĐƯỜNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 9605,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh cười lớn, tiếng cười không bị thành phố cắt mất."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "forest",
+   "narration": "Ông Tư kể về người vợ đã mất, lần đầu sau nhiều năm. Một cơn gió lạ thổi qua, mang theo mùi ký ức cũ.",
+   "subtitle": "Ông Tư kể về người vợ đã mất, lần đầu sau nhiều năm.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "tree",
+    "label": "",
+    "before": "RỪNG SÂU",
+    "after": "CÓ ĐƯỜNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 9606,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư kể về người vợ đã mất, lần đầu sau nhiều năm."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "forest",
+   "narration": "Sợi chỉ đỏ biến mất. Nam: “Đường về đâu rồi?” Đồng hồ vẫn chạy, từng giây nặng như đá.",
+   "subtitle": "Nam: Đường về đâu rồi?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "thread",
+    "label": "",
+    "before": "ĐÃ HỨA",
+    "after": "GIỮ LỜI!",
+    "effect": "grow",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 9607,
+   "subtitles": [
+    {
+     "at": 0.2,
+     "text": "Nam: Đường về đâu rồi?"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "forest",
+   "narration": "Linh gọi: “Mẹ ơi!” Tiếng vọng trả lại bằng giọng của chính Linh. Không ai biết ngày mai luật sẽ đòi thêm điều gì.",
+   "subtitle": "Linh: Mẹ ơi!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "recoil",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "tree",
+    "label": "",
+    "before": "RỪNG SÂU",
+    "after": "CÓ ĐƯỜNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 9608,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh: Mẹ ơi!"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "forest",
+   "narration": "Mẹ ôm hai con: “Đừng buông tay nhau.” Nhưng lần này, họ quyết không bỏ nhau lại phía sau.",
+   "subtitle": "Đừng buông tay nhau.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "tree",
+    "label": "",
+    "before": "RỪNG SÂU",
+    "after": "CÓ ĐƯỜNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 9609,
+   "subtitles": [
+    {
+     "at": 0.15,
+     "text": "Đừng buông tay nhau."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "forest",
+   "narration": "Ông Tư đứng yên, mắt trống rỗng: “Nhà… là hướng nào?” Ánh đèn chập chờn, bóng người kéo dài trên nền nhà.",
+   "subtitle": "Nhà… là hướng nào?",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "tree",
+    "label": "",
+    "before": "RỪNG SÂU",
+    "after": "CÓ ĐƯỜNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 9610,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nhà… là hướng nào?"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "forest",
+   "narration": "Nam nói: “Ông giữ ký ức của nhà cháu, nên rừng giữ ông lại.” Trong lòng mỗi người đều có một nỗi sợ không gọi thành tên.",
+   "subtitle": "Nam: Ông giữ ký ức của nhà cháu, nên rừng giữ ông lại.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "tree",
+    "label": "",
+    "before": "RỪNG SÂU",
+    "after": "CÓ ĐƯỜNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 9611,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam: Ông giữ ký ức của nhà cháu, nên rừng giữ ông lại."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Linh đưa chiếc nơ hồng cho Ông Tư: “Ông nhớ đường bằng ký ức này đi.” Và câu chuyện của gia đình này vẫn chưa dừng lại ở đó.",
+   "subtitle": "Ông nhớ đường bằng ký ức này đi.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "gift",
+    "label": "",
+    "before": "CHƯA TẶNG",
+    "after": "TẶNG RỒI!",
+    "effect": "appear",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 9612,
+   "subtitles": [
+    {
+     "at": 0.25,
+     "text": "Ông nhớ đường bằng ký ức này đi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "forest",
+   "narration": "Ông Tư chạm vào nơ, nhớ cảnh sinh nhật và bước về phía có ánh sáng. Ở thị trấn Mười Ba, không có gì miễn phí.",
+   "subtitle": "Ông Tư chạm vào nơ, nhớ cảnh sinh nhật và bước về phía có ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "shockjump",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true,
+    "crowd": 0
+   },
+   "event": {
+    "kind": "tree",
+    "label": "",
+    "before": "RỪNG SÂU",
+    "after": "CÓ ĐƯỜNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 9613,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư chạm vào nơ, nhớ cảnh sinh nhật và bước về phía có "
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "street_day",
+   "narration": "Cả nhà thoát ra phố, trời đã tối. Tiếng chuông xa xa vang lên, lạnh đến rợn người.",
+   "subtitle": "Cả nhà thoát ra phố, trời đã tối.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "me",
+     "x": 0.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "ongTu",
+     "x": 0.2,
+     "z": -2.45,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "event": {
+    "kind": "tree",
+    "label": "",
+    "before": "RỪNG SÂU",
+    "after": "CÓ ĐƯỜNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 9614,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cả nhà thoát ra phố, trời đã tối."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "clock_tower",
+   "narration": "Tháp đồng hồ chỉ 18:59. Mẹ: “Sắp đến giờ gọi tên!” Cả nhà nhìn nhau, không ai dám nói trước.",
+   "subtitle": "Mẹ: Sắp đến giờ gọi tên!",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00",
+    "crowd": 1
+   },
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "ĐỨNG YÊN",
+    "after": "CHẠY RỒI!",
+    "effect": "count",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "towerExtras",
+    "dust"
+   ],
+   "detailSeed": 9615,
+   "subtitles": [
+    {
+     "at": 0.22,
+     "text": "Mẹ: Sắp đến giờ gọi tên!"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "house_front",
+   "narration": "Cả nhà chạy về cửa, nhưng ổ khóa hiện dòng chữ: “Chỉ ba người được vào.” Một cơn gió lạ thổi qua, mang theo mùi ký ức cũ.",
+   "subtitle": "Chỉ ba người được vào.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "run",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỬA ĐÓNG",
+    "after": "CỬA MỞ!",
+    "effect": "open",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "plants",
+    "windowLight"
+   ],
+   "detailSeed": 9616,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Chỉ ba người được vào."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Ông Tư lùi lại: “Ông ở ngoài.” Đồng hồ vẫn chạy, từng giây nặng như đá.",
+   "subtitle": "Ông ở ngoài.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "ĐỨNG YÊN",
+    "after": "CHẠY RỒI!",
+    "effect": "count",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "plants",
+    "windowLight"
+   ],
+   "detailSeed": 9617,
+   "subtitles": [
+    {
+     "at": 0.2,
+     "text": "Ông ở ngoài."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s19",
+   "env": "house_front",
+   "narration": "Linh khóc: “Không! Ông là người thân!” Không ai biết ngày mai luật sẽ đòi thêm điều gì.",
+   "subtitle": "Linh: Không! Ông là người thân!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "tree",
+    "label": "",
+    "before": "RỪNG GIỮ",
+    "after": "LẠC ĐƯỜNG",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "plants",
+    "windowLight"
+   ],
+   "detailSeed": 9618,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh: Không! Ông là người thân!"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Mẹ đập mạnh vào cửa: “Nhà này có bốn người. Mở ra!” Đồng hồ điểm 19:00. Nhưng lần này, họ quyết không bỏ nhau lại phía sau.",
+   "subtitle": "Nhà này có bốn người. Mở ra!",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "knock",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "ĐỨNG YÊN",
+    "after": "CHẠY RỒI!",
+    "effect": "count",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "plants",
+    "windowLight"
+   ],
+   "detailSeed": 9619,
+   "subtitles": [
+    {
+     "at": 0.15,
+     "text": "Nhà này có bốn người. Mở ra!"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  }
+ ],
+ "philosophy": "Nơi trú ẩn khỏi luật cũng lấy đi đường về nhà",
+ "philosophyScore": 8.0
+}

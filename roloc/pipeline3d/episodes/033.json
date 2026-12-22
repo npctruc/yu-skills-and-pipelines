@@ -1,0 +1,782 @@
+{
+ "id": "033",
+ "slug": "033_cai-bong-tu-di",
+ "title": "Cái Bóng Tự Đi",
+ "hook": "CÁI BÓNG KHÔNG CÒN NGHE LỜI",
+ "rule": "LUẬT: BÓNG TỰ ĐI",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "street_night",
+   "narration": "bóng đứng dậy khỏi mặt đường. Linh: Bóng của mình vừa vẫy tay với ai? Bóng tách khỏi chân. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Cái Bóng Không Còn Nghe Lời",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {},
+   "ruleCard": "LUẬT: BÓNG TỰ ĐI"
+  },
+  {
+   "id": "s02",
+   "env": "street_night",
+   "narration": "bóng bước ngược hướng Linh. Bóng: Tao mệt vì phải đi sau mày rồi. Đèn đường chớp tắt. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Bóng Muốn Tự Do",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s03",
+   "env": "street_night",
+   "narration": "bóng đeo mặt nạ giống Linh. Ông Tư: Luật 33: Bóng được tự đi một đêm; mỗi lần chủ nhân đuổi theo, bóng lấy một thói quen của chủ nhân.",
+   "subtitle": "Luật 33: Bóng Tự Đi",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s04",
+   "env": "street_night",
+   "narration": "Linh đuổi theo bóng qua ngõ. Linh: Đứng lại! Bước chân vang hai lớp. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Lần Thử 1: Đuổi Theo",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s05",
+   "env": "street_night",
+   "narration": "bóng cười thay Linh. Linh: Sao mình không cười được nữa? Nụ cười bay sang bóng. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Đã Mất: Nụ Cười",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s06",
+   "env": "market",
+   "narration": "bóng mua kẹo bằng tiền của Linh. Người bán: Linh, hôm nay cháu lạ quá. Tiền hóa thành lá đen. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Lần Thử 2: Giành Lại Danh Tính",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle",
+     "job": "vendor"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s07",
+   "env": "market",
+   "narration": "Linh nhìn bảng tên trống trơn. Linh: Mình tên là gì? Chữ trên bảng tên biến mất. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Đã Mất: Cách Xưng Tên",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "market",
+   "narration": "Ông Tư cân bóng trên chiếc cân đen. Ông Tư: Ở Ông Tư, không có gì miễn phí. Cân nghiêng hẳn về bóng.",
+   "subtitle": "Ở Mười Ba, Không Có Gì Miễn Phí",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "classroom",
+   "narration": "bóng giơ tay trước Linh. Cô giáo: Linh, em trả lời đi. Phấn tự viết trên bảng. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Bóng Đi Học Thay",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle",
+     "job": "teacher"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s10",
+   "env": "classroom",
+   "narration": "bạn học vỗ tay cho bóng. Bóng: Mọi người thích tao hơn mày. Tiếng vỗ tay méo mó. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Ai Mới Là Linh?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s11",
+   "env": "hallway",
+   "narration": "bóng chỉ vào ngực Linh. Linh: Cậu muốn gì? Nhịp tim vang to. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Bóng Muốn Một Trái Tim",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s12",
+   "env": "hallway",
+   "narration": "bóng khóc giọt nước đen. Bóng: Cho tao một ngày làm người thật. Giọt đen rơi thành hoa. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Một Ngày Làm Người",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s13",
+   "env": "bedroom",
+   "narration": "bóng nằm lên giường Linh. Linh: Nếu mình đồng ý, mình sẽ ở đâu? Chăn tự đắp lên bóng. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Lần Thử 3: Đổi Chỗ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s14",
+   "env": "bedroom",
+   "narration": "cơ thể Linh mờ dần. Linh: Sao tay mình trong suốt? Linh tan thành bóng mờ. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Đã Mất: Hình Dạng Thật",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "bóng đứng cứng, không biết ôm. Mẹ: Linh, con ôm mẹ một cái nào. Không khí lạnh đi. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Bóng Không Biết Yêu Thương",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Linh mờ ôm mẹ, mẹ cảm nhận được hơi ấm. Linh: Cậu có mọi thứ của mình, trừ điều này. Ánh ấm lan ra.",
+   "subtitle": "Điều Bóng Không Lấy Được",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s17",
+   "env": "street_night",
+   "narration": "trời sáng dần, bóng co lại. Ông Tư: Bình minh đến, chỉ một kẻ được ở lại. Ánh sáng xé bóng tối.",
+   "subtitle": "Cao Trào: Ai Ở Lại?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "banSao",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s18",
+   "env": "street_night",
+   "narration": "Linh đưa tay, bóng nắm lấy và nhập lại. Linh: Về với mình, mình sẽ không bắt cậu đi sau nữa. Bóng và người hòa làm một.",
+   "subtitle": "Linh Chọn Chia Sẻ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s19",
+   "env": "street_day",
+   "narration": "Linh vẫy tay, bóng vẫy lại chậm một nhịp. Linh: Chào buổi sáng, bạn của mình. Nắng vàng phủ phố.",
+   "subtitle": "Bóng Giờ Là Bạn",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s20",
+   "env": "street_day",
+   "narration": "Linh nhìn xuống bóng đang cười. Linh: Nếu bóng của bạn tự đi một đêm, bạn có đuổi theo không? Bóng giơ ngón cái.",
+   "subtitle": "Comment: Đuổi Hay Để Bóng Đi?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  }
+ ]
+}

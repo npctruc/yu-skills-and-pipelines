@@ -1,0 +1,613 @@
+{
+ "id": "178",
+ "slug": "178_ngay-moi-chiec-guong-deu-noi-that-mot-cau",
+ "title": "Ngày mọi chiếc gương đều nói thật một câu",
+ "hook": "NAM SOI GƯƠNG, GƯƠNG NÓI CẬU CHƯA CHẢI TÓC",
+ "rule": "LUẬT: Hôm nay ở Roloc, mỗi chiếc gương khi có người soi vào sẽ nói đúng một câu thật l",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam soi gương, gương nói cậu chưa chải tóc gọn gàng. Nam nói: Gương biết con chưa chải tóc, nói thẳng luôn vậy trời?",
+   "subtitle": "Nam Soi Gương, Gương Nói Cậu Chưa Chải Tóc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Hôm nay ở Roloc, mỗi chiếc gương khi có người soi vào sẽ nói đúng một câu thật l"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Linh soi gương, gương khen nụ cười cô bé rất tươi. Linh nói: Gương khen em cười đẹp, em vui quá chừng luôn nè!",
+   "subtitle": "Linh Soi Gương, Gương Khen Nụ Cười Cô Bé R",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Mẹ đọc thông báo luật mới, soi gương mỉm cười. Mẹ nói: Luật hôm nay: gương nói một câu thật lòng cho người soi.",
+   "subtitle": "Mẹ Đọc Thông Báo Luật Mới, Soi Gương Mỉm C",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Ông Tư soi gương, gương nói ông cười rất hiền. Ông Tư nói: Gương nói ông hiền, đúng quá, ông cười thêm cái nữa!",
+   "subtitle": "Ông Tư Soi Gương, Gương Nói Ông Cười Rất H",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "house_front",
+   "narration": "Gương sân nói Nam quên tưới cây hôm qua. Nam nói: Gương nhớ hết, con đi tưới cây ngay đây, đừng nhắc nữa. Cả góc phố xôn xao, người đi đường cũng dừng lại nhìn theo.",
+   "subtitle": "Gương Sân Nói Nam Quên Tưới Cây Hôm Qua",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Gương nói Linh giấu kẹo trong túi áo. Linh nói: Gương tố cáo em giấu kẹo, em chia cho anh Nam luôn. Ở Mười Ba, không có gì miễn phí, nhưng hôm nay thật ấm áp.",
+   "subtitle": "Gương Nói Linh Giấu Kẹo Trong Túi Áo",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "house_front",
+   "narration": "Mẹ soi gương cổng, gương nói mẹ luôn lo cho gia đình. Mẹ nói: Gương nói đúng lòng mẹ, nghe mà ấm áp quá chừng.",
+   "subtitle": "Mẹ Soi Gương Cổng, Gương Nói Mẹ Luôn Lo Ch",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "house_front",
+   "narration": "Ông Tư dặn cháu nghe gương nói thật để sửa mình. Ông Tư nói: Gương nói thật hơi phũ, nhưng giúp mình tốt hơn đó.",
+   "subtitle": "Ông Tư Dặn Cháu Nghe Gương Nói Thật Để Sửa",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "street_day",
+   "narration": "Gương xe máy nói tài xế quên đội mũ bảo hiểm. Nam nói: Gương nhắc đội mũ, an toàn là trên hết mọi người ơi!",
+   "subtitle": "Gương Xe Máy Nói Tài Xế Quên Đội Mũ Bảo Hi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "market",
+   "narration": "Gương sạp hàng nói rau hôm nay rất tươi ngon. Linh nói: Gương khen rau tươi, em mua luôn sạp này cho mẹ. Mẹ khẽ nhắc cẩn thận, nhưng cũng không giấu được nụ cười.",
+   "subtitle": "Gương Sạp Hàng Nói Rau Hôm Nay Rất Tươi Ng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "market",
+   "narration": "Mẹ nghe gương nói người bán cân đủ, yên tâm mua. Mẹ nói: Gương nói thật, mua hàng cũng yên tâm hơn nhiều. Khoảnh khắc ấy khiến cả nhà gần nhau hơn bao giờ hết.",
+   "subtitle": "Mẹ Nghe Gương Nói Người Bán Cân Đủ, Yên Tâ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "forest",
+   "narration": "Gương công viên nói Ông Tư tập thể dục rất đều. Ông Tư nói: Gương khen ông chăm tập, ông tập thêm vài vòng nữa!",
+   "subtitle": "Gương Công Viên Nói Ông Tư Tập Thể Dục Rất",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Nam soi gương lần hai, gương im lặng không nói nữa. Nam nói: Gương chỉ nói một câu thôi, soi nữa cũng im re.",
+   "subtitle": "Nam Soi Gương Lần Hai, Gương Im Lặng Không",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s14",
+   "env": "supermarket",
+   "narration": "Gương tiệm nói Linh định mua kẹo thay vì sữa. Linh nói: Gương biết ý em luôn, em mua sữa trước rồi kẹo sau.",
+   "subtitle": "Gương Tiệm Nói Linh Định Mua Kẹo Thay Vì S",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "supermarket",
+   "narration": "Mẹ khen Linh nghe lời gương, mua thêm bánh thưởng. Mẹ nói: Nghe câu thật lòng mà sửa, con gái mẹ giỏi lắm. Cả góc phố xôn xao, người đi đường cũng dừng lại nhìn theo.",
+   "subtitle": "Mẹ Khen Linh Nghe Lời Gương, Mua Thêm Bánh",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "bus_stop",
+   "narration": "Gương bến xe nói xe buýt sắp tới trong năm phút. Ông Tư nói: Gương báo xe sắp tới, mọi người chuẩn bị lên xe thôi!",
+   "subtitle": "Gương Bến Xe Nói Xe Buýt Sắp Tới Trong Năm",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "bus_stop",
+   "narration": "Nam soi gương, gương nói cậu nên nhường ghế cho người già. Nam nói: Gương nhắc đúng, con nhường ghế cho bà cụ lên xe.",
+   "subtitle": "Nam Soi Gương, Gương Nói Cậu Nên Nhường Gh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Cả nhà soi gương, nghe câu thật lòng rồi ôm nhau cười. Mẹ nói: Nghe thật lòng về nhau, nhà mình thương nhau hơn.",
+   "subtitle": "Cả Nhà Soi Gương, Nghe Câu Thật Lòng Rồi Ô",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Gương nói Ông Tư là người vui tính nhất nhà. Ông Tư nói: Gương phong ông vui tính nhất nhà, ông nhận luôn nha!",
+   "subtitle": "Gương Nói Ông Tư Là Người Vui Tính Nhất Nh",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Linh soi gương, vẫy tay chào khán giả qua gương. Linh nói: Nếu gương nói một câu thật về bạn, bạn muốn nghe gì? Comment cho mình biết nha!",
+   "subtitle": "Linh Soi Gương, Vẫy Tay Chào Khán Giả Qua",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,679 @@
+{
+ "id": "046",
+ "slug": "046_bua-an-cua-nguoi-la",
+ "title": "Bữa Ăn Của Người Lạ",
+ "hook": "BỮA ĂN KHÔNG NGƯỜI NẤU",
+ "rule": "LUẬT: ĂN BỮA NGƯỜI LẠ, NHỚ THAY HỌ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Linh: “Ai nấu sẵn bữa tối cho nhà mình?” Bàn ăn đầy món nóng hổi, không ai ở nhà.",
+   "subtitle": "Bữa ăn không người nấu",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: ĂN BỮA NGƯỜI LẠ, NHỚ THAY HỌ"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Nam: “Món này giống hệt mẹ anh nấu.” Nam nếm thử, mắt đỏ. Ở Mười Ba, những chuyện kỳ lạ chưa bao giờ đến một mình, và.",
+   "subtitle": "Món này giống hệt mẹ anh nấu.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s03",
+   "env": "hallway",
+   "narration": "Bà Tám: “Ăn bữa của người lạ thì phải nhớ thay họ một điều.” Bà Tám đặt thêm một chiếc ghế trống.",
+   "subtitle": "Ăn bữa của người lạ thì phải nhớ thay họ…",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Linh: “Em nhớ một ngôi nhà chưa từng đến.” Linh nhìn thấy ký ức lạ.",
+   "subtitle": "Em nhớ một ngôi nhà chưa từng đến.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s05",
+   "env": "supermarket",
+   "narration": "Linh: “Người nấu đã mua nguyên liệu ở đây.” Họ xem hóa đơn không tên.",
+   "subtitle": "Người nấu đã mua nguyên liệu ở đây.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s06",
+   "env": "supermarket",
+   "narration": "Nhân viên: “Bà cụ ấy mua đúng món này mỗi tuần.” Nhân viên chỉ quầy rau.",
+   "subtitle": "Bà cụ ấy mua đúng món này mỗi tuần.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "job": "vendor",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s07",
+   "env": "market",
+   "narration": "Bà cụ: “Các cháu ăn có ngon không?” Bà cụ xuất hiện sau sạp.",
+   "subtitle": "Các cháu ăn có ngon không?",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "appear",
+     "job": "farmer"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s08",
+   "env": "market",
+   "narration": "Linh: “Bà nấu cho nhà cháu sao?” Linh lùi lại. Không ai nói thêm lời nào, bởi ai cũng hiểu rằng ở thị trấn này, một khi.",
+   "subtitle": "Bà nấu cho nhà cháu sao?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "back_away",
+     "at": 0.3,
+     "span": 0.5,
+     "dist": 1.6
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s09",
+   "env": "living_room",
+   "narration": "Bà cụ: “Bà nấu cho con trai, nhưng nó không còn nhớ bà.” Bà nhìn ghế trống.",
+   "subtitle": "Bà nấu cho con trai, nhưng nó không còn…",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "job": "farmer",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "classroom",
+   "narration": "Nam: “Con trai bà là thầy giáo của em.” Nam xem ảnh cũ. Ở Mười Ba, những chuyện kỳ lạ chưa bao giờ đến một mình, và.",
+   "subtitle": "Con trai bà là thầy giáo của em.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s11",
+   "env": "classroom",
+   "narration": "Thầy giáo: “Tôi không nhớ mẹ mình nấu món gì.” Thầy chạm vào hộp cơm trống.",
+   "subtitle": "Tôi không nhớ mẹ mình nấu món gì.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "job": "teacher",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s12",
+   "env": "living_room",
+   "narration": "Linh: “Ký ức của bà đang ở trong em.” Linh kể lại món ăn thời thơ ấu của thầy.",
+   "subtitle": "Ký ức của bà đang ở trong em.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s13",
+   "env": "house_front",
+   "narration": "Bà cụ: “Chỉ cần nó nhớ một bữa cơm.” Bà đứng ngoài cửa, không vào.",
+   "subtitle": "Chỉ cần nó nhớ một bữa cơm.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "job": "farmer",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "living_room",
+   "narration": "Thầy giáo: “Mùi này…” Thầy bước vào, nhìn bàn ăn. Ở Mười Ba, những chuyện kỳ lạ chưa bao giờ đến một mình, và lần này cũng.",
+   "subtitle": "Mùi này…",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "walk",
+     "job": "teacher",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Thầy giáo: “Mẹ?” Thầy ngồi vào ghế trống. Mọi ánh mắt xung quanh đều đổ dồn về phía họ, còn tiếng chuông tháp đồng hồ thì vẫn.",
+   "subtitle": "Mẹ?",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "sit",
+     "job": "teacher"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Bà cụ: “Ăn đi con.” Bà hiện ra mờ bên bàn. Không ai nói thêm lời nào, bởi ai cũng hiểu rằng ở thị trấn này, một.",
+   "subtitle": "Ăn đi con.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "appear",
+     "job": "farmer"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Linh: “Nhưng ký ức này sẽ rời khỏi em.” Linh nắm tay thầy, ký ức truyền sang.",
+   "subtitle": "Nhưng ký ức này sẽ rời khỏi em.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Thầy giáo: “Tôi nhớ rồi, mẹ nấu canh chua.” Thầy khóc, Linh quên mất vị món ăn.",
+   "subtitle": "Ở MƯỜI BA, KHÔNG CÓ GÌ MIỄN PHÍ",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "job": "teacher",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s19",
+   "env": "house_front",
+   "narration": "Bà cụ: “Cảm ơn các cháu.” Bà tan vào ánh sáng. Mọi ánh mắt xung quanh đều đổ dồn về phía họ, còn tiếng chuông tháp đồng.",
+   "subtitle": "Cảm ơn các cháu.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "vanish",
+     "job": "farmer"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Linh: “Nếu ăn một bữa mà phải nhớ thay người lạ, bạn có ăn không?” Một bát cơm nóng mới xuất hiện.",
+   "subtitle": "Nếu ăn một bữa mà phải nhớ thay người lạ,…",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "appear"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  }
+ ]
+}

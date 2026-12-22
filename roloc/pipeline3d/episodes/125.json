@@ -1,0 +1,2998 @@
+{
+ "id": "125",
+ "slug": "125_dong-ho-co-tay",
+ "title": "Đồng Hồ Cổ Tay",
+ "hook": "CHO MỘT GIỜ, MẤT MỘT NGÀY",
+ "rule": "LUẬT: Cho người khác một giờ, tuổi thọ mình mất một ngày",
+ "philosophy": "Thời gian làm thay người thương vẫn là thời gian vắng mặt; thứ tuổi thọ không trừ được là giờ hai người thật sự ở cạnh nhau",
+ "philosophyScore": 8.8,
+ "pinnedComment": "Bạn đang cho người thương thời gian kiểu nào: làm thay mọi thứ một mình, hay thật sự ngồi cạnh họ một giờ?",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "market",
+   "narration": "Ở thị trấn Mười Ba, cổ tay ai cũng có đồng hồ tuổi thọ. Đồng hồ của mẹ còn chín năm, số đỏ nhấp nháy giữa chợ. Mẹ vẫn cười, xách giỏ rau như không có gì.",
+   "subtitle": "Ở thị trấn Mười Ba, cổ tay ai cũng có đồng hồ tuổi thọ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.7,
+       "endRy": -0.55
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "MẸ CÒN 9 NĂM",
+    "after": "SỐ ĐỎ NHẤP NHÁY",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 12500,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở thị trấn Mười Ba, cổ tay ai cũng có đồng hồ tuổi thọ."
+    },
+    {
+     "at": 0.52,
+     "text": "Đồng hồ của mẹ còn chín năm, số đỏ nhấp nháy giữa chợ. Mẹ vẫn cười, xách giỏ rau như không có gì."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1250,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 9,
+    "from": 9,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s02",
+   "env": "street_day",
+   "narration": "Cho người khác một giờ, tuổi thọ mình mất một ngày. Ông Tư ngồi chơi với cháu một giờ, đồng hồ vẫn bốn năm. Cả chợ nhìn cổ tay ông, không ai hiểu vì sao.",
+   "subtitle": "Cho người khác một giờ, tuổi thọ mình mất một ngày.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "tender",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "ÔNG CÒN 4 NĂM",
+    "after": "KHÔNG HỀ TỤT",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 12501,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cho người khác một giờ, tuổi thọ mình mất một ngày."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông Tư ngồi chơi với cháu một giờ, đồng hồ vẫn bốn năm. Cả chợ nhìn cổ tay ông, không ai hiểu vì sao."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1251,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 4,
+    "from": 4,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s03",
+   "env": "classroom",
+   "narration": "Bạn trong lớp làm bài hộ bạn hai giờ một mình. Đồng hồ bạn tụt mất hai ngày, cả lớp xôn xao. Từ đó ai cho ai giờ cũng tính như tính tiền.",
+   "subtitle": "Bạn trong lớp làm bài hộ bạn hai giờ một mình.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "npc",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "worried",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "job": "teacher"
+    },
+    {
+     "who": "linh",
+     "x": 0.7,
+     "z": -2.2,
+     "ry": -0.4,
+     "expr": "worried",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "MẤT 2 NGÀY",
+    "after": "TÍNH NHƯ TIỀN",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12502,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bạn trong lớp làm bài hộ bạn hai giờ một mình."
+    },
+    {
+     "at": 0.52,
+     "text": "Đồng hồ bạn tụt mất hai ngày, cả lớp xôn xao. Từ đó ai cho ai giờ cũng tính như tính tiền."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1252,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 2,
+    "from": 0,
+    "delta": 2,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Còn tôi thì chưa mất ngày nào, đồng hồ vẫn nguyên. Ai nhờ tôi cũng từ chối, tôi giữ giờ như giữ tiền. Mẹ nhìn tôi, chỉ cười, không nói gì thêm.",
+   "subtitle": "Còn tôi thì chưa mất ngày nào, đồng hồ vẫn nguyên.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "me",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "tender",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "MẤT 0 NGÀY",
+    "after": "GIỮ GIỜ NHƯ TIỀN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12503,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Còn tôi thì chưa mất ngày nào, đồng hồ vẫn nguyên."
+    },
+    {
+     "at": 0.52,
+     "text": "Ai nhờ tôi cũng từ chối, tôi giữ giờ như giữ tiền. Mẹ nhìn tôi, chỉ cười, không nói gì thêm."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 0,
+    "from": 0,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s05",
+   "env": "school_hall",
+   "narration": "Chiều nay mẹ chờ tôi ở cổng trường một giờ dưới mưa. Tôi đá bóng về muộn, đồng hồ mẹ mất một ngày. Mẹ ướt hết áo, vẫn hỏi tôi có đói không.",
+   "subtitle": "Chiều nay mẹ chờ tôi ở cổng trường một giờ dưới mưa.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "sad",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.7,
+       "toZ": -1.55,
+       "endRy": 0.65
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "embarrassed",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "MẸ MẤT 1 NGÀY",
+    "after": "CHỜ DƯỚI MƯA",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12504,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Chiều nay mẹ chờ tôi ở cổng trường một giờ dưới mưa."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi đá bóng về muộn, đồng hồ mẹ mất một ngày. Mẹ ướt hết áo, vẫn hỏi tôi có đói không."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1254,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 1,
+    "from": 0,
+    "delta": 1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Tối đó tôi nấu cơm một mình hai giờ cho mẹ. Đồng hồ tôi mất hai ngày, tôi tưởng trả được rồi. Mẹ ăn cơm, bảo con đừng làm thay mẹ nữa.",
+   "subtitle": "Tối đó tôi nấu cơm một mình hai giờ cho mẹ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "determined",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -2.05,
+       "endRy": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "me",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "tender",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "TÔI MẤT 2 NGÀY",
+    "after": "ĐỪNG LÀM THAY MẸ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12505,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tối đó tôi nấu cơm một mình hai giờ cho mẹ."
+    },
+    {
+     "at": 0.52,
+     "text": "Đồng hồ tôi mất hai ngày, tôi tưởng trả được rồi. Mẹ ăn cơm, bảo con đừng làm thay mẹ nữa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 2,
+    "from": 0,
+    "delta": 2,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s07",
+   "env": "living_room",
+   "narration": "Hôm sau tôi giặt áo, rửa bát một mình ba giờ. Đồng hồ tôi mất ba ngày, số đỏ hiện rõ. Mẹ đứng ở cửa bếp, nhìn tôi rất lâu.",
+   "subtitle": "Hôm sau tôi giặt áo, rửa bát một mình ba giờ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "determined",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.4,
+       "toZ": -1.3,
+       "endRy": 0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "jacket",
+    "label": "",
+    "before": "MẤT 3 NGÀY",
+    "after": "MẸ NHÌN RẤT LÂU",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12506,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Hôm sau tôi giặt áo, rửa bát một mình ba giờ."
+    },
+    {
+     "at": 0.52,
+     "text": "Đồng hồ tôi mất ba ngày, số đỏ hiện rõ. Mẹ đứng ở cửa bếp, nhìn tôi rất lâu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 3,
+    "from": 0,
+    "delta": 3,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s08",
+   "env": "street_day",
+   "narration": "Tôi sửa xe cho bác hàng xóm một mình bốn giờ. Bác không biết, đồng hồ tôi mất bốn ngày. Tôi về nhà, tay dính dầu, lòng vẫn nặng.",
+   "subtitle": "Tôi sửa xe cho bác hàng xóm một mình bốn giờ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "determined",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.65,
+       "endRy": -0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "npc",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "bike",
+    "label": "",
+    "before": "MẤT 4 NGÀY",
+    "after": "BÁC KHÔNG BIẾT",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 12507,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi sửa xe cho bác hàng xóm một mình bốn giờ."
+    },
+    {
+     "at": 0.52,
+     "text": "Bác không biết, đồng hồ tôi mất bốn ngày. Tôi về nhà, tay dính dầu, lòng vẫn nặng."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1257,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 4,
+    "from": 0,
+    "delta": 4,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s09",
+   "env": "classroom",
+   "narration": "Tôi làm mô hình hộ Linh một mình sáu giờ liền. Linh được điểm cao, tôi mất sáu ngày tuổi thọ. Linh cảm ơn tôi, tôi cười mà không dám nói.",
+   "subtitle": "Tôi làm mô hình hộ Linh một mình sáu giờ liền.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "sleepy",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "smile",
+     "action": "clap",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "clap",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "MẤT 6 NGÀY",
+    "after": "LINH ĐIỂM CAO",
+    "effect": "fall",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12508,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi làm mô hình hộ Linh một mình sáu giờ liền."
+    },
+    {
+     "at": 0.52,
+     "text": "Linh được điểm cao, tôi mất sáu ngày tuổi thọ. Linh cảm ơn tôi, tôi cười mà không dám nói."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1258,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 6,
+    "from": 0,
+    "delta": 6,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s10",
+   "env": "bedroom",
+   "narration": "Mẹ ốm, tôi thức một mình trông mẹ tám giờ. Mẹ ngủ say, đồng hồ tôi mất tám ngày. Tôi ngồi cạnh giường, sợ mẹ còn chín năm thôi.",
+   "subtitle": "Mẹ ốm, tôi thức một mình trông mẹ tám giờ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "sleepy",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "blanket",
+    "label": "",
+    "before": "MẤT 8 NGÀY",
+    "after": "MẸ CÒN 9 NĂM",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "lampGlow",
+    "books"
+   ],
+   "detailSeed": 12509,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ ốm, tôi thức một mình trông mẹ tám giờ."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ ngủ say, đồng hồ tôi mất tám ngày. Tôi ngồi cạnh giường, sợ mẹ còn chín năm thôi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 8,
+    "from": 0,
+    "delta": 8,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s11",
+   "env": "market",
+   "narration": "Tôi bỏ trận bóng, làm thay mẹ việc chợ mười giờ. Đồng hồ tôi mất mười ngày trong một ngày. Mẹ khóc, bảo mẹ không cần con mất tuổi thọ.",
+   "subtitle": "Tôi bỏ trận bóng, làm thay mẹ việc chợ mười giờ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "determined",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.7,
+       "toZ": -1.55,
+       "endRy": 0.65
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "me",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "cry",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "basket",
+    "label": "",
+    "before": "MẤT 10 NGÀY",
+    "after": "MẸ KHÓC",
+    "effect": "fall",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 12510,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi bỏ trận bóng, làm thay mẹ việc chợ mười giờ."
+    },
+    {
+     "at": 0.52,
+     "text": "Đồng hồ tôi mất mười ngày trong một ngày. Mẹ khóc, bảo mẹ không cần con mất tuổi thọ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1260,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 10,
+    "from": 0,
+    "delta": 10,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s12",
+   "env": "living_room",
+   "narration": "Đêm đó tôi tính giờ mẹ đã cho tôi từ nhỏ. Mẹ nấu, giặt, chờ tôi, toàn làm một mình. Chín năm còn lại của mẹ là vì thế.",
+   "subtitle": "Đêm đó tôi tính giờ mẹ đã cho tôi từ nhỏ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "me",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "sleepy",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "MẸ CÒN 9 NĂM",
+    "after": "TOÀN LÀM MỘT MÌNH",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12511,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Đêm đó tôi tính giờ mẹ đã cho tôi từ nhỏ."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ nấu, giặt, chờ tôi, toàn làm một mình. Chín năm còn lại của mẹ là vì thế."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 9,
+    "from": 9,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s13",
+   "env": "bedroom",
+   "narration": "Tôi định cho mẹ trọn một ngày, hai mươi bốn giờ. Tôi tính mình sẽ mất hai mươi bốn ngày tuổi thọ. Linh nghe xong, giữ tay tôi, bảo đừng làm vậy.",
+   "subtitle": "Tôi định cho mẹ trọn một ngày, hai mươi bốn giờ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "hesitant",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "worried",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "24 GIỜ",
+    "after": "MẤT 24 NGÀY",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "lampGlow",
+    "books"
+   ],
+   "detailSeed": 12512,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi định cho mẹ trọn một ngày, hai mươi bốn giờ."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi tính mình sẽ mất hai mươi bốn ngày tuổi thọ. Linh nghe xong, giữ tay tôi, bảo đừng làm vậy."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 24,
+    "from": 24,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s14",
+   "env": "street_day",
+   "narration": "Ông Tư hỏi tôi định cho mẹ kiểu gì vậy. Làm thay mẹ, hay ở cạnh mẹ thật sự. Đồng hồ ông vẫn bốn năm, không hề tụt.",
+   "subtitle": "Ông Tư hỏi tôi định cho mẹ kiểu gì vậy.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "bittersweet",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "ÔNG CÒN 4 NĂM",
+    "after": "Ở CẠNH THẬT SỰ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 12513,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư hỏi tôi định cho mẹ kiểu gì vậy."
+    },
+    {
+     "at": 0.52,
+     "text": "Làm thay mẹ, hay ở cạnh mẹ thật sự. Đồng hồ ông vẫn bốn năm, không hề tụt."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1263,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 4,
+    "from": 4,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s15",
+   "env": "street_day",
+   "narration": "Ông Tư nói đồng hồ chỉ trừ giờ cho một mình. Giờ ở cạnh nhau, đồng hồ đứng yên, không trừ. Tôi mới hiểu vì sao ông chơi với cháu không mất.",
+   "subtitle": "Ông Tư nói đồng hồ chỉ trừ giờ cho một mình.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "tender",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "shock",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "recoil",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "MẤT 0 NGÀY",
+    "after": "GIỜ Ở CẠNH NHAU",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 12514,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư nói đồng hồ chỉ trừ giờ cho một mình."
+    },
+    {
+     "at": 0.52,
+     "text": "Giờ ở cạnh nhau, đồng hồ đứng yên, không trừ. Tôi mới hiểu vì sao ông chơi với cháu không mất."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1264,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 0,
+    "from": 0,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Mẹ mất năm vì làm mọi thứ một mình lúc tôi vắng. Mẹ còn chín năm, tôi không để mẹ cho một mình nữa. Từ nay tôi ở cạnh mẹ, không làm thay nữa.",
+   "subtitle": "Mẹ mất năm vì làm mọi thứ một mình lúc tôi vắng.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "determined",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "me",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "tender",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "MẸ CÒN 9 NĂM",
+    "after": "KHÔNG CHO MỘT MÌNH",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12515,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ mất năm vì làm mọi thứ một mình lúc tôi vắng."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ còn chín năm, tôi không để mẹ cho một mình nữa. Từ nay tôi ở cạnh mẹ, không làm thay nữa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 9,
+    "from": 9,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Sáng nay tôi nấu cơm cùng mẹ hai giờ liền. Hai mẹ con cười trong bếp, đồng hồ đứng yên. Không mất ngày nào, cơm vẫn nóng như mọi hôm.",
+   "subtitle": "Sáng nay tôi nấu cơm cùng mẹ hai giờ liền.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "smile",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.7,
+       "toZ": -1.55,
+       "endRy": 0.65
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "me",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "smile",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -1.15,
+       "endRy": -0.5
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "2 GIỜ CÙNG MẸ",
+    "after": "ĐỒNG HỒ ĐỨNG YÊN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12516,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Sáng nay tôi nấu cơm cùng mẹ hai giờ liền."
+    },
+    {
+     "at": 0.52,
+     "text": "Hai mẹ con cười trong bếp, đồng hồ đứng yên. Không mất ngày nào, cơm vẫn nóng như mọi hôm."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 2,
+    "from": 2,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s18",
+   "env": "market",
+   "narration": "Tôi đi chợ cùng mẹ ba giờ, xách giỏ cùng mẹ. Đồng hồ mẹ vẫn chín năm, không nhấp nháy đỏ nữa. Mẹ chọn rau, tôi trả tiền, hai mẹ con cười.",
+   "subtitle": "Tôi đi chợ cùng mẹ ba giờ, xách giỏ cùng mẹ.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -2.05,
+       "endRy": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "nam",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.6,
+       "toZ": -1.35,
+       "endRy": 0.6
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": 0.2,
+     "z": -1.7,
+     "ry": -0.6,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "basket",
+    "label": "",
+    "before": "3 GIỜ CÙNG MẸ",
+    "after": "HẾT NHẤP NHÁY ĐỎ",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 12517,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi đi chợ cùng mẹ ba giờ, xách giỏ cùng mẹ."
+    },
+    {
+     "at": 0.52,
+     "text": "Đồng hồ mẹ vẫn chín năm, không nhấp nháy đỏ nữa. Mẹ chọn rau, tôi trả tiền, hai mẹ con cười."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1267,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 3,
+    "from": 3,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s19",
+   "env": "classroom",
+   "narration": "Linh ngồi học cùng tôi bốn giờ, không ai làm hộ ai. Cả hai không mất ngày nào, bài vẫn xong. Linh bảo cho nhau giờ hóa ra không tốn gì.",
+   "subtitle": "Linh ngồi học cùng tôi bốn giờ, không ai làm hộ ai.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "4 GIỜ CÙNG NHAU",
+    "after": "KHÔNG MẤT NGÀY NÀO",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12518,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh ngồi học cùng tôi bốn giờ, không ai làm hộ ai."
+    },
+    {
+     "at": 0.52,
+     "text": "Cả hai không mất ngày nào, bài vẫn xong. Linh bảo cho nhau giờ hóa ra không tốn gì."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1268,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 4,
+    "from": 4,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Hôm nay tôi cho mẹ trọn một ngày ở cạnh nhau. Hai mươi bốn giờ, đồng hồ không trừ ngày nào. Hai mươi bốn giờ. Không mất ngày nào.",
+   "subtitle": "Hôm nay tôi cho mẹ trọn một ngày ở cạnh nhau.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "me",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "tender",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "linh",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "24 GIỜ BÊN MẸ",
+    "after": "KHÔNG MẤT NGÀY NÀO",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 12519,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Hôm nay tôi cho mẹ trọn một ngày ở cạnh nhau."
+    },
+    {
+     "at": 0.52,
+     "text": "Hai mươi bốn giờ, đồng hồ không trừ ngày nào. Hai mươi bốn giờ. Không mất ngày nào."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⌚ ĐỒNG HỒ TRÊN CỔ TAY",
+    "max": 24,
+    "total": 0,
+    "from": 0,
+    "delta": 0,
+    "at": 0.52
+   }
+  }
+ ]
+}

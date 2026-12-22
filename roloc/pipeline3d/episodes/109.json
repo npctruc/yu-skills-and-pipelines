@@ -1,0 +1,2987 @@
+{
+ "id": "109",
+ "slug": "109_xin-loi-nang-mot-kilo",
+ "title": "Mỗi Lời Xin Lỗi Nặng Một Kilo",
+ "hook": "NAM GÁNH 99 KILO!",
+ "rule": "LUẬT: Chưa xin lỗi, vai nặng thêm một kilo mỗi ngày",
+ "philosophy": "Lời xin lỗi bị trì hoãn không biến mất, nó tích lại thành gánh nặng mang theo khắp nơi",
+ "philosophyScore": 8.5,
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "street_day",
+   "narration": "Nam đi lom khom giữa phố, vai gánh chín mươi chín kilo vô hình, chân run như sắp ngã. Linh đi cạnh, hỏi cậu định gánh đến bao giờ nữa.",
+   "subtitle": "Nam đi lom khom giữa phố, vai gánh chín mươi chín kilo vô hình, chân run như sắp ngã.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "sleepy",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.4,
+       "toZ": -1.3,
+       "endRy": 0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "worried",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "box",
+    "label": "",
+    "before": "99 KILO",
+    "after": "GÁNH ĐẾN BAO GIỜ",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10900,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam đi lom khom giữa phố, vai gánh chín mươi chín kilo vô hình, chân run như sắp ngã."
+    },
+    {
+     "at": 0.52,
+     "text": "Linh đi cạnh, hỏi cậu định gánh đến bao giờ nữa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1090,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 99,
+    "from": 99,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Mẹ xin lỗi bà cụ đầu ngõ ngay khi lỡ lời, nhẹ nhàng như không có chuyện gì. Vai mẹ chẳng bao giờ nặng, mẹ đi thẳng lưng suốt ngày.",
+   "subtitle": "Mẹ xin lỗi bà cụ đầu ngõ ngay khi lỡ lời, nhẹ nhàng như không có chuyện gì.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "tender",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "MẸ: 0 KILO",
+    "after": "ĐI THẲNG LƯNG",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants",
+    "dust"
+   ],
+   "detailSeed": 10901,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ xin lỗi bà cụ đầu ngõ ngay khi lỡ lời, nhẹ nhàng như không có chuyện gì."
+    },
+    {
+     "at": 0.52,
+     "text": "Vai mẹ chẳng bao giờ nặng, mẹ đi thẳng lưng suốt ngày."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 0,
+    "from": 0,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s03",
+   "env": "market",
+   "narration": "Ông Tư giảng luật: ở thị trấn Mười Ba, mỗi lời xin lỗi chưa nói sẽ nặng thêm một kilo mỗi ngày trên vai. Xin lỗi thật lòng thì gánh nặng tan ngay.",
+   "subtitle": "Ông Tư giảng luật: ở thị trấn Mười Ba, mỗi lời xin lỗi chưa nói sẽ nặng thêm một kilo mỗi ngày trên vai.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "blank",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "confused",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": 0.7,
+     "z": -2.2,
+     "ry": -0.4,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "CHƯA XIN LỖI +1KG",
+    "after": "XIN LỖI THẬT: TAN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10902,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư giảng luật: ở thị trấn Mười Ba, mỗi lời xin lỗi chưa nói sẽ nặng thêm một kilo mỗi ngày trên vai."
+    },
+    {
+     "at": 0.52,
+     "text": "Xin lỗi thật lòng thì gánh nặng tan ngay."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1092,
+    "crowdEdge": true
+   },
+   "ruleCard": "LUẬT: Chưa xin lỗi, vai nặng thêm một kilo mỗi ngày",
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 10,
+    "from": 10,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s04",
+   "env": "classroom",
+   "narration": "Nam làm vỡ kính của bạn, không xin lỗi, vai nặng mười lăm kilo. Cậu bảo để mai nói cũng được, mai rồi lại mai.",
+   "subtitle": "Nam làm vỡ kính của bạn, không xin lỗi, vai nặng mười lăm kilo.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "embarrassed",
+     "action": "back_away",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "back_away",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "student"
+    },
+    {
+     "who": "linh",
+     "x": -0.2,
+     "z": -2.45,
+     "ry": -0.45,
+     "expr": "worried",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "15 KILO",
+    "after": "ĐỂ MAI NÓI",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 10903,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam làm vỡ kính của bạn, không xin lỗi, vai nặng mười lăm kilo."
+    },
+    {
+     "at": 0.52,
+     "text": "Cậu bảo để mai nói cũng được, mai rồi lại mai."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 5,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1093,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "turn",
+    "at": 0.3
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 15,
+    "from": 10,
+    "delta": 5,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s05",
+   "env": "street_day",
+   "narration": "Cậu lỡ hẹn với Linh, không xin lỗi, lại nói dối là bận. Vai nặng hai mươi hai kilo, cậu đi chậm dần mà không hiểu vì sao.",
+   "subtitle": "Cậu lỡ hẹn với Linh, không xin lỗi, lại nói dối là bận.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "hesitant",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.7,
+       "toZ": -1.55,
+       "endRy": 0.65
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "sad",
+     "action": "turn",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "turn",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "footstep",
+    "label": "",
+    "before": "22 KILO",
+    "after": "ĐI CHẬM DẦN",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10904,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cậu lỡ hẹn với Linh, không xin lỗi, lại nói dối là bận."
+    },
+    {
+     "at": 0.52,
+     "text": "Vai nặng hai mươi hai kilo, cậu đi chậm dần mà không hiểu vì sao."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1094,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 22,
+    "from": 15,
+    "delta": 7,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s06",
+   "env": "supermarket",
+   "narration": "Trong siêu thị Nam va vào bà cụ, làm rơi túi rau, rồi bỏ đi không nói một câu. Vai nặng ba mươi kilo, bà cụ nhìn theo, không giận, chỉ buồn.",
+   "subtitle": "Trong siêu thị Nam va vào bà cụ, làm rơi túi rau, rồi bỏ đi không nói một câu.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "embarrassed",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -2.05,
+       "endRy": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "vendor"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "basket",
+    "label": "",
+    "before": "30 KILO",
+    "after": "BỎ ĐI KHÔNG NÓI",
+    "effect": "fall",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "carts",
+    "priceTags",
+    "plants"
+   ],
+   "detailSeed": 10905,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Trong siêu thị Nam va vào bà cụ, làm rơi túi rau, rồi bỏ đi không nói một câu."
+    },
+    {
+     "at": 0.52,
+     "text": "Vai nặng ba mươi kilo, bà cụ nhìn theo, không giận, chỉ buồn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1095,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 30,
+    "from": 22,
+    "delta": 8,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s07",
+   "env": "living_room",
+   "narration": "Nam cãi mẹ, đóng sầm cửa, cả đêm không xin lỗi. Sáng hôm sau vai nặng ba mươi tám kilo, cậu không nhấc nổi cặp sách.",
+   "subtitle": "Nam cãi mẹ, đóng sầm cửa, cả đêm không xin lỗi.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "sleepy",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.7,
+       "endRy": -0.55
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "38 KILO",
+    "after": "KHÔNG NHẤC NỔI CẶP",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants",
+    "dust"
+   ],
+   "detailSeed": 10906,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam cãi mẹ, đóng sầm cửa, cả đêm không xin lỗi."
+    },
+    {
+     "at": 0.52,
+     "text": "Sáng hôm sau vai nặng ba mươi tám kilo, cậu không nhấc nổi cặp sách."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 38,
+    "from": 30,
+    "delta": 8,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s08",
+   "env": "school_hall",
+   "narration": "Bạn bè bắt đầu tránh Nam, vì cậu nặng nề, hay cáu, không ai muốn đi cạnh. Vai cậu nặng bốn mươi bảy kilo, hành lang dài như không có cuối.",
+   "subtitle": "Bạn bè bắt đầu tránh Nam, vì cậu nặng nề, hay cáu, không ai muốn đi cạnh.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "blank",
+     "action": "back_away",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "back_away",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "teacher"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "sad",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.45,
+       "toZ": -1.25,
+       "endRy": 0.6
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "worried",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "47 KILO",
+    "after": "BẠN BÈ TRÁNH",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 10907,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bạn bè bắt đầu tránh Nam, vì cậu nặng nề, hay cáu, không ai muốn đi cạnh."
+    },
+    {
+     "at": 0.52,
+     "text": "Vai cậu nặng bốn mươi bảy kilo, hành lang dài như không có cuối."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1097,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 47,
+    "from": 38,
+    "delta": 9,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s09",
+   "env": "market",
+   "narration": "Nam làm rơi thùng hàng của ông bán hàng, lại đổ lỗi cho người khác. Vai nặng năm mươi lăm kilo, cậu ngồi bệt xuống giữa chợ, thở không ra hơi.",
+   "subtitle": "Nam làm rơi thùng hàng của ông bán hàng, lại đổ lỗi cho người khác.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "sleepy",
+     "action": "fall",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "fall",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "job": "student"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.7,
+     "z": -2.2,
+     "ry": -0.4,
+     "expr": "worried",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "box",
+    "label": "",
+    "before": "55 KILO",
+    "after": "NGỒI BỆT GIỮA CHỢ",
+    "effect": "fall",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10908,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam làm rơi thùng hàng của ông bán hàng, lại đổ lỗi cho người khác."
+    },
+    {
+     "at": 0.52,
+     "text": "Vai nặng năm mươi lăm kilo, cậu ngồi bệt xuống giữa chợ, thở không ra hơi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1098,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 55,
+    "from": 47,
+    "delta": 8,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s10",
+   "env": "street_night",
+   "narration": "Đêm đó Nam nằm mơ thấy mình gánh một ngọn núi, tỉnh dậy vai nặng sáu mươi bốn kilo. Cậu bắt đầu sợ ngày mai.",
+   "subtitle": "Đêm đó Nam nằm mơ thấy mình gánh một ngọn núi, tỉnh dậy vai nặng sáu mươi bốn kilo.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "scared",
+     "action": "freeze",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "freeze",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "64 KILO",
+    "after": "GÁNH NGỌN NÚI",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "lampGlow"
+   ],
+   "detailSeed": 10909,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Đêm đó Nam nằm mơ thấy mình gánh một ngọn núi, tỉnh dậy vai nặng sáu mươi bốn kilo."
+    },
+    {
+     "at": 0.52,
+     "text": "Cậu bắt đầu sợ ngày mai."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 64,
+    "from": 55,
+    "delta": 9,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s11",
+   "env": "house_front",
+   "narration": "Ông Tư vai nhẹ tênh, ông nói ông xin lỗi ngay trong ngày, không để qua đêm. Ông bảo lời xin lỗi để lâu sẽ cứng lại như đá.",
+   "subtitle": "Ông Tư vai nhẹ tênh, ông nói ông xin lỗi ngay trong ngày, không để qua đêm.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "bittersweet",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "ÔNG TƯ: 0 KILO",
+    "after": "CỨNG LẠI NHƯ ĐÁ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 10910,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư vai nhẹ tênh, ông nói ông xin lỗi ngay trong ngày, không để qua đêm."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông bảo lời xin lỗi để lâu sẽ cứng lại như đá."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 0,
+    "from": 0,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s12",
+   "env": "classroom",
+   "narration": "Nam thử xin lỗi bạn bị vỡ kính, nhưng nói qua loa cho xong, vai không nhẹ đi chút nào. Linh bảo xin lỗi mà không thật lòng thì đá vẫn là đá.",
+   "subtitle": "Nam thử xin lỗi bạn bị vỡ kính, nhưng nói qua loa cho xong, vai không nhẹ đi chút nào.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "hesitant",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "guard"
+    },
+    {
+     "who": "linh",
+     "x": 0.2,
+     "z": -1.7,
+     "ry": -0.6,
+     "expr": "worried",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "72 KILO",
+    "after": "XIN LỖI QUA LOA",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 10911,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam thử xin lỗi bạn bị vỡ kính, nhưng nói qua loa cho xong, vai không nhẹ đi chút nào."
+    },
+    {
+     "at": 0.52,
+     "text": "Linh bảo xin lỗi mà không thật lòng thì đá vẫn là đá."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 5,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1101,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 72,
+    "from": 64,
+    "delta": 8,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s13",
+   "env": "street_day",
+   "narration": "Vai nặng tám mươi kilo, Nam không chạy nổi nữa, bạn bè đá bóng mà cậu chỉ ngồi nhìn. Cậu nhớ mình từng nhẹ nhàng thế nào.",
+   "subtitle": "Vai nặng tám mươi kilo, Nam không chạy nổi nữa, bạn bè đá bóng mà cậu chỉ ngồi nhìn.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "npc",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "grin",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "teacher"
+    },
+    {
+     "who": "linh",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "sad",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "balloon",
+    "label": "",
+    "before": "80 KILO",
+    "after": "CHỈ NGỒI NHÌN",
+    "effect": "float",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10912,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Vai nặng tám mươi kilo, Nam không chạy nổi nữa, bạn bè đá bóng mà cậu chỉ ngồi nhìn."
+    },
+    {
+     "at": 0.52,
+     "text": "Cậu nhớ mình từng nhẹ nhàng thế nào."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1102,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 80,
+    "from": 72,
+    "delta": 8,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s14",
+   "env": "market",
+   "narration": "Bà cụ ở siêu thị đi ngang, Nam muốn gọi lại xin lỗi nhưng miệng cứng đờ. Vai nặng tám mươi tám kilo, cơ hội trôi qua ngay trước mắt.",
+   "subtitle": "Bà cụ ở siêu thị đi ngang, Nam muốn gọi lại xin lỗi nhưng miệng cứng đờ.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "blank",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.65,
+       "endRy": -0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "student"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "hesitant",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "worried",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "basket",
+    "label": "",
+    "before": "88 KILO",
+    "after": "MIỆNG CỨNG ĐỜ",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10913,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bà cụ ở siêu thị đi ngang, Nam muốn gọi lại xin lỗi nhưng miệng cứng đờ."
+    },
+    {
+     "at": 0.52,
+     "text": "Vai nặng tám mươi tám kilo, cơ hội trôi qua ngay trước mắt."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1103,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 88,
+    "from": 80,
+    "delta": 8,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Mẹ đặt tay lên vai Nam, nói mẹ biết con đang gánh nhiều thứ, mẹ không giận đâu. Nam khóc, vai nặng chín mươi lăm kilo, gần như không đứng nổi.",
+   "subtitle": "Mẹ đặt tay lên vai Nam, nói mẹ biết con đang gánh nhiều thứ, mẹ không giận đâu.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "tender",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "cry",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "95 KILO",
+    "after": "MẸ KHÔNG GIẬN",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants",
+    "dust"
+   ],
+   "detailSeed": 10914,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ đặt tay lên vai Nam, nói mẹ biết con đang gánh nhiều thứ, mẹ không giận đâu."
+    },
+    {
+     "at": 0.52,
+     "text": "Nam khóc, vai nặng chín mươi lăm kilo, gần như không đứng nổi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 95,
+    "from": 88,
+    "delta": 7,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s16",
+   "env": "street_day",
+   "narration": "Sáng hôm sau vai Nam nặng chín mươi chín kilo, đúng như cảnh đầu tiên bạn đã thấy. Linh hỏi cậu định gánh đến bao giờ, lần này cậu không trả lời được.",
+   "subtitle": "Sáng hôm sau vai Nam nặng chín mươi chín kilo, đúng như cảnh đầu tiên bạn đã thấy.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "sleepy",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -2.2,
+       "toZ": -1.2,
+       "endRy": 0.35
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "worried",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "ongTu",
+     "x": -0.2,
+     "z": -2.45,
+     "ry": -0.45,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "box",
+    "label": "",
+    "before": "99 KILO",
+    "after": "KHÔNG TRẢ LỜI ĐƯỢC",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10915,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Sáng hôm sau vai Nam nặng chín mươi chín kilo, đúng như cảnh đầu tiên bạn đã thấy."
+    },
+    {
+     "at": 0.52,
+     "text": "Linh hỏi cậu định gánh đến bao giờ, lần này cậu không trả lời được."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1105,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "turn",
+    "at": 0.3
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 99,
+    "from": 95,
+    "delta": 4,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Nam quỳ xuống trước mẹ, xin lỗi thật lòng vì đã cãi mẹ, đóng sầm cửa. Vai nhẹ đi mười chín kilo ngay lập tức, cậu thở phào như trút được đá.",
+   "subtitle": "Nam quỳ xuống trước mẹ, xin lỗi thật lòng vì đã cãi mẹ, đóng sầm cửa.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "cry",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "tender",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "hug",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "80 KILO",
+    "after": "TRÚT ĐƯỢC ĐÁ",
+    "effect": "shrink",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants",
+    "dust"
+   ],
+   "detailSeed": 10916,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam quỳ xuống trước mẹ, xin lỗi thật lòng vì đã cãi mẹ, đóng sầm cửa."
+    },
+    {
+     "at": 0.52,
+     "text": "Vai nhẹ đi mười chín kilo ngay lập tức, cậu thở phào như trút được đá."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 80,
+    "from": 99,
+    "delta": -19,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s18",
+   "env": "market",
+   "narration": "Cậu chạy ra chợ xin lỗi bà cụ, xin lỗi ông bán hàng, xin lỗi từng người một. Mỗi lời xin lỗi thật lòng, vai nhẹ đi một tảng lớn.",
+   "subtitle": "Cậu chạy ra chợ xin lỗi bà cụ, xin lỗi ông bán hàng, xin lỗi từng người một.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "determined",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -2.05,
+       "endRy": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "npc",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "tender",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "teacher"
+    },
+    {
+     "who": "linh",
+     "x": 0.2,
+     "z": -1.7,
+     "ry": -0.6,
+     "expr": "smile",
+     "action": "clap",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "clap",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "stall",
+    "label": "",
+    "before": "45 KILO",
+    "after": "XIN LỖI TỪNG NGƯỜI",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10917,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cậu chạy ra chợ xin lỗi bà cụ, xin lỗi ông bán hàng, xin lỗi từng người một."
+    },
+    {
+     "at": 0.52,
+     "text": "Mỗi lời xin lỗi thật lòng, vai nhẹ đi một tảng lớn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1107,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 45,
+    "from": 80,
+    "delta": -35,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s19",
+   "env": "classroom",
+   "narration": "Cuối cùng Nam xin lỗi bạn bị vỡ kính, đền bằng tiền tiết kiệm của mình. Vai còn mười ba kilo, cậu nhảy lên được, cười như trẻ con.",
+   "subtitle": "Cuối cùng Nam xin lỗi bạn bị vỡ kính, đền bằng tiền tiết kiệm của mình.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "smile",
+     "action": "jump",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "jump",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "npc",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "hug",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "student"
+    },
+    {
+     "who": "linh",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "smile",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "13 KILO",
+    "after": "NHẢY LÊN ĐƯỢC",
+    "effect": "appear",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 10918,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cuối cùng Nam xin lỗi bạn bị vỡ kính, đền bằng tiền tiết kiệm của mình."
+    },
+    {
+     "at": 0.52,
+     "text": "Vai còn mười ba kilo, cậu nhảy lên được, cười như trẻ con."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 5,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1108,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 13,
+    "from": 45,
+    "delta": -32,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s20",
+   "env": "street_sunset",
+   "narration": "Nam hỏi bạn: trên vai bạn đang gánh bao nhiêu kilo lời xin lỗi chưa nói? Comment nhé.",
+   "subtitle": "Nam hỏi bạn: trên vai bạn đang gánh bao nhiêu kilo lời xin lỗi chưa nói? Comment nhé.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "BẠN GÁNH BAO NHIÊU",
+    "after": "COMMENT!",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10919,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam hỏi bạn: trên vai bạn đang gánh bao nhiêu kilo lời xin lỗi chưa nói? Comment nhé."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1109,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⚖️ KILO TRÊN VAI",
+    "max": 100,
+    "total": 13,
+    "from": 13,
+    "delta": 0,
+    "at": 0.52
+   }
+  }
+ ]
+}

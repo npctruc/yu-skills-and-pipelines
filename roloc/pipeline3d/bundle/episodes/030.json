@@ -1,0 +1,877 @@
+{
+ "id": "030",
+ "slug": "030_luat-thu-31",
+ "title": "Luật thứ 31",
+ "hook": "SỔ LUẬT TỰ MỞ: NAM HOẶC LINH, CHỌN MỘT. CHUÔNG THÁP GÕ MƯỜI BA LẦN.",
+ "rule": "LUẬT THỨ 31: ĐỦ BA MƯƠI LUẬT BỊ PHÁ, NGƯỜI VIẾT XUẤT HIỆN",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "clock_tower",
+   "narration": "Sổ luật bỗng tự mở giữa quảng trường: Nam hoặc Linh, chọn một. Chuông tháp gõ mười ba lần liên tiếp luôn. Cả quảng trường lặng phăng phắc.",
+   "subtitle": "Sổ luật: Nam hoặc Linh, chọn một!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "flicker": true,
+   "shake": 0.03,
+   "shakeAt": 0.55,
+   "props": {
+    "crowd": 8,
+    "time": "12:00",
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "12:00"
+     },
+     {
+      "at_frac": 0.55,
+      "text": "13:00"
+     },
+     {
+      "at_frac": 0.85,
+      "text": "CHỌN MỘT"
+     }
+    ]
+   },
+   "ruleCard": "LUẬT THỨ 31: ĐỦ BA MƯƠI LUẬT BỊ PHÁ, NGƯỜI VIẾT XUẤT HIỆN"
+  },
+  {
+   "id": "s02",
+   "env": "clock_tower",
+   "narration": "Ông Tư run run: Mọi luật đều có người viết, đủ ba mươi luật bị phá thì người viết xuất hiện. Mọi người nín thở chờ đợi.",
+   "subtitle": "Đủ ba mươi luật bị phá, người viết xuất hiện!",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "tremble",
+     "at": 0.2,
+     "span": 0.6
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 8
+   }
+  },
+  {
+   "id": "s03",
+   "env": "street_day",
+   "narration": "Nam và Linh đã phá ba mươi luật: mở cửa là mai, mượn tuổi, không bóng, phòng chờ ký ức nữa. Hai đứa nhìn nhau lo lắng.",
+   "subtitle": "Hai đứa đã phá ba mươi luật!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s04",
+   "env": "clock_tower",
+   "narration": "Một bóng người bước ra từ tháp đồng hồ, mặt khuất trong sương, giọng nói giống hệt Linh mà già hơn. Không khí lạnh hẳn xuống.",
+   "subtitle": "Giọng người viết giống hệt Linh!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "appear",
+     "job": "teacher",
+     "at": 0.45
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "at": 0.3,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s05",
+   "env": "clock_tower",
+   "narration": "Người viết bảo: Hai đứa được một điều ước, nhưng một người phải ở lại giữ luật thay ta mãi mãi. Hai đứa chết lặng tại chỗ.",
+   "subtitle": "Một điều ước, một người ở lại giữ luật!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "job": "teacher",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s06",
+   "env": "market",
+   "narration": "Nam ước xóa mọi luật, bỗng giá chợ nhảy loạn, người ta mượn tuổi, mất bóng, hứa gì cũng thành thật. Mọi người la hét om sòm.",
+   "subtitle": "Xóa mọi luật, thị trấn rối tung!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle",
+     "job": "vendor"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "GIÁ ???",
+    "priceX": 2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     2.3,
+     1.75,
+     -2.2
+    ],
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "5.000đ"
+     },
+     {
+      "at_frac": 0.35,
+      "text": "500.000đ"
+     },
+     {
+      "at_frac": 0.65,
+      "text": "1đ"
+     },
+     {
+      "at_frac": 0.9,
+      "text": "???"
+     }
+    ],
+    "crowd": 10
+   }
+  },
+  {
+   "id": "s07",
+   "env": "street_day",
+   "narration": "Thị trấn rối tung trong một phút, ai cũng sợ hãi, Nam vội ước mọi thứ trở lại như cũ ngay lập tức. Thị trấn thở phào.",
+   "subtitle": "Nam ước mọi thứ trở lại như cũ!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "tremble",
+     "at": 0.2,
+     "span": 0.6
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "shake": 0.03,
+   "shakeAt": 0.4,
+   "props": {
+    "weather": "rain",
+    "crowd": 10
+   }
+  },
+  {
+   "id": "s08",
+   "env": "clock_tower",
+   "narration": "Người viết nói người ở lại giữ luật sẽ bị mọi người quên dần, như chưa từng tồn tại trên đời này. Linh nắm chặt tay Nam.",
+   "subtitle": "Người giữ luật sẽ bị quên dần!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle",
+     "job": "teacher"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s09",
+   "env": "school_hall",
+   "narration": "Nam bước lên: Để tớ ở lại, Linh còn mẹ, còn bạn bè, tớ không sao đâu, thật đấy Linh à. Linh lắc đầu quầy quậy.",
+   "subtitle": "Để tớ ở lại, tớ không sao đâu!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "school_hall",
+   "narration": "Linh kéo tay Nam lại: Cậu lại nói dối, cậu sợ mà, đừng có tự quyết thay tớ nữa đi Nam. Nam cúi đầu im lặng.",
+   "subtitle": "Cậu sợ mà, đừng tự quyết thay tớ!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "clock_tower",
+   "narration": "Sương tan dần, người viết bước ra ánh sáng: đó là Linh trưởng thành, tóc hồng dài, mắt buồn như khóc. Cả hai sững sờ lặng người.",
+   "subtitle": "Người viết là Linh trưởng thành!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle",
+     "job": "teacher"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "sunset": true
+   }
+  },
+  {
+   "id": "s12",
+   "env": "clock_tower",
+   "narration": "Linh trưởng thành bảo: Vòng lặp trước, tớ đã chọn ở lại thay Nam, rồi bị mọi người quên mất luôn. Nước mắt cô lăn dài.",
+   "subtitle": "Vòng lặp trước, tớ ở lại thay Nam!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle",
+     "job": "teacher"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "sunset": true
+   }
+  },
+  {
+   "id": "s13",
+   "env": "street_night",
+   "narration": "Cô viết ba mươi luật mới, chờ hai đứa phá hết, chỉ để được gặp lại Nam một lần nữa thôi. Giọng cô nghẹn lại luôn.",
+   "subtitle": "Cô viết luật, chờ gặp lại Nam!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "tremble",
+     "job": "teacher",
+     "at": 0.2,
+     "span": 0.6
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "rain"
+   }
+  },
+  {
+   "id": "s14",
+   "env": "street_night",
+   "narration": "Linh nhỏ khóc: Vậy tớ sẽ thành chị ấy sao, chờ cả đời rồi bị quên mất như vậy sao Nam? Nam ôm Linh thật chặt.",
+   "subtitle": "Tớ sẽ thành chị ấy sao?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "tremble",
+     "at": 0.2,
+     "span": 0.6
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "rain"
+   }
+  },
+  {
+   "id": "s15",
+   "env": "clock_tower",
+   "narration": "Nam bỗng cười: Ai bảo chỉ được chọn một người? Luật đó cũng là luật, mình phá luôn được mà Linh. Linh ngước lên nhìn cậu.",
+   "subtitle": "Luật chọn một người, mình phá luôn!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "sunset": true
+   }
+  },
+  {
+   "id": "s16",
+   "env": "clock_tower",
+   "narration": "Linh nhỏ bước lên trước sổ luật, Nam giữ chặt tay cô: Lần này mình viết luật mới cùng nhau nhé. Hai bàn tay nắm thật chặt.",
+   "subtitle": "Lần này mình viết luật mới cùng nhau!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "CHỌN MỘT",
+    "priceX": -2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     -2.3,
+     1.75,
+     -2.2
+    ],
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "CHỌN MỘT"
+     },
+     {
+      "at_frac": 0.55,
+      "text": "CÙNG NHAU"
+     },
+     {
+      "at_frac": 0.85,
+      "text": "LUẬT MỚI"
+     }
+    ],
+    "sunset": true
+   }
+  },
+  {
+   "id": "s17",
+   "env": "clock_tower",
+   "narration": "Sổ luật rung lên, mọi chữ cũ biến mất, chỉ còn một trang trắng tinh chờ hai đứa viết lên đó. Ánh sáng lóe lên rực rỡ.",
+   "subtitle": "Sổ luật chỉ còn một trang trắng!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "flicker": true,
+   "shake": 0.03,
+   "shakeAt": 0.5,
+   "props": {
+    "sunset": true
+   }
+  },
+  {
+   "id": "s18",
+   "env": "street_dawn",
+   "narration": "Linh trưởng thành mỉm cười tan vào nắng sớm: Cảm ơn hai đứa, lần này đừng để ai bị quên nữa. Linh nhỏ vẫy tay theo.",
+   "subtitle": "Đừng để ai bị quên nữa nhé!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "vanish",
+     "job": "teacher",
+     "at": 0.6
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "street_sunset",
+   "narration": "Thị trấn yên bình trở lại, chuông tháp gõ mười hai lần, mọi người vẫn nhớ tên Nam và Linh luôn. Chuông ngân vang khắp phố.",
+   "subtitle": "Thị trấn yên bình, ai cũng nhớ hai đứa!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": 2.9,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": 1.2,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": -0.3
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 8
+   }
+  },
+  {
+   "id": "s20",
+   "env": "clock_tower",
+   "narration": "Nam cầm bút hỏi: Luật mới đầu tiên là gì đây? Còn bạn, bạn sẽ viết luật gì đầu tiên nào? Trang giấy trắng chờ đợi.",
+   "subtitle": "Còn bạn, sẽ viết luật gì đầu tiên?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "LUẬT 31: ?",
+    "priceX": -2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     -2.3,
+     1.75,
+     -2.2
+    ],
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "LUẬT 31: ?"
+     },
+     {
+      "at_frac": 0.6,
+      "text": "TRANG TRẮNG"
+     }
+    ],
+    "sunset": true
+   }
+  }
+ ]
+}

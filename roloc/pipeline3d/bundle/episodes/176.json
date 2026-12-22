@@ -1,0 +1,597 @@
+{
+ "id": "176",
+ "slug": "176_ngay-moi-chiec-o-deu-tu-mo-khi-nghe-tieng-mua-gia",
+ "title": "Ngày mọi chiếc ô đều tự mở khi nghe tiếng mưa giả",
+ "hook": "NAM GIẢ TIẾNG MƯA RÀO RÀO, Ô TRONG SÂN TỰ",
+ "rule": "LUẬT: Hôm nay ở Roloc, hễ ai giả tiếng mưa rào rào, mọi chiếc ô gần đó sẽ tự bật mở dù",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Nam giả tiếng mưa rào rào, ô trong sân tự bật mở hết. Nam nói: Con mới giả tiếng mưa thôi, ô mở hết trơn rồi nè!",
+   "subtitle": "Nam Giả Tiếng Mưa Rào Rào, Ô Trong Sân Tự",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Hôm nay ở Roloc, hễ ai giả tiếng mưa rào rào, mọi chiếc ô gần đó sẽ tự bật mở dù"
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Linh vỗ tay giả mưa, ô của Linh bật lên che nắng. Linh nói: Trời nắng mà ô mở, em che nắng luôn cũng tiện!",
+   "subtitle": "Linh Vỗ Tay Giả Mưa, Ô Của Linh Bật Lên Ch",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Mẹ đọc thông báo luật mới, cất ô vào tủ cẩn thận. Mẹ nói: Luật hôm nay: giả tiếng mưa là ô tự mở, nhớ cẩn thận.",
+   "subtitle": "Mẹ Đọc Thông Báo Luật Mới, Cất Ô Vào Tủ Cẩ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Ông Tư giả mưa bằng miệng, ô trong nhà bật mở chạm trần. Ông Tư nói: Ông giả mưa giỏi quá, ô mở đụng trần nhà luôn!",
+   "subtitle": "Ông Tư Giả Mưa Bằng Miệng, Ô Trong Nhà Bật",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Nam rửa chén nghe tiếng nước, ô gần bếp tự mở. Nam nói: Tiếng nước rửa chén cũng làm ô tưởng mưa rồi mẹ ơi!",
+   "subtitle": "Nam Rửa Chén Nghe Tiếng Nước, Ô Gần Bếp Tự",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Linh cầm ô mở trong bếp, che cho nồi canh khỏi nắng. Linh nói: Ô che nồi canh, canh cũng mát như em vậy đó.",
+   "subtitle": "Linh Cầm Ô Mở Trong Bếp, Che Cho Nồi Canh",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "house_front",
+   "narration": "Hàng xóm giả mưa đùa, ô cả hẻm bật mở rợp trời. Mẹ nói: Ai giả mưa vậy, ô mở hết hẻm, đi lại khó quá.",
+   "subtitle": "Hàng Xóm Giả Mưa Đùa, Ô Cả Hẻm Bật Mở Rợp",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "house_front",
+   "narration": "Ông Tư buộc ô lại, dặn mọi người đừng giả mưa bừa. Ông Tư nói: Đùa vui thôi, giả mưa hoài ô mở che hết đường đi.",
+   "subtitle": "Ông Tư Buộc Ô Lại, Dặn Mọi Người Đừng Giả",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "street_day",
+   "narration": "Xe máy chạy qua vũng nước, ô người đi đường bật mở. Nam nói: Tiếng nước bắn cũng làm ô mở, phố đầy ô đủ màu!",
+   "subtitle": "Xe Máy Chạy Qua Vũng Nước, Ô Người Đi Đườn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "market",
+   "narration": "Linh thấy ô sạp hàng tự mở che rau khỏi nắng gắt. Linh nói: Ô mở che rau, rau tươi lâu, cô bán hàng cười tươi.",
+   "subtitle": "Linh Thấy Ô Sạp Hàng Tự Mở Che Rau Khỏi Nắ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "market",
+   "narration": "Mẹ dùng ô mở sẵn che nắng cho cả nhà khi đi chợ. Mẹ nói: Ô tự mở cũng tiện, che nắng cho cả nhà mát rượi.",
+   "subtitle": "Mẹ Dùng Ô Mở Sẵn Che Nắng Cho Cả Nhà Khi Đ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "forest",
+   "narration": "Ông Tư ngồi dưới ô to, tập dưỡng sinh trong bóng mát. Ông Tư nói: Ô mở sẵn che mát, ông tập thể dục khỏi sợ nắng!",
+   "subtitle": "Ông Tư Ngồi Dưới Ô To, Tập Dưỡng Sinh Tron",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Nam thử giả mưa nhỏ, ô chỉ mở hé một nửa. Nam nói: Giả mưa nhỏ ô mở nửa, giả mưa to ô mở hết luôn!",
+   "subtitle": "Nam Thử Giả Mưa Nhỏ, Ô Chỉ Mở Hé Một Nửa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s14",
+   "env": "supermarket",
+   "narration": "Linh lỡ giả mưa, ô trong tiệm bật mở đổ hàng. Linh nói: Em xin lỗi, em giả mưa làm ô mở đổ đồ rồi.",
+   "subtitle": "Linh Lỡ Giả Mưa, Ô Trong Tiệm Bật Mở Đổ Hà",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "supermarket",
+   "narration": "Mẹ giúp chủ tiệm xếp lại hàng, buộc ô cho gọn. Mẹ nói: Xếp lại gọn gàng, ô buộc chặt là không sao nữa.",
+   "subtitle": "Mẹ Giúp Chủ Tiệm Xếp Lại Hàng, Buộc Ô Cho",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "bus_stop",
+   "narration": "Tiếng xe phun nước làm ô hành khách bật mở hết. Ông Tư nói: Bến xe đầy ô mở, nhìn như rừng nấm đủ màu vậy!",
+   "subtitle": "Tiếng Xe Phun Nước Làm Ô Hành Khách Bật Mở",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "bus_stop",
+   "narration": "Nam xếp ô mở thành mái che chung cho mọi người chờ xe. Nam nói: Ô mở hết thì ghép lại che nắng chung, mát cả bến xe!",
+   "subtitle": "Nam Xếp Ô Mở Thành Mái Che Chung Cho Mọi N",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Cả nhà gấp ô lại, cười kể chuyện ô tự mở. Mẹ nói: Ngày ô tự mở vui thiệt, nhà mình cười cả buổi.",
+   "subtitle": "Cả Nhà Gấp Ô Lại, Cười Kể Chuyện Ô Tự Mở",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Ông Tư giả mưa lần cuối, ô nhỏ trên bàn bật mở. Ông Tư nói: Ông giả mưa chia tay, ô mở chào cả nhà nè!",
+   "subtitle": "Ông Tư Giả Mưa Lần Cuối, Ô Nhỏ Trên Bàn Bậ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Linh cầm ô mở, vẫy tay dưới trời nắng. Linh nói: Nếu giả tiếng mưa là ô tự mở, bạn có thử không? Comment cho mình biết nha!",
+   "subtitle": "Linh Cầm Ô Mở, Vẫy Tay Dưới Trời Nắng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

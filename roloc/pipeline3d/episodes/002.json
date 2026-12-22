@@ -1,0 +1,463 @@
+{
+ "id": "002",
+ "slug": "002_lop-hoc-trong",
+ "title": "Lớp học trống",
+ "hook": "LỚP ĐẦY NGƯỜI, NHƯNG KHÔNG AI LÀ HỌC SINH.",
+ "rule": "LUẬT: CHUÔNG THỨ BA LÀ LỚP ĐỔI NGƯỜI",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "school_hall",
+   "narration": "Ở thế giới này nè, cứ nghe tiếng chuông thứ ba là lớp học đổi người.",
+   "subtitle": "Ở thế giới này, cứ nghe tiếng chuông thứ ba là lớp học đổi người.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     8.2
+    ],
+    "to": [
+     0,
+     2.4,
+     6.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.4
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "ruleCard": "LUẬT: CHUÔNG THỨ BA LÀ LỚP ĐỔI NGƯỜI"
+  },
+  {
+   "id": "s02",
+   "env": "school_hall",
+   "narration": "Sáng nay Nam tới trễ, Linh cũng vậy, hai đứa nghe chuông vang đúng ba lần.",
+   "subtitle": "Sáng nay Nam tới trễ, Linh cũng vậy, chuông vang đúng ba lần.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     8.2
+    ],
+    "to": [
+     0,
+     2.4,
+     6.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.4
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s03",
+   "env": "classroom",
+   "narration": "Cửa mở ra, lớp vẫn đông nghẹt, cơ mà chẳng đứa nào là bạn cùng lớp.",
+   "subtitle": "Cửa mở ra, lớp vẫn đông, nhưng không ai là bạn cùng lớp.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "dist": 1.4,
+     "at": 0.15,
+     "span": 0.6
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.7,
+     7.6
+    ],
+    "to": [
+     0,
+     2.45,
+     6.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.0
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s04",
+   "env": "classroom",
+   "narration": "Hay quá nha, hôm nay khỏi kiểm tra miệng, Nam kéo Linh ngồi xuống bàn cuối.",
+   "subtitle": "Hay quá, hôm nay khỏi kiểm tra miệng, ngồi bàn cuối thôi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": -0.40000000000000013,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": 1.2,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": -0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.7,
+     7.6
+    ],
+    "to": [
+     0,
+     2.45,
+     6.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.0
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s05",
+   "env": "classroom",
+   "narration": "Cả tiết hai đứa chơi điện thoại, người xung quanh cứ nhìn bảng, không chớp mắt.",
+   "subtitle": "Cả tiết chơi điện thoại, người xung quanh không chớp mắt.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "phone",
+     "phone": true
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "phone",
+     "phone": true
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.7,
+     7.6
+    ],
+    "to": [
+     0,
+     2.45,
+     6.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.0
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s06",
+   "env": "classroom",
+   "narration": "Rồi cô giáo quay xuống, hỏi đúng tên Nam, dù cô chưa từng dạy lớp này.",
+   "subtitle": "Cô giáo hỏi đúng tên Nam, dù chưa từng dạy lớp này.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0,
+     "expr": "scared",
+     "action": "turn",
+     "toRy": 2.6,
+     "at": 0.35,
+     "span": 0.45
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": 0,
+     "expr": "scared",
+     "action": "turn",
+     "toRy": 2.6,
+     "at": 0.35,
+     "span": 0.45
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.7,
+     7.6
+    ],
+    "to": [
+     0,
+     2.45,
+     6.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s07",
+   "env": "classroom",
+   "narration": "Cô cười bảo, người học thay phải ở lại, cho tới khi học sinh thật quay về.",
+   "subtitle": "Cô bảo: người học thay phải ở lại, tới khi học sinh thật quay về.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "tremble",
+     "at": 0.3
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "dist": 1.4,
+     "at": 0.15,
+     "span": 0.6
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.7,
+     7.6
+    ],
+    "to": [
+     0,
+     2.45,
+     6.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "creak",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s08",
+   "env": "school_hall",
+   "narration": "Chuông tan học vang lên, hai đứa chạy ra, thấy bạn thật đang đứng ngoài cửa.",
+   "subtitle": "Chuông tan học, hai đứa chạy ra, bạn thật đứng ngoài cửa.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": -0.40000000000000013,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "walk",
+     "toX": 1.2,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": -0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     8.2
+    ],
+    "to": [
+     0,
+     2.4,
+     6.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.4
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s09",
+   "env": "school_hall",
+   "narration": "Một bạn nhìn Nam rồi hỏi, cậu học thay mình, vậy mai cậu có quay lại không?",
+   "subtitle": "Một bạn hỏi: cậu học thay mình, mai cậu có quay lại không?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     8.2
+    ],
+    "to": [
+     0,
+     2.4,
+     6.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.4
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  }
+ ]
+}

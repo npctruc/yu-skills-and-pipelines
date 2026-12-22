@@ -1,0 +1,726 @@
+{
+ "id": "189",
+ "slug": "189_nhung-canh-cua-danh-cap-am-thanh",
+ "title": "Những Cánh Cửa Đánh Cắp Âm Thanh",
+ "hook": "NAM ĐÓNG CỬA PHÒNG KHÁCH",
+ "rule": "LUẬT: Mỗi khi một cánh cửa được đóng lại, âm thanh phát ra trong căn phòng phía sau cá",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam đóng cửa phòng khách, định gọi Linh nhưng miệng cậu vẫn cử động mà không phát ra bất kỳ âm thanh nào. Linh ơi, sao tớ không nghe thấy gì?",
+   "subtitle": "Nam Đóng Cửa Phòng Khách",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Mỗi khi một cánh cửa được đóng lại, âm thanh phát ra trong căn phòng phía sau cá"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Mẹ thử vỗ tay liên tục nhưng căn phòng vẫn im phăng phắc, Ông Tư lập tức nhận ra điều bất thường. Âm thanh trong phòng biến mất rồi!",
+   "subtitle": "Mẹ Thử Vỗ Tay Liên Tục Nhưng Căn Phòng Vẫn",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư mở sổ Roloc, phát hiện mỗi khi cửa đóng, toàn bộ âm thanh trong căn phòng phía sau sẽ bị giữ im lặng. Mở cánh cửa tiếp theo mới giải phóng âm thanh!",
+   "subtitle": "Ông Tư Mở Sổ Roloc",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Linh mở cửa phòng khách, tiếng đồng hồ và tiếng bước chân lập tức vang trở lại khiến cả nhà giật mình. Âm thanh quay lại thật rồi!",
+   "subtitle": "Linh Mở Cửa Phòng Khách",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Nam bước vào bếp rồi đóng cửa, khiến tiếng nước chảy và tiếng dụng cụ va chạm biến mất hoàn toàn. Căn bếp cũng không còn âm thanh!",
+   "subtitle": "Nam Bước Vào Bếp Rồi Đóng Cửa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Mẹ cố gọi Nam nhưng không nghe thấy tiếng mình, còn Nam chỉ nhìn thấy khẩu hình của bà. Đừng đóng cửa thêm lần nào nữa!",
+   "subtitle": "Mẹ Cố Gọi Nam Nhưng Không Nghe Thấy Tiếng",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "living_room",
+   "narration": "Linh mở cửa bếp, toàn bộ âm thanh bị giữ lại đồng loạt vang lên khiến Nam giật bắn người. Tớ tưởng mình bị mất thính giác!",
+   "subtitle": "Linh Mở Cửa Bếp",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "living_room",
+   "narration": "Ông Tư phát hiện âm thanh chỉ được giải phóng khi một cánh cửa khác thực sự mở ra. Không cần phải mở lại chính cánh cửa cũ!",
+   "subtitle": "Ông Tư Phát Hiện Âm Thanh Chỉ Được Giải Ph",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "house_front",
+   "narration": "Nam đóng cửa phòng ngủ rồi thử nói chuyện, nhưng tiếng nói của cậu hoàn toàn biến mất trong căn phòng. Luật này khiến giao tiếp quá khó!",
+   "subtitle": "Nam Đóng Cửa Phòng Ngủ Rồi Thử Nói Chuyện",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "bedroom",
+   "narration": "Mẹ ra hiệu bằng tay cho Nam mở cửa, nhưng cậu không hiểu vì không thể nghe thấy lời hướng dẫn. Chúng ta phải dùng tín hiệu thay lời nói!",
+   "subtitle": "Mẹ Ra Hiệu Bằng Tay Cho Nam Mở Cửa",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "bedroom",
+   "narration": "Linh vẽ mũi tên trên giấy, chỉ cho Nam vị trí tay nắm cửa để cậu có thể mở cửa an toàn. Nhìn tờ giấy này, Nam!",
+   "subtitle": "Linh Vẽ Mũi Tên Trên Giấy",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "bedroom",
+   "narration": "Nam mở cửa phòng ngủ, tiếng đồng hồ và tiếng bước chân lập tức trở lại khiến cả hai bất ngờ. Cuối cùng cũng nghe được tiếng rồi!",
+   "subtitle": "Nam Mở Cửa Phòng Ngủ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "street_day",
+   "narration": "Ông Tư cảnh báo mọi người không được đóng cửa tùy tiện, vì âm thanh quan trọng có thể bị giữ lại. Phải kiểm soát từng cánh cửa!",
+   "subtitle": "Ông Tư Cảnh Báo Mọi Người Không Được Đóng",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "supermarket",
+   "narration": "Nam đóng cửa khu vực nhỏ trong siêu thị, khiến tiếng nói của chính cậu biến mất ngay lập tức. Tớ lại quên mất luật rồi!",
+   "subtitle": "Nam Đóng Cửa Khu Vực Nhỏ Trong Siêu Thị",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "supermarket",
+   "narration": "Mẹ ra hiệu cho Nam mở cánh cửa khác gần đó, nhưng cậu lại định đóng thêm một cánh cửa. Dừng lại, đừng làm tình hình tệ hơn!",
+   "subtitle": "Mẹ Ra Hiệu Cho Nam Mở Cánh Cửa Khác Gần Đó",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "supermarket",
+   "narration": "Linh mở cánh cửa bên cạnh, âm thanh bị giữ lại bất ngờ phát ra cùng lúc khiến Nam lùi lại. Âm thanh dồn lại lớn quá!",
+   "subtitle": "Linh Mở Cánh Cửa Bên Cạnh",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "house_front",
+   "narration": "Khi trở về nhà, Mẹ đóng cửa phòng khách trong lúc Nam đang nói, khiến lời cảnh báo của cậu biến mất. Mẹ ơi, đừng đóng cửa lúc này!",
+   "subtitle": "Khi Trở Về Nhà",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Linh mở cửa bếp, toàn bộ âm thanh được giải phóng đúng lúc Nam phát hiện chiếc đồng hồ đang rung mạnh trên bàn. May quá, giờ chúng ta nghe thấy rồi!",
+   "subtitle": "Linh Mở Cửa Bếp",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "house_front",
+   "narration": "Ông Tư đề nghị cả nhà luôn kiểm tra cửa trước khi đóng, còn Mẹ nhắc mọi người sử dụng tín hiệu khi cần thiết. Đôi khi im lặng cũng nguy hiểm!",
+   "subtitle": "Ông Tư Đề Nghị Cả Nhà Luôn Kiểm Tra Cửa Tr",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Nam nhìn những cánh cửa trong nhà rồi hỏi khán giả nếu mọi âm thanh biến mất khi đóng cửa thì mọi người sẽ làm gì. Bạn sẽ chọn mở cửa nào để lấy lại âm thanh?",
+   "subtitle": "Nam Nhìn Những Cánh Cửa Trong Nhà Rồi Hỏi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

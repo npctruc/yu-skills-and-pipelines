@@ -1,0 +1,655 @@
+{
+ "id": "152",
+ "slug": "152_mua-bong-bong",
+ "title": "Mưa bong bóng",
+ "hook": "NAM NGÁP DÀI, NHÌN BẦU TRỜI XÁM XỊT",
+ "rule": "LUẬT: Mỗi khi ai đó cười thật lòng, bầu trời Roloc sẽ thả xuống những bong bóng đầy mà",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Nam ngáp dài, nhìn bầu trời xám xịt. Nam nói: Hôm nay trời chán quá. Cả góc phố xôn xao, người đi đường cũng dừng.",
+   "subtitle": "Nam Ngáp Dài, Nhìn Bầu Trời Xám Xịt",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Mỗi khi ai đó cười thật lòng, bầu trời Roloc sẽ thả xuống những bong bóng đầy mà"
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Linh đội chiếc lá lớn lên đầu Nam. Linh nói: Nhìn cậu giống cây nấm biết đi! Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Linh Đội Chiếc Lá Lớn Lên Đầu Nam",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Nam cười lớn, vài bong bóng rơi xuống quanh sân. Nam nói: Ơ, mưa bong bóng kìa! Tiếng cười vang lên, vì Roloc hôm nay.",
+   "subtitle": "Nam Cười Lớn, Vài Bong Bóng Rơi Xuống Quan",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Mẹ nhìn bong bóng bay qua cửa sổ. Mẹ nói: Sao trong bếp cũng có bong bóng? Cả nhà ngắm nhìn thật kỹ, sợ bỏ.",
+   "subtitle": "Mẹ Nhìn Bong Bóng Bay Qua Cửa Sổ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Linh chọc nhẹ một bong bóng hình ngôi sao. Linh nói: Chắc trời thích tiếng cười của tụi con! Ông Tư mỉm cười, hai đứa.",
+   "subtitle": "Linh Chọc Nhẹ Một Bong Bóng Hình Ngôi Sao",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "street_day",
+   "narration": "Ông Tư cười khi thấy Nam đuổi theo bong bóng. Ông Tư nói: Cẩn thận, bong bóng không thích bị bắt đâu. Mẹ khẽ nhắc.",
+   "subtitle": "Ông Tư Cười Khi Thấy Nam Đuổi Theo Bong Bó",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s07",
+   "env": "street_day",
+   "narration": "Bong bóng vỡ ngay khi Nam chạm vào. Nam nói: Ôi, nó biến mất rồi! Khoảnh khắc ấy khiến cả nhà gần nhau hơn bao.",
+   "subtitle": "Bong Bóng Vỡ Ngay Khi Nam Chạm Vào",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "street_day",
+   "narration": "Ông Tư chỉ lên bầu trời đầy bong bóng mới. Ông Tư nói: Cười thêm một lần nữa là có ngay thôi. Cả nhà nhìn.",
+   "subtitle": "Ông Tư Chỉ Lên Bầu Trời Đầy Bong Bóng Mới",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "market",
+   "narration": "Mẹ nhìn giỏ hàng nặng, thở dài. Mẹ nói: Hôm nay chợ đông quá. Ai cũng tò mò muốn xem chuyện lạ này sẽ đi.",
+   "subtitle": "Mẹ Nhìn Giỏ Hàng Nặng, Thở Dài",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "market",
+   "narration": "Linh làm mặt hề sau chiếc quạt giấy. Linh nói: Mẹ ơi, quạt này biết cười nè! Nam và Linh liếc nhau, vừa hồi hộp.",
+   "subtitle": "Linh Làm Mặt Hề Sau Chiếc Quạt Giấy",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "market",
+   "narration": "Mẹ cười, bong bóng xanh rơi xuống giỏ hàng. Mẹ nói: Thấy bong bóng là Mẹ hết mệt rồi. Cả góc phố xôn xao, người.",
+   "subtitle": "Mẹ Cười, Bong Bóng Xanh Rơi Xuống Giỏ Hàng",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "supermarket",
+   "narration": "Nam nhìn bong bóng mắc trên mái hiên. Nam nói: Bong bóng kia có hình chiếc bánh! Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Nam Nhìn Bong Bóng Mắc Trên Mái Hiên",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "supermarket",
+   "narration": "Linh nhảy lên, bong bóng vỡ thành tia sáng nhỏ. Linh nói: Giống pháo hoa mini quá! Tiếng cười vang lên, vì Roloc hôm nay.",
+   "subtitle": "Linh Nhảy Lên, Bong Bóng Vỡ Thành Tia Sáng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "bus_stop",
+   "narration": "Ông Tư ngồi chờ xe, tay xoa đầu gối. Ông Tư nói: Xe hôm nay đến chậm thật. Cả nhà ngắm nhìn thật kỹ, sợ.",
+   "subtitle": "Ông Tư Ngồi Chờ Xe, Tay Xoa Đầu Gối",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "bus_stop",
+   "narration": "Nam giả giọng loa thông báo. Nam nói: Chuyến xe bong bóng sắp khởi hành! Ông Tư mỉm cười, hai đứa trẻ mắt sáng rực.",
+   "subtitle": "Nam Giả Giọng Loa Thông Báo",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "bus_stop",
+   "narration": "Ông Tư cười, bong bóng vàng phủ quanh ghế chờ. Ông Tư nói: Vậy Ông phải lên xe ngay thôi! Mẹ khẽ nhắc cẩn thận.",
+   "subtitle": "Ông Tư Cười, Bong Bóng Vàng Phủ Quanh Ghế",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "forest",
+   "narration": "Linh chạy giữa cơn mưa bong bóng. Linh nói: Cả công viên sáng rực rồi! Khoảnh khắc ấy khiến cả nhà gần nhau hơn bao.",
+   "subtitle": "Linh Chạy Giữa Cơn Mưa Bong Bóng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s18",
+   "env": "forest",
+   "narration": "Mẹ nắm tay Nam và Linh, cùng xoay vòng. Mẹ nói: Niềm vui lan nhanh thật đấy. Cả nhà nhìn nhau đầy ngạc nhiên trước.",
+   "subtitle": "Mẹ Nắm Tay Nam Và Linh, Cùng Xoay Vòng",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s19",
+   "env": "forest",
+   "narration": "Ông Tư ngước nhìn bầu trời rực rỡ. Ông Tư nói: Một nụ cười thật lòng làm cả Roloc sáng lên. Ai cũng tò mò.",
+   "subtitle": "Ông Tư Ngước Nhìn Bầu Trời Rực Rỡ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s20",
+   "env": "forest",
+   "narration": "Nam giơ tay đón bong bóng, nhìn vào máy quay. Nam nói: Điều gì làm bạn cười nhất? Hãy comment cho mình biết nhé!",
+   "subtitle": "Nam Giơ Tay Đón Bong Bóng, Nhìn Vào Máy Qu",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  }
+ ]
+}

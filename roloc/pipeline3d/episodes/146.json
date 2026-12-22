@@ -1,0 +1,749 @@
+{
+ "id": "146",
+ "slug": "146_cai-hat-hoi-dich-chuyen",
+ "title": "Cái Hắt Hơi Dịch Chuyển",
+ "hook": "NAM VỪA HẮT HƠI MỘT CÁI THÌ LẬP TỨC XUẤT H",
+ "rule": "LUẬT: Hắt hơi sẽ dịch chuyển",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam vừa hắt hơi một cái thì lập tức xuất hiện ngay giữa phòng khách, còn Linh cười lớn vì anh trai biến mất khỏi ghế sofa.",
+   "subtitle": "Nam Vừa Hắt Hơi Một Cái Thì Lập Tức Xuất H",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Hắt hơi sẽ dịch chuyển"
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Mẹ đứng trước cửa nhà hắt hơi, bỗng biến mất rồi xuất hiện trên mái nhà, Ông Tư vội chạy ra sân nhìn lên gọi bà xuống.",
+   "subtitle": "Mẹ Đứng Trước Cửa Nhà Hắt Hơi, Bỗng Biến M",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư giải thích luật mới: hôm nay, mỗi lần hắt hơi, người hắt sẽ dịch chuyển ngẫu nhiên đến một nơi khác trong thành phố Roloc.",
+   "subtitle": "Ông Tư Giải Thích Luật Mới",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "hallway",
+   "narration": "Linh cố tình ngửi hạt tiêu trong hành lang rồi hắt hơi liên tục, biến mất rồi xuất hiện khắp nhà khiến Nam không kịp đuổi theo em gái.",
+   "subtitle": "Linh Cố Tình Ngửi Hạt Tiêu Trong Hành Lang",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "Mẹ vào phòng ngủ dọn giường, bụi bay lên khiến bà hắt hơi và xuất hiện ngay trong tủ quần áo, Linh cười phá lên khi mở cửa tủ.",
+   "subtitle": "Mẹ Vào Phòng Ngủ Dọn Giường, Bụi Bay Lên K",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Ông Tư bảo mọi người đeo khẩu trang và tránh xa bụi, phấn hoa, vì chỉ một cái hắt hơi cũng đủ đưa người ta đi xa.",
+   "subtitle": "Ông Tư Bảo Mọi Người Đeo Khẩu Trang Và Trá",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "classroom",
+   "narration": "Nam đến lớp học, phấn bảng bay vào mũi khiến cậu hắt hơi và xuất hiện ngay trên bục giảng, cả lớp cười ồ lên vì bất ngờ.",
+   "subtitle": "Nam Đến Lớp Học, Phấn Bảng Bay Vào Mũi Khi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "supermarket",
+   "narration": "Mẹ đi siêu thị, mùi nước hoa nồng nặc khiến bà hắt hơi rồi xuất hiện ngay giữa quầy cá, làm mọi người xung quanh giật mình hét lên.",
+   "subtitle": "Mẹ Đi Siêu Thị, Mùi Nước Hoa Nồng Nặc Khiế",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "market",
+   "narration": "Nam theo Mẹ ra chợ, mùi ớt cay xộc vào mũi khiến cậu hắt hơi và xuất hiện trên nóc sạp rau, Mẹ phải gọi người giúp đỡ.",
+   "subtitle": "Nam Theo Mẹ Ra Chợ, Mùi Ớt Cay Xộc Vào Mũi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "bus_stop",
+   "narration": "Linh đứng ở bến xe cố tình hắt hơi, biến mất rồi xuất hiện trên nóc xe buýt, Nam hoảng hốt chạy theo gọi em xuống ngay.",
+   "subtitle": "Linh Đứng Ở Bến Xe Cố Tình Hắt Hơi, Biến M",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "street_day",
+   "narration": "Ông Tư đi trên phố, một cơn gió mang phấn hoa tới khiến ông hắt hơi và xuất hiện ngay giữa ngã tư đông đúc xe cộ.",
+   "subtitle": "Ông Tư Đi Trên Phố, Một Cơn Gió Mang Phấn",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "clock_tower",
+   "narration": "Nam leo lên tháp đồng hồ, gió lạnh khiến cậu hắt hơi rồi xuất hiện dưới chân tháp, Linh đứng trên cao vẫy tay trêu anh trai.",
+   "subtitle": "Nam Leo Lên Tháp Đồng Hồ, Gió Lạnh Khiến C",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Linh chạy vào rừng, phấn hoa bay khắp nơi khiến cô bé hắt hơi liên tục, dịch chuyển khắp rừng khiến Nam không thể tìm thấy em.",
+   "subtitle": "Linh Chạy Vào Rừng, Phấn Hoa Bay Khắp Nơi",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true
+   }
+  },
+  {
+   "id": "s14",
+   "env": "living_room",
+   "narration": "Mẹ cấm Linh ngửi hạt tiêu nữa, nhưng Linh lén hắt hơi một cái rồi xuất hiện ngay trên bàn ăn, làm đổ hết bát cơm.",
+   "subtitle": "Mẹ Cấm Linh Ngửi Hạt Tiêu Nữa, Nhưng Linh",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "hallway",
+   "narration": "Ông Tư phát cho mọi người khăn tay tẩm nước để bịt mũi khi sắp hắt hơi, Nam làm theo và may mắn không bị dịch chuyển nữa.",
+   "subtitle": "Ông Tư Phát Cho Mọi Người Khăn Tay Tẩm Nướ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "bedroom",
+   "narration": "Linh tháo khẩu trang trong phòng ngủ, hắt hơi một cái rồi xuất hiện ngay trên giường của Nam, khiến anh trai giật mình ngã xuống sàn.",
+   "subtitle": "Linh Tháo Khẩu Trang Trong Phòng Ngủ, Hắt",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "street_day",
+   "narration": "Nam đứng giữa phố, phấn hoa bay dày đặc khiến cả ba mẹ con hắt hơi cùng lúc, dịch chuyển khắp thành phố không biết đâu là đâu.",
+   "subtitle": "Nam Đứng Giữa Phố, Phấn Hoa Bay Dày Đặc Kh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "clock_tower",
+   "narration": "Ông Tư leo lên tháp đồng hồ, rung chuông thật lớn tạo sóng âm thổi bay toàn bộ phấn hoa, giải thoát mọi người khỏi những cái hắt hơi dịch chuyển.",
+   "subtitle": "Ông Tư Leo Lên Tháp Đồng Hồ, Rung Chuông T",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Mẹ, Ông Tư, Nam và Linh ngồi trong phòng khách hắt hơi bình thường, không ai bị dịch chuyển nữa, mọi người cười nhẹ nhõm.",
+   "subtitle": "Mẹ, Ông Tư, Nam Và Linh Ngồi Trong Phòng K",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Linh hỏi khán giả: nếu hắt hơi một cái là dịch chuyển ngẫu nhiên, bạn sợ nhất sẽ xuất hiện ở đâu? Comment địa điểm đó nhé!",
+   "subtitle": "Linh Hỏi Khán Giả",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

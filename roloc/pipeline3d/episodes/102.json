@@ -1,0 +1,3050 @@
+{
+ "id": "102",
+ "slug": "102_loi-hua-100-giay",
+ "title": "Mỗi Lời Hứa Chỉ Sống 100 Giây",
+ "hook": "CÒN 3 GIÂY NỮA LÀ MẤT!",
+ "rule": "LUẬT: Lời hứa không giữ trong 100 giây sẽ biến mất",
+ "philosophy": "Hứa thì dễ và được khen ngay; giữ lời mới tốn thời gian thật, nên người ta thích hứa hơn làm",
+ "philosophyScore": 8.5,
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "market",
+   "narration": "Nam hét lên giữa chợ: “Ba giây nữa thôi!” Đồng hồ trên đầu cậu chỉ còn ba giây, còn Linh thì đang chạy tới với chiếc hộp trên tay.",
+   "subtitle": "Nam hét lên giữa chợ: Ba giây nữa thôi! Đồng hồ trên đầu cậu chỉ còn ba giây, còn Linh thì đang chạy tới với chiếc hộp trên tay.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "determined",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.7,
+       "endRy": -0.55
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "3 GIÂY",
+    "after": "HẾT GIỜ",
+    "effect": "count",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10200,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam hét lên giữa chợ: Ba giây nữa thôi! Đồng hồ trên đầu cậu chỉ còn ba giây, còn Linh thì đang chạy tới với chiếc hộp trên tay."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1020,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 3,
+    "from": 3,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Sáng ấy mẹ hứa để dành bát cháo cho bà cụ đầu ngõ, rồi lặng lẽ mang đi ngay, không chờ ai khen. Đồng hồ của mẹ chẳng bao giờ hiện số.",
+   "subtitle": "Sáng ấy mẹ hứa để dành bát cháo cho bà cụ đầu ngõ, rồi lặng lẽ mang đi ngay, không chờ ai khen.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "tender",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.65,
+       "endRy": -0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "BÁT CHÁO",
+    "after": "ĐÃ GIỮ LỜI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants",
+    "dust"
+   ],
+   "detailSeed": 10201,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Sáng ấy mẹ hứa để dành bát cháo cho bà cụ đầu ngõ, rồi lặng lẽ mang đi ngay, không chờ ai khen."
+    },
+    {
+     "at": 0.52,
+     "text": "Đồng hồ của mẹ chẳng bao giờ hiện số."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 100,
+    "from": 100,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s03",
+   "env": "market",
+   "narration": "Ông Tư giảng luật của thị trấn Mười Ba: mỗi lời hứa chỉ sống một trăm giây, không giữ kịp là nó tan như bong bóng. Ai hứa càng to, đồng hồ càng kêu càng nhanh.",
+   "subtitle": "Ông Tư giảng luật của thị trấn Mười Ba: mỗi lời hứa chỉ sống một trăm giây, không giữ kịp là nó tan như bong bóng.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "blank",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "confused",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": 0.7,
+     "z": -2.2,
+     "ry": -0.4,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "100 GIÂY",
+    "after": "TAN BIẾN",
+    "effect": "count",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10202,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư giảng luật của thị trấn Mười Ba: mỗi lời hứa chỉ sống một trăm giây, không giữ kịp là nó tan như bong bóng."
+    },
+    {
+     "at": 0.52,
+     "text": "Ai hứa càng to, đồng hồ càng kêu càng nhanh."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1022,
+    "crowdEdge": true
+   },
+   "ruleCard": "LUẬT: Lời hứa không giữ trong 100 giây sẽ biến mất",
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 100,
+    "from": 100,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s04",
+   "env": "classroom",
+   "narration": "Nam hứa cho cả lớp mượn vở, hứa giúp bạn trực nhật, hứa đá bóng sau giờ học. Ba đồng hồ cùng lúc đếm ngược trên đầu cậu.",
+   "subtitle": "Nam hứa cho cả lớp mượn vở, hứa giúp bạn trực nhật, hứa đá bóng sau giờ học.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "grin",
+     "action": "raise_hand",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "raise_hand",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "linh",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "worried",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": -0.2,
+     "z": -2.45,
+     "ry": -0.45,
+     "expr": "smile",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "student"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "3 LỜI HỨA",
+    "after": "ĐẾM NGƯỢC",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 10203,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam hứa cho cả lớp mượn vở, hứa giúp bạn trực nhật, hứa đá bóng sau giờ học."
+    },
+    {
+     "at": 0.52,
+     "text": "Ba đồng hồ cùng lúc đếm ngược trên đầu cậu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 5,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1023,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "turn",
+    "at": 0.3
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 72,
+    "from": 100,
+    "delta": -28,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s05",
+   "env": "street_day",
+   "narration": "Cậu chạy như bay trả vở cho bạn, đồng hồ dừng ở bảy mươi hai giây. Bạn cười cảm ơn, nhưng hai đồng hồ kia vẫn đang chạy.",
+   "subtitle": "Cậu chạy như bay trả vở cho bạn, đồng hồ dừng ở bảy mươi hai giây.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "determined",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.7,
+       "toZ": -1.55,
+       "endRy": 0.65
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "npc",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "farmer"
+    },
+    {
+     "who": "linh",
+     "x": 0.3,
+     "z": -2.1,
+     "ry": -0.35,
+     "expr": "worried",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "72 GIÂY",
+    "after": "CÒN 2 CÁI",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10204,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cậu chạy như bay trả vở cho bạn, đồng hồ dừng ở bảy mươi hai giây."
+    },
+    {
+     "at": 0.52,
+     "text": "Bạn cười cảm ơn, nhưng hai đồng hồ kia vẫn đang chạy."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1024,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 45,
+    "from": 72,
+    "delta": -27,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s06",
+   "env": "school_hall",
+   "narration": "Nam quét lớp thay bạn trực nhật, mồ hôi ướt áo, đồng hồ thứ hai dừng ở mười tám giây. Ngoài sân, trận bóng đã bắt đầu mà không có cậu.",
+   "subtitle": "Nam quét lớp thay bạn trực nhật, mồ hôi ướt áo, đồng hồ thứ hai dừng ở mười tám giây.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "sleepy",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -2.05,
+       "endRy": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "18 GIÂY",
+    "after": "LỠ TRẬN BÓNG",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 10205,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam quét lớp thay bạn trực nhật, mồ hôi ướt áo, đồng hồ thứ hai dừng ở mười tám giây."
+    },
+    {
+     "at": 0.52,
+     "text": "Ngoài sân, trận bóng đã bắt đầu mà không có cậu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1025,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 18,
+    "from": 45,
+    "delta": -27,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s07",
+   "env": "street_sunset",
+   "narration": "Chiều đó Nam hứa với Linh một điều rất nhỏ: mai sẽ đến sớm, mang theo chiếc hộp đựng thư của lớp. Linh nhìn cậu, không cười, chỉ gật đầu.",
+   "subtitle": "Chiều đó Nam hứa với Linh một điều rất nhỏ: mai sẽ đến sớm, mang theo chiếc hộp đựng thư của lớp.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "hesitant",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "box",
+    "label": "",
+    "before": "HỨA VỚI LINH",
+    "after": "100 GIÂY",
+    "effect": "open",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10206,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Chiều đó Nam hứa với Linh một điều rất nhỏ: mai sẽ đến sớm, mang theo chiếc hộp đựng thư của lớp."
+    },
+    {
+     "at": 0.52,
+     "text": "Linh nhìn cậu, không cười, chỉ gật đầu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1026,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 96,
+    "from": 96,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s08",
+   "env": "supermarket",
+   "narration": "Nhưng mẹ nhờ Nam mua thuốc, người bán hàng nhờ cậu xếp thùng, ai cũng nói chỉ một phút thôi. Đồng hồ của Linh tụt xuống sáu mươi giây.",
+   "subtitle": "Nhưng mẹ nhờ Nam mua thuốc, người bán hàng nhờ cậu xếp thùng, ai cũng nói chỉ một phút thôi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "worried",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.65,
+       "endRy": -0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "sad",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "npc",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "basket",
+    "label": "",
+    "before": "60 GIÂY",
+    "after": "AI CŨNG NHỜ",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "carts",
+    "priceTags",
+    "plants"
+   ],
+   "detailSeed": 10207,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nhưng mẹ nhờ Nam mua thuốc, người bán hàng nhờ cậu xếp thùng, ai cũng nói chỉ một phút thôi."
+    },
+    {
+     "at": 0.52,
+     "text": "Đồng hồ của Linh tụt xuống sáu mươi giây."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1027,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 60,
+    "from": 96,
+    "delta": -36,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s09",
+   "env": "market",
+   "narration": "Nam hứa thêm với ông bán hàng sẽ quay lại trả tiền thừa, rồi lại hứa với bác bảo vệ trông xe giúp. Mỗi lời hứa mới lại ăn mất giây của lời hứa cũ.",
+   "subtitle": "Nam hứa thêm với ông bán hàng sẽ quay lại trả tiền thừa, rồi lại hứa với bác bảo vệ trông xe giúp.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "hesitant",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "job": "student"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.7,
+     "z": -2.2,
+     "ry": -0.4,
+     "expr": "worried",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "wallet",
+    "label": "",
+    "before": "30 GIÂY",
+    "after": "HỨA CHỒNG HỨA",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10208,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam hứa thêm với ông bán hàng sẽ quay lại trả tiền thừa, rồi lại hứa với bác bảo vệ trông xe giúp."
+    },
+    {
+     "at": 0.52,
+     "text": "Mỗi lời hứa mới lại ăn mất giây của lời hứa cũ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1028,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 30,
+    "from": 60,
+    "delta": -30,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s10",
+   "env": "street_night",
+   "narration": "Đêm xuống, đồng hồ của Linh chỉ còn tám giây mà Nam vẫn kẹt giữa chợ. Cậu nhìn chiếc hộp trong tay, lần đầu tiên thấy sợ một lời hứa nhỏ.",
+   "subtitle": "Đêm xuống, đồng hồ của Linh chỉ còn tám giây mà Nam vẫn kẹt giữa chợ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "scared",
+     "action": "freeze",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "freeze",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "8 GIÂY",
+    "after": "SẮP TAN",
+    "effect": "count",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "lampGlow"
+   ],
+   "detailSeed": 10209,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Đêm xuống, đồng hồ của Linh chỉ còn tám giây mà Nam vẫn kẹt giữa chợ."
+    },
+    {
+     "at": 0.52,
+     "text": "Cậu nhìn chiếc hộp trong tay, lần đầu tiên thấy sợ một lời hứa nhỏ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 8,
+    "from": 30,
+    "delta": -22,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "Mẹ đặt tay lên vai Nam, nói mẹ chưa từng hứa điều gì to tát, chỉ làm xong điều đã nói. Rồi mẹ đưa cậu chiếc áo khoác, không hỏi thêm.",
+   "subtitle": "Mẹ đặt tay lên vai Nam, nói mẹ chưa từng hứa điều gì to tát, chỉ làm xong điều đã nói.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "tender",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "sad",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "jacket",
+    "label": "",
+    "before": "MẸ KHÔNG HỨA",
+    "after": "MẸ LÀM",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants",
+    "dust"
+   ],
+   "detailSeed": 10210,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ đặt tay lên vai Nam, nói mẹ chưa từng hứa điều gì to tát, chỉ làm xong điều đã nói."
+    },
+    {
+     "at": 0.52,
+     "text": "Rồi mẹ đưa cậu chiếc áo khoác, không hỏi thêm."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 100,
+    "from": 100,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s12",
+   "env": "street_day",
+   "narration": "Sáng hôm sau Nam lại hứa với cả lớp sẽ mang hộp thư đến đúng giờ, đồng hồ mới hiện một trăm giây. Linh đứng xa, ôm chiếc hộp, chờ cậu thật.",
+   "subtitle": "Sáng hôm sau Nam lại hứa với cả lớp sẽ mang hộp thư đến đúng giờ, đồng hồ mới hiện một trăm giây.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "determined",
+     "action": "raise_hand",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "raise_hand",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "linh",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": 0.2,
+     "z": -1.7,
+     "ry": -0.6,
+     "expr": "smile",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "guard"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "box",
+    "label": "",
+    "before": "100 GIÂY",
+    "after": "LINH ĐANG CHỜ",
+    "effect": "open",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10211,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Sáng hôm sau Nam lại hứa với cả lớp sẽ mang hộp thư đến đúng giờ, đồng hồ mới hiện một trăm giây."
+    },
+    {
+     "at": 0.52,
+     "text": "Linh đứng xa, ôm chiếc hộp, chờ cậu thật."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1031,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 55,
+    "from": 100,
+    "delta": -45,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s13",
+   "env": "market",
+   "narration": "Giữa đường, một em bé khóc vì lạc mẹ, níu áo Nam không buông. Đồng hồ tụt còn hai mươi giây, còn Linh thì vẫn đang chờ ở cổng chợ.",
+   "subtitle": "Giữa đường, một em bé khóc vì lạc mẹ, níu áo Nam không buông.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "hesitant",
+     "action": "kneel_look",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "kneel_look",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "emBe",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cry",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "scale": 0.62
+    },
+    {
+     "who": "linh",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "worried",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "bell",
+    "label": "",
+    "before": "20 GIÂY",
+    "after": "EM BÉ LẠC",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10212,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Giữa đường, một em bé khóc vì lạc mẹ, níu áo Nam không buông."
+    },
+    {
+     "at": 0.52,
+     "text": "Đồng hồ tụt còn hai mươi giây, còn Linh thì vẫn đang chờ ở cổng chợ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1032,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 20,
+    "from": 55,
+    "delta": -35,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s14",
+   "env": "market",
+   "narration": "Nam nhìn đồng hồ sáu giây, nhìn em bé, rồi nhìn về phía Linh. Ba giây cuối cùng, cậu hét lên như cảnh đầu tiên bạn đã thấy.",
+   "subtitle": "Nam nhìn đồng hồ sáu giây, nhìn em bé, rồi nhìn về phía Linh.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "determined",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.45,
+       "toZ": -1.25,
+       "endRy": 0.6
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "emBe",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "6 GIÂY",
+    "after": "3 GIÂY",
+    "effect": "count",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10213,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam nhìn đồng hồ sáu giây, nhìn em bé, rồi nhìn về phía Linh."
+    },
+    {
+     "at": 0.52,
+     "text": "Ba giây cuối cùng, cậu hét lên như cảnh đầu tiên bạn đã thấy."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1033,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 6,
+    "from": 20,
+    "delta": -14,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s15",
+   "env": "street_day",
+   "narration": "Ông Tư đi ngang, nói ông từng hứa với vợ sẽ về ăn cơm đúng giờ, suốt bốn mươi năm chưa lỡ một lần. Đồng hồ của ông không hiện số, vì ông chưa từng hứa cho ai nghe.",
+   "subtitle": "Ông Tư đi ngang, nói ông từng hứa với vợ sẽ về ăn cơm đúng giờ, suốt bốn mươi năm chưa lỡ một lần.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "bittersweet",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "40 NĂM",
+    "after": "KHÔNG ĐỒNG HỒ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10214,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư đi ngang, nói ông từng hứa với vợ sẽ về ăn cơm đúng giờ, suốt bốn mươi năm chưa lỡ một lần."
+    },
+    {
+     "at": 0.52,
+     "text": "Đồng hồ của ông không hiện số, vì ông chưa từng hứa cho ai nghe."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1034,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 100,
+    "from": 100,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s16",
+   "env": "market",
+   "narration": "Cổng chợ sắp đóng, Linh giơ chiếc hộp lên, chỉ cần Nam chạy tới là kịp. Nhưng em bé vẫn níu chặt áo cậu, khóc không thành tiếng.",
+   "subtitle": "Cổng chợ sắp đóng, Linh giơ chiếc hộp lên, chỉ cần Nam chạy tới là kịp.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "worried",
+     "action": "raise_hand",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "raise_hand",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "hesitant",
+     "action": "back_away",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "back_away",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "emBe",
+     "x": -0.2,
+     "z": -2.45,
+     "ry": -0.45,
+     "expr": "cry",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "hug",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "40 GIÂY",
+    "after": "CỔNG SẮP ĐÓNG",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10215,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cổng chợ sắp đóng, Linh giơ chiếc hộp lên, chỉ cần Nam chạy tới là kịp."
+    },
+    {
+     "at": 0.52,
+     "text": "Nhưng em bé vẫn níu chặt áo cậu, khóc không thành tiếng."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1035,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "turn",
+    "at": 0.3
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 40,
+    "from": 100,
+    "delta": -60,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s17",
+   "env": "street_day",
+   "narration": "Nam quỳ xuống, bế em bé lên, chạy ngược về phía mẹ của em, mặc đồng hồ của Linh đếm về mười hai giây. Cậu không hét nữa, chỉ chạy.",
+   "subtitle": "Nam quỳ xuống, bế em bé lên, chạy ngược về phía mẹ của em, mặc đồng hồ của Linh đếm về mười hai giây.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "determined",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.7,
+       "toZ": -1.55,
+       "endRy": 0.65
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "emBe",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "cry",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "hug",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "scale": 0.62
+    },
+    {
+     "who": "linh",
+     "x": 0.3,
+     "z": -2.1,
+     "ry": -0.35,
+     "expr": "shock",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "recoil",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "footstep",
+    "label": "",
+    "before": "12 GIÂY",
+    "after": "CHẠY NGƯỢC",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10216,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam quỳ xuống, bế em bé lên, chạy ngược về phía mẹ của em, mặc đồng hồ của Linh đếm về mười hai giây."
+    },
+    {
+     "at": 0.52,
+     "text": "Cậu không hét nữa, chỉ chạy."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1036,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 12,
+    "from": 40,
+    "delta": -28,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Mẹ em bé ôm con khóc, đồng hồ trên đầu Nam tan thành bong bóng, lời hứa với Linh chính thức biến mất. Linh đứng ở cổng chợ, chiếc hộp vẫn chưa được trao.",
+   "subtitle": "Mẹ em bé ôm con khóc, đồng hồ trên đầu Nam tan thành bong bóng, lời hứa với Linh chính thức biến mất.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "npc",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "cry",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "hug",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "job": "teacher"
+    },
+    {
+     "who": "linh",
+     "x": 0.2,
+     "z": -1.7,
+     "ry": -0.6,
+     "expr": "sad",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "0 GIÂY",
+    "after": "LỜI HỨA TAN",
+    "effect": "vanish",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 10217,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ em bé ôm con khóc, đồng hồ trên đầu Nam tan thành bong bóng, lời hứa với Linh chính thức biến mất."
+    },
+    {
+     "at": 0.52,
+     "text": "Linh đứng ở cổng chợ, chiếc hộp vẫn chưa được trao."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 0,
+    "from": 12,
+    "delta": -12,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s19",
+   "env": "street_sunset",
+   "narration": "Chiều hôm sau Nam đến sớm hơn mọi người, lặng lẽ đặt chiếc hộp trước mặt Linh, không hứa thêm câu nào. Linh mở hộp, bên trong là thư của cả lớp, còn nguyên.",
+   "subtitle": "Chiều hôm sau Nam đến sớm hơn mọi người, lặng lẽ đặt chiếc hộp trước mặt Linh, không hứa thêm câu nào.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "hesitant",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "bittersweet",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "box",
+    "label": "",
+    "before": "KHÔNG HỨA",
+    "after": "ĐÃ ĐẾN SỚM",
+    "effect": "open",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10218,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Chiều hôm sau Nam đến sớm hơn mọi người, lặng lẽ đặt chiếc hộp trước mặt Linh, không hứa thêm câu nào."
+    },
+    {
+     "at": 0.52,
+     "text": "Linh mở hộp, bên trong là thư của cả lớp, còn nguyên."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1038,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 100,
+    "from": 100,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s20",
+   "env": "market",
+   "narration": "Nam hỏi bạn: nếu lời hứa của bạn chỉ sống một trăm giây, bạn sẽ hứa ít đi, hay chạy nhanh hơn? Comment nhé.",
+   "subtitle": "Nam hỏi bạn: nếu lời hứa của bạn chỉ sống một trăm giây, bạn sẽ hứa ít đi, hay chạy nhanh hơn? Comment nhé.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "HỨA ÍT ĐI?",
+    "after": "COMMENT!",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10219,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam hỏi bạn: nếu lời hứa của bạn chỉ sống một trăm giây, bạn sẽ hứa ít đi, hay chạy nhanh hơn? Comment nhé."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1039,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "⏳ GIÂY CÒN LẠI",
+    "max": 100,
+    "total": 100,
+    "from": 100,
+    "delta": 0,
+    "at": 0.52
+   }
+  }
+ ]
+}

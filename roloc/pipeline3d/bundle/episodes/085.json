@@ -1,0 +1,2149 @@
+{
+ "id": "085",
+ "slug": "085_chiec-ghe-khong-cho-ai-ngoi-mot-minh",
+ "title": "Chiếc Ghế Không Cho Ai Ngồi Một Mình",
+ "hook": "NAM VỪA ĐẶT MÔNG XUỐNG GHẾ, CHIẾC GHẾ TRƯỢ",
+ "rule": "LUẬT: Bất kỳ chiếc ghế nào cũng sẽ trượt đi nếu chỉ có một người định ngồi. Muốn ngồi ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam vừa đặt mông xuống ghế, chiếc ghế trượt sang bên khiến cậu ngồi bệt xuống sàn. Linh cười lớn. Họ quyết không bỏ nhau lại.",
+   "subtitle": "Nam vừa đặt mông xuống ghế, chiếc ghế trượt sang bên khiến",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "laugh",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "laugh",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 8500,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam vừa đặt mông xuống ghế, chiếc ghế trượt sang bên khiến"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Mẹ tưởng Nam đùa, nhưng ghế của Mẹ cũng trượt đi khi bà định ngồi một mình. Bóng người kéo dài trên nền.",
+   "subtitle": "Mẹ tưởng Nam đùa, nhưng ghế của Mẹ cũng trượt đi khi bà đị",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 8501,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ tưởng Nam đùa, nhưng ghế của Mẹ cũng trượt đi khi bà đị"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư đọc luật trên mặt bàn: “Ghế không cho ai ngồi một mình. Muốn ngồi, phải có người đi cùng hoặc giữ ghế.” Linh: “Ghế cũng sợ cô đơn à?”",
+   "subtitle": "Ghế cũng sợ cô đơn à?",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "LUẬT MỚI!",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 8502,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ghế cũng sợ cô đơn à?"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Nam và Linh cùng ngồi lên ghế dài. Ghế đứng yên. Hai anh em nhìn nhau cười. Câu chuyện chưa dừng ở đó.",
+   "subtitle": "Nam và Linh cùng ngồi lên ghế dài.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "sit",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 8503,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam và Linh cùng ngồi lên ghế dài."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "Linh muốn ngồi bàn học một mình, ghế cứ trượt. Mẹ đứng sau giữ ghế bằng hai tay để Linh làm bài. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Linh muốn ngồi bàn học một mình, ghế cứ trượt.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "talk",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "lampGlow"
+   ],
+   "detailSeed": 8504,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh muốn ngồi bàn học một mình, ghế cứ trượt."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Nam định ngồi buộc giày, ghế nhỏ chạy vòng quanh. Ông Tư giữ ghế, Nam mới buộc xong. Tiếng chuông xa vang lên lạnh lẽo.",
+   "subtitle": "Nam định ngồi buộc giày, ghế nhỏ chạy vòng quanh.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "plants",
+    "windowLight"
+   ],
+   "detailSeed": 8505,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam định ngồi buộc giày, ghế nhỏ chạy vòng quanh."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s07",
+   "env": "street_day",
+   "narration": "Trên phố, ghế đá tự trượt khi có người ngồi một mình. Mọi người phải ngồi theo cặp. Cả nhà nhìn nhau, lặng đi.",
+   "subtitle": "Trên phố, ghế đá tự trượt khi có người ngồi một mình.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "shockjump",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 1
+   },
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 8506,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Trên phố, ghế đá tự trượt khi có người ngồi một mình."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "classroom",
+   "narration": "Trong lớp, ghế của Nam trượt ra xa bàn. Linh kéo ghế của mình lại gần, hai ghế đứng yên cạnh nhau. Gió lạ thổi qua thị trấn.",
+   "subtitle": "Trong lớp, ghế của Nam trượt ra xa bàn.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books"
+   ],
+   "detailSeed": 8507,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Trong lớp, ghế của Nam trượt ra xa bàn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s09",
+   "env": "classroom",
+   "narration": "Mẹ gọi điện nhắc Nam đừng trêu bạn. Nam nhìn chiếc ghế trống bên cạnh và mời bạn ngồi cùng. Đồng hồ vẫn chạy từng giây.",
+   "subtitle": "Mẹ gọi điện nhắc Nam đừng trêu bạn.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "run",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books"
+   ],
+   "detailSeed": 8508,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ gọi điện nhắc Nam đừng trêu bạn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s10",
+   "env": "hallway",
+   "narration": "Ông Tư buộc các ghế hành lang thành từng cặp bằng dây ruy băng. Linh giúp ông thắt nơ. Không ai dám nói trước.",
+   "subtitle": "Ông Tư buộc các ghế hành lang thành từng cặp bằng dây ruy ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 8509,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư buộc các ghế hành lang thành từng cặp bằng dây ruy "
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s11",
+   "env": "supermarket",
+   "narration": "Ở siêu thị, ghế chờ trượt khắp nơi. Mẹ và Nam cùng ngồi xuống một ghế dài mới yên. Họ quyết không bỏ nhau lại.",
+   "subtitle": "Ở siêu thị, ghế chờ trượt khắp nơi.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "sit",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "carts",
+    "priceTags"
+   ],
+   "detailSeed": 8510,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở siêu thị, ghế chờ trượt khắp nơi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "supermarket",
+   "narration": "Linh giận vì Nam giành chỗ. Ghế bắt đầu rung. Hai anh em phải ngồi sát lại, ghế mới dừng. Bóng người kéo dài trên nền.",
+   "subtitle": "Linh giận vì Nam giành chỗ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "carts",
+    "priceTags"
+   ],
+   "detailSeed": 8511,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh giận vì Nam giành chỗ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "market",
+   "narration": "Ở chợ, Mẹ ngồi cùng một bà cụ trên ghế dài. Bà cụ tặng Mẹ bó rau thơm. Nỗi sợ không gọi thành tên.",
+   "subtitle": "Ở chợ, Mẹ ngồi cùng một bà cụ trên ghế dài.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "love",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 1
+   },
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 8512,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở chợ, Mẹ ngồi cùng một bà cụ trên ghế dài."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "bus_stop",
+   "narration": "Ở bến xe, mọi người ngồi theo cặp. Linh thấy một bạn nhỏ ngồi một mình, ghế đang trượt về phía đường. Câu chuyện chưa dừng ở đó.",
+   "subtitle": "Ở bến xe, mọi người ngồi theo cặp.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "talk",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "busExtras",
+    "streetExtras"
+   ],
+   "detailSeed": 8513,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở bến xe, mọi người ngồi theo cặp."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "bus_stop",
+   "narration": "Linh chạy tới ngồi cạnh bạn nhỏ. Ghế dừng lại. Nam giơ ngón tay cái. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Linh chạy tới ngồi cạnh bạn nhỏ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "busExtras",
+    "streetExtras"
+   ],
+   "detailSeed": 8514,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh chạy tới ngồi cạnh bạn nhỏ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "clock_tower",
+   "narration": "Dưới tháp đồng hồ, Ông Tư ngồi một mình trên ghế đá, ghế trượt dần. Mẹ tới ngồi cạnh ông. Tiếng chuông xa vang lên lạnh lẽo.",
+   "subtitle": "Dưới tháp đồng hồ, Ông Tư ngồi một mình trên ghế đá, ghế t",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00",
+    "crowd": 1
+   },
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "towerExtras",
+    "dust"
+   ],
+   "detailSeed": 8515,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Dưới tháp đồng hồ, Ông Tư ngồi một mình trên ghế đá, ghế t"
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Về nhà, Nam giận Linh và muốn ngồi một mình trong góc. Ghế trượt mạnh, suýt làm Nam ngã vào tủ. Cả nhà nhìn nhau, lặng đi.",
+   "subtitle": "Về nhà, Nam giận Linh và muốn ngồi một mình trong góc.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "me",
+     "x": 0.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 8516,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Về nhà, Nam giận Linh và muốn ngồi một mình trong góc."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Linh chạy tới giữ ghế và nói: “Em xin lỗi.” Nam ôm Linh, hai anh em cùng ngồi xuống. Gió lạ thổi qua thị trấn.",
+   "subtitle": "Em xin lỗi.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "love",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "me",
+     "x": 0.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 8517,
+   "subtitles": [
+    {
+     "at": 0.25,
+     "text": "Em xin lỗi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Cả nhà ngồi chen trên ghế dài. Ông Tư cười: “Ghế chật nhưng lòng không chật.” Đồng hồ vẫn chạy từng giây.",
+   "subtitle": "Ông Tư: Ghế chật nhưng lòng không chật.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "linh",
+     "x": 0.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "me",
+     "x": 0.2,
+     "z": -2.45,
+     "ry": 0.0,
+     "expr": "love",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 8518,
+   "subtitles": [
+    {
+     "at": 0.25,
+     "text": "Ông Tư: Ghế chật nhưng lòng không chật."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Linh hỏi khán giả: “Bạn thích ngồi một mình hay ngồi cùng người thân? Comment cho Linh biết nhé!” Không ai dám nói trước.",
+   "subtitle": "Linh hỏi khán giả: “Bạn thích ngồi một mình hay ngồi cùng ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI CÙNG!",
+    "effect": "shake",
+    "x": 0.95,
+    "z": -2.15,
+    "scale": 0.82
+   },
+   "eventFocus": [
+    0.95,
+    1.4,
+    -2.15
+   ],
+   "handheld": false,
+   "detail": [
+    "plants",
+    "windowLight"
+   ],
+   "detailSeed": 8519,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh hỏi khán giả: “Bạn thích ngồi một mình hay ngồi cùng "
+    }
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  }
+ ],
+ "philosophy": "Không ai thật sự muốn ngồi một mình; cô đơn cần một người giữ ghế",
+ "philosophyScore": 8.0
+}

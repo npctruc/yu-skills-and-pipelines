@@ -1,0 +1,616 @@
+{
+ "id": "160",
+ "slug": "160_mui-huong-ke-chuyen",
+ "title": "Mùi hương kể chuyện",
+ "hook": "NAM NGỬI MÙI BÁNH MỚI NƯỚNG, HÌNH ẢNH BUỔI",
+ "rule": "LUẬT: Mọi mùi hương ở Roloc đều kể lại một kỷ niệm ngắn cho người ngửi thấy.",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam ngửi mùi bánh mới nướng, hình ảnh buổi sinh nhật hiện lên. Nam nói: Mùi bánh làm con nhớ sinh nhật năm ngoái!",
+   "subtitle": "Nam Ngửi Mùi Bánh Mới Nướng, Hình Ảnh Buổi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Mọi mùi hương ở Roloc đều kể lại một kỷ niệm ngắn cho người ngửi thấy."
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Linh ngửi mùi cam, nhớ buổi đi chợ cùng Mẹ. Linh nói: Mùi cam kể chuyện đi chợ nè! Nam và Linh liếc nhau, vừa.",
+   "subtitle": "Linh Ngửi Mùi Cam, Nhớ Buổi Đi Chợ Cùng Mẹ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Mẹ ngửi mùi trà, mỉm cười nhớ buổi chiều yên bình. Mẹ nói: Mùi trà làm Mẹ nhớ những ngày thảnh thơi. Cả góc phố.",
+   "subtitle": "Mẹ Ngửi Mùi Trà, Mỉm Cười Nhớ Buổi Chiều Y",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Ông Tư ngửi mùi sách cũ, nhớ thời còn trẻ. Ông Tư nói: Mùi sách kể chuyện ngày xưa của Ông. Ở Mười Ba, không.",
+   "subtitle": "Ông Tư Ngửi Mùi Sách Cũ, Nhớ Thời Còn Trẻ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Nam ngồi cạnh Ông Tư, chăm chú lắng nghe. Nam nói: Ông kể cho con nghe với ạ! Tiếng cười vang lên, vì Roloc hôm.",
+   "subtitle": "Nam Ngồi Cạnh Ông Tư, Chăm Chú Lắng Nghe",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Linh ngửi mùi hoa nhài, nhớ buổi tối ngắm sao. Linh nói: Hoa nhài kể chuyện bầu trời đêm! Cả nhà ngắm nhìn thật kỹ.",
+   "subtitle": "Linh Ngửi Mùi Hoa Nhài, Nhớ Buổi Tối Ngắm",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "house_front",
+   "narration": "Mẹ ngửi mùi đất sau mưa, nhớ vườn rau nhỏ. Mẹ nói: Mùi đất làm Mẹ nhớ những ngày chăm vườn. Ông Tư mỉm cười.",
+   "subtitle": "Mẹ Ngửi Mùi Đất Sau Mưa, Nhớ Vườn Rau Nhỏ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "house_front",
+   "narration": "Ông Tư ngửi mùi gió mát, nhớ chuyến đi xa. Ông Tư nói: Gió cũng biết kể chuyện đấy các cháu. Mẹ khẽ nhắc cẩn.",
+   "subtitle": "Ông Tư Ngửi Mùi Gió Mát, Nhớ Chuyến Đi Xa",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "street_day",
+   "narration": "Nam ngửi mùi bắp nướng, nhớ hội chợ năm trước. Nam nói: Mùi bắp kể chuyện hội chợ vui ghê! Khoảnh khắc ấy khiến cả.",
+   "subtitle": "Nam Ngửi Mùi Bắp Nướng, Nhớ Hội Chợ Năm Tr",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "street_day",
+   "narration": "Linh ngửi mùi kẹo ngọt, nhớ ngày được thưởng. Linh nói: Mùi kẹo làm mình nhớ hôm được điểm tốt! Cả nhà nhìn nhau đầy.",
+   "subtitle": "Linh Ngửi Mùi Kẹo Ngọt, Nhớ Ngày Được Thưở",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "market",
+   "narration": "Mẹ ngửi mùi rau thơm, nhớ bữa cơm gia đình. Mẹ nói: Mùi rau thơm gợi nhớ bữa cơm sum họp. Ai cũng tò mò.",
+   "subtitle": "Mẹ Ngửi Mùi Rau Thơm, Nhớ Bữa Cơm Gia Đình",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "market",
+   "narration": "Ông Tư ngửi mùi cà phê, nhớ bạn cũ. Ông Tư nói: Mùi cà phê làm Ông nhớ người bạn năm xưa. Nam và Linh.",
+   "subtitle": "Ông Tư Ngửi Mùi Cà Phê, Nhớ Bạn Cũ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "supermarket",
+   "narration": "Nam ngửi mùi bút chì mới, nhớ ngày đầu đi học. Nam nói: Mùi bút chì kể chuyện ngày khai giảng! Cả góc phố xôn.",
+   "subtitle": "Nam Ngửi Mùi Bút Chì Mới, Nhớ Ngày Đầu Đi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "supermarket",
+   "narration": "Linh ngửi mùi giấy mới, nhớ cuốn truyện yêu thích. Linh nói: Mùi giấy làm mình nhớ câu chuyện cổ tích. Ở Mười Ba, không.",
+   "subtitle": "Linh Ngửi Mùi Giấy Mới, Nhớ Cuốn Truyện Yê",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "bus_stop",
+   "narration": "Mẹ ngửi mùi nắng, nhớ chuyến về quê. Mẹ nói: Mùi nắng kể chuyện chuyến đi xa của cả nhà. Tiếng cười vang lên, vì.",
+   "subtitle": "Mẹ Ngửi Mùi Nắng, Nhớ Chuyến Về Quê",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "bus_stop",
+   "narration": "Ông Tư nhìn hai cháu, giọng dịu dàng. Ông Tư nói: Kỷ niệm đẹp luôn ở quanh ta, chỉ cần ta để ý.",
+   "subtitle": "Ông Tư Nhìn Hai Cháu, Giọng Dịu Dàng",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "forest",
+   "narration": "Linh ngửi mùi cỏ xanh, nhớ buổi dã ngoại. Linh nói: Mùi cỏ kể chuyện picnic vui nhất! Ông Tư mỉm cười, hai đứa trẻ.",
+   "subtitle": "Linh Ngửi Mùi Cỏ Xanh, Nhớ Buổi Dã Ngoại",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s18",
+   "env": "forest",
+   "narration": "Nam nằm trên cỏ, ngắm bầu trời. Nam nói: Hôm nay mình tạo thêm kỷ niệm mới nhé. Mẹ khẽ nhắc cẩn thận, nhưng cũng.",
+   "subtitle": "Nam Nằm Trên Cỏ, Ngắm Bầu Trời",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Cả nhà quây quần, mỗi người kể một kỷ niệm từ mùi hương. Mẹ nói: Nhà mình có thật nhiều câu chuyện đẹp.",
+   "subtitle": "Cả Nhà Quây Quần, Mỗi Người Kể Một Kỷ Niệm",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Nam nhìn vào máy quay, giơ tay hỏi khán giả. Nam nói: Mùi hương nào làm bạn nhớ kỷ niệm đẹp nhất? Hãy comment nhé!",
+   "subtitle": "Nam Nhìn Vào Máy Quay, Giơ Tay Hỏi Khán Gi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

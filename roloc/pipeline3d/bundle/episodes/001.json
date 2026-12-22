@@ -1,0 +1,451 @@
+{
+ "id": "001",
+ "slug": "001_ba-tieng-go-luc-3-gio-sang",
+ "title": "BA TIẾNG GÕ LÚC 3 GIỜ SÁNG",
+ "hook": "ĐỪNG TRẢ LỜI NẾU CÓ AI GÕ CỬA LÚC 3 GIỜ SÁNG!",
+ "rule": "Ba tiếng gõ lúc 3 giờ sáng — tuyệt đối không trả lời",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "street_night",
+   "narration": "Ở thị trấn Mười Ba này nè, nếu nửa đêm nghe ba tiếng gõ cửa thì tuyệt đối đừng trả lời nha!",
+   "subtitle": "Ở thị trấn Mười Ba, nghe ba tiếng gõ cửa lúc 3 giờ sáng thì tuyệt đối đừng trả lời!",
+   "ruleCard": "LUẬT SỐ 1: BA TIẾNG GÕ LÚC 3 GIỜ SÁNG — KHÔNG TRẢ LỜI",
+   "chars": [
+    {
+     "who": "nam",
+     "x": 0,
+     "z": -0.7,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.5,
+     9.8
+    ],
+    "to": [
+     0,
+     2.3,
+     7.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -1.6
+    ]
+   },
+   "sfx": [
+    {
+     "name": "knock",
+     "at_frac": 0.8
+    },
+    {
+     "name": "knock",
+     "at_frac": 0.88
+    },
+    {
+     "name": "knock",
+     "at_frac": 0.96
+    }
+   ],
+   "pad": 0.9
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Nam không tin đâu. Cậu bảo luật đó chỉ để dọa trẻ con thôi. Tối nay, cậu ở nhà một mình.",
+   "subtitle": "Nam không tin, cậu bảo luật đó chỉ để dọa trẻ con. Tối nay cậu ở nhà một mình.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.2,
+     "z": -2.2,
+     "expr": "smile",
+     "action": "phone",
+     "phone": true
+    }
+   ],
+   "camera": {
+    "from": [
+     0.4,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0.1,
+     2.3,
+     5.4
+    ],
+    "look": [
+     -0.8,
+     1.7,
+     -2.6
+    ]
+   },
+   "sfx": [],
+   "pad": 0.45
+  },
+  {
+   "id": "s03",
+   "env": "door_interior",
+   "narration": "Đúng ba giờ sáng. Cộc, cộc, cộc! Ngoài cửa, giọng mẹ cậu thì thầm: Nam ơi, mở cửa đi.",
+   "subtitle": "Đúng 3 giờ sáng. Cộc, cộc, cộc! Ngoài cửa, giọng mẹ thì thầm: \"Nam ơi, mở cửa đi.\"",
+   "chars": [
+    {
+     "who": "nam",
+     "x": 1.35,
+     "z": -2.4,
+     "ry": -0.5,
+     "expr": "scared",
+     "action": "tremble",
+     "at": 0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0.3,
+     2.4,
+     6.4
+    ],
+    "to": [
+     0.3,
+     2.15,
+     5.0
+    ],
+    "look": [
+     0.5,
+     1.8,
+     -4.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "knock",
+     "at_frac": 0.18
+    },
+    {
+     "name": "knock",
+     "at_frac": 0.29
+    },
+    {
+     "name": "knock",
+     "at_frac": 0.4
+    },
+    {
+     "name": "whisper",
+     "at_frac": 0.75
+    }
+   ],
+   "pad": 0.7
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "props": {
+    "lights": false,
+    "tv": false
+   },
+   "narration": "Nhưng mà mẹ đang đi công tác cơ mà! Nam lùi lại, tắt đèn, kéo rèm, nín thở.",
+   "subtitle": "Nhưng mẹ đang đi công tác cơ mà! Nam lùi lại, tắt đèn, kéo rèm, nín thở.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": 0.6,
+     "z": -3.2,
+     "expr": "scared",
+     "action": "back_away",
+     "dist": 1.7,
+     "at": 0.15,
+     "span": 0.6
+    }
+   ],
+   "camera": {
+    "from": [
+     -1.4,
+     2.5,
+     6.6
+    ],
+    "to": [
+     0.6,
+     2.3,
+     5.6
+    ],
+    "look": [
+     0.6,
+     1.7,
+     -3
+    ]
+   },
+   "sfx": [
+    {
+     "name": "click",
+     "at_frac": 0.55
+    },
+    {
+     "name": "whoosh",
+     "at_frac": 0.72
+    }
+   ],
+   "pad": 0.5
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "props": {
+    "lights": false,
+    "tv": false
+   },
+   "narration": "Điện thoại sáng lên. Tin nhắn từ mẹ: Mẹ đang ở khách sạn. Đừng mở cửa!",
+   "subtitle": "Điện thoại sáng lên. Mẹ nhắn: \"Mẹ đang ở khách sạn. Đừng mở cửa!\"",
+   "chars": [
+    {
+     "who": "nam",
+     "x": 0,
+     "z": -2.0,
+     "expr": "scared",
+     "action": "phone",
+     "phone": true
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.3,
+     6.0
+    ],
+    "to": [
+     0,
+     2.1,
+     4.2
+    ],
+    "look": [
+     0,
+     1.75,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.06
+    },
+    {
+     "name": "ding",
+     "at_frac": 0.45
+    }
+   ],
+   "pad": 0.6
+  },
+  {
+   "id": "s06",
+   "env": "hallway",
+   "props": {
+    "knobTurn": true,
+    "knobAt": 0.5,
+    "sign1": "PHÒNG NAM",
+    "doorSide": "left"
+   },
+   "narration": "Nam thở phào nhẹ nhõm. Nhưng rồi, từ phía phòng ngủ, tay nắm cửa bắt đầu xoay.",
+   "subtitle": "Nam thở phào. Nhưng rồi, từ phòng ngủ, tay nắm cửa bắt đầu xoay...",
+   "chars": [
+    {
+     "who": "nam",
+     "x": 1.1,
+     "z": -1.8,
+     "ry": -0.7,
+     "expr": "scared",
+     "action": "tremble",
+     "at": 0.55
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.5,
+     7.0
+    ],
+    "to": [
+     -0.7,
+     2.25,
+     5.2
+    ],
+    "look": [
+     -1.4,
+     1.7,
+     -5.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "creak",
+     "at_frac": 0.55
+    },
+    {
+     "name": "heartbeat",
+     "at_frac": 0.82
+    }
+   ],
+   "pad": 0.7
+  },
+  {
+   "id": "s07",
+   "env": "bathroom",
+   "narration": "Nam nhìn vào gương. Cửa vẫn đóng kín. Nhưng trong gương, phía sau cậu có một người đang đứng.",
+   "subtitle": "Nam nhìn vào gương. Cửa vẫn đóng. Nhưng trong gương, sau lưng cậu có một người đang đứng.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.9,
+     "z": -2.6,
+     "ry": 2.6,
+     "expr": "scared",
+     "action": "freeze",
+     "at": 0.55
+    },
+    {
+     "who": "banSao",
+     "x": 1.15,
+     "z": -3.9,
+     "expr": "blank",
+     "action": "appear",
+     "at": 0.58
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.5,
+     6.4
+    ],
+    "to": [
+     0.2,
+     2.3,
+     5.0
+    ],
+    "look": [
+     0,
+     2.0,
+     -4.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.62
+    }
+   ],
+   "pad": 0.6
+  },
+  {
+   "id": "s08",
+   "env": "door_interior",
+   "props": {
+    "lights": false
+   },
+   "shake": 0.02,
+   "shakeAt": 0.72,
+   "narration": "Người đó ngẩng mặt lên. Khuôn mặt đó... chính là Nam. Và nó mỉm cười.",
+   "subtitle": "Người đó ngẩng mặt lên. Khuôn mặt đó chính là Nam. Và nó mỉm cười.",
+   "chars": [
+    {
+     "who": "banSao",
+     "x": 0,
+     "z": -3.4,
+     "expr": "blank",
+     "expr2": "grin",
+     "exprAt": 0.72,
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.2,
+     5.6
+    ],
+    "to": [
+     0,
+     2.05,
+     2.6
+    ],
+    "look": [
+     0,
+     1.95,
+     -3.6
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.72
+    }
+   ],
+   "pad": 0.85
+  },
+  {
+   "id": "s09",
+   "env": "street_dawn",
+   "narration": "Sáng hôm sau, ông Tư kể: đêm qua có một Nam khác đứng trước nhà ông, gõ đúng ba tiếng. Theo bạn, ai đã ở trong phòng?",
+   "subtitle": "Sáng hôm sau, ông Tư kể: đêm qua có một Nam khác gõ cửa nhà ông đúng ba tiếng. Theo bạn, ai đã ở trong phòng?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.5,
+     "ry": 0.35,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.25,
+     "z": -1.7,
+     "ry": -0.35,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.4
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.2
+    ],
+    "to": [
+     0,
+     2.4,
+     8.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.03
+    },
+    {
+     "name": "knock",
+     "at_frac": 0.87
+    },
+    {
+     "name": "knock",
+     "at_frac": 0.93
+    },
+    {
+     "name": "knock",
+     "at_frac": 0.99
+    }
+   ],
+   "pad": 1.5
+  }
+ ]
+}

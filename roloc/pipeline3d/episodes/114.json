@@ -1,0 +1,2580 @@
+{
+ "id": "114",
+ "slug": "114_cua-so-tang-13",
+ "title": "Cửa Sổ Tầng 13",
+ "hook": "ĐỪNG NHÌN LÊN TẦNG 13",
+ "rule": "LUẬT: Đừng nhìn cửa sổ tầng mười ba",
+ "philosophy": "Căn nhà đáng sợ nhất là căn nhà mình sắp rời đi mà người ở lại đã biết trước",
+ "philosophyScore": 8.5,
+ "pinnedComment": "Nếu thấy phòng mình trống ở tầng 13, bạn ở lại hay vẫn đi?",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "street_night",
+   "narration": "Ở thị trấn Mười Ba, đừng nhìn cửa sổ tầng mười ba. Chung cư Nam ở chỉ có mười hai tầng. 23 giờ 13, ô cửa tầng mười ba sáng đèn.",
+   "subtitle": "Ở thị trấn Mười Ba, đừng nhìn cửa sổ tầng mười ba.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "CHỈ CÓ 12 TẦNG",
+    "after": "TẦNG 13 SÁNG ĐÈN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "lampGlow"
+   ],
+   "detailSeed": 11400,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở thị trấn Mười Ba, đừng nhìn cửa sổ tầng mười ba."
+    },
+    {
+     "at": 0.52,
+     "text": "Chung cư Nam ở chỉ có mười hai tầng. 23 giờ 13, ô cửa tầng mười ba sáng đèn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s02",
+   "env": "street_night",
+   "narration": "Vì cửa sổ ấy hiện căn phòng của người sắp rời nhà. Nhìn vào đó, bạn thấy phòng mình trống trơn. Thấy cả người ở lại đang gấp áo cho bạn.",
+   "subtitle": "Vì cửa sổ ấy hiện căn phòng của người sắp rời nhà.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "NGƯỜI SẮP RỜI NHÀ",
+    "after": "PHÒNG TRỐNG TRƠN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "lampGlow"
+   ],
+   "detailSeed": 11401,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Vì cửa sổ ấy hiện căn phòng của người sắp rời nhà."
+    },
+    {
+     "at": 0.52,
+     "text": "Nhìn vào đó, bạn thấy phòng mình trống trơn. Thấy cả người ở lại đang gấp áo cho bạn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Chị Hà tầng chín từng nhìn lên một lần. Chị thấy phòng mình trống, mẹ chị ngồi khóc. Chị hủy chuyến đi xa, ở lại mở tiệm bánh đầu ngõ.",
+   "subtitle": "Chị Hà tầng chín từng nhìn lên một lần.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "bittersweet",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.1,
+       "toZ": -1.85,
+       "endRy": 0.45
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "teacher"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "CHỊ HÀ TẦNG 9",
+    "after": "HỦY CHUYẾN ĐI XA",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 11402,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Chị Hà tầng chín từng nhìn lên một lần."
+    },
+    {
+     "at": 0.52,
+     "text": "Chị thấy phòng mình trống, mẹ chị ngồi khóc. Chị hủy chuyến đi xa, ở lại mở tiệm bánh đầu ngõ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s04",
+   "env": "bedroom",
+   "narration": "Còn tôi thì vừa nhận thư học bổng đi xa. Tôi giấu thư dưới gối, chưa dám nói với mẹ. Đêm nào tôi cũng nghe mẹ đi ngang cửa phòng.",
+   "subtitle": "Còn tôi thì vừa nhận thư học bổng đi xa.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "hesitant",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "blank",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -1.75,
+       "endRy": 0.7
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "letter",
+    "label": "",
+    "before": "THƯ HỌC BỔNG",
+    "after": "GIẤU DƯỚI GỐI",
+    "effect": "open",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "lampGlow",
+    "books"
+   ],
+   "detailSeed": 11403,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Còn tôi thì vừa nhận thư học bổng đi xa."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi giấu thư dưới gối, chưa dám nói với mẹ. Đêm nào tôi cũng nghe mẹ đi ngang cửa phòng."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s05",
+   "env": "street_night",
+   "narration": "23 giờ 13 đêm đầu tiên, đèn tầng mười ba sáng. Tôi đứng dưới sân, ngước lên đúng mười ba giây. Trong ô cửa, một bóng người vẫy tay với tôi.",
+   "subtitle": "23 giờ 13 đêm đầu tiên, đèn tầng mười ba sáng.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "23:13",
+    "after": "BÓNG NGƯỜI VẪY TAY",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "lampGlow"
+   ],
+   "detailSeed": 11404,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "23 giờ 13 đêm đầu tiên, đèn tầng mười ba sáng."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi đứng dưới sân, ngước lên đúng mười ba giây. Trong ô cửa, một bóng người vẫy tay với tôi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s06",
+   "env": "hallway",
+   "narration": "Bóng người ấy mặc áo khoác giống hệt của tôi. Nó vẫy ba lần, rồi đèn tắt phụt. Tôi chạy lên tầng mười hai, sân thượng trống trơn, gió lạnh buốt.",
+   "subtitle": "Bóng người ấy mặc áo khoác giống hệt của tôi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -2.05,
+       "endRy": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "npc",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "vendor"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "jacket",
+    "label": "",
+    "before": "VẪY BA LẦN",
+    "after": "SÂN THƯỢNG TRỐNG TRƠN",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 11405,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bóng người ấy mặc áo khoác giống hệt của tôi."
+    },
+    {
+     "at": 0.52,
+     "text": "Nó vẫy ba lần, rồi đèn tắt phụt. Tôi chạy lên tầng mười hai, sân thượng trống trơn, gió lạnh buốt."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s07",
+   "env": "street_night",
+   "narration": "Đêm thứ hai, tôi rủ Linh đứng dưới sân cùng xem. 23 giờ 13, đèn lại sáng đúng giờ cũ. Linh nắm tay tôi, nói nhỏ: trong đó là phòng của cậu.",
+   "subtitle": "Đêm thứ hai, tôi rủ Linh đứng dưới sân cùng xem.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "worried",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "scared",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "ĐÊM THỨ HAI",
+    "after": "PHÒNG CỦA CẬU",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "lampGlow"
+   ],
+   "detailSeed": 11406,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Đêm thứ hai, tôi rủ Linh đứng dưới sân cùng xem."
+    },
+    {
+     "at": 0.52,
+     "text": "23 giờ 13, đèn lại sáng đúng giờ cũ. Linh nắm tay tôi, nói nhỏ: trong đó là phòng của cậu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s08",
+   "env": "street_night",
+   "narration": "Tôi nhìn kỹ, thấy giường của mình không còn chăn. Thấy bàn học trống, sách vở biến mất sạch. Mẹ ngồi bên giường, gấp từng chiếc áo của tôi.",
+   "subtitle": "Tôi nhìn kỹ, thấy giường của mình không còn chăn.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "me",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "blanket",
+    "label": "",
+    "before": "GIƯỜNG KHÔNG CÒN CHĂN",
+    "after": "MẸ GẤP ÁO",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "lampGlow"
+   ],
+   "detailSeed": 11407,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi nhìn kỹ, thấy giường của mình không còn chăn."
+    },
+    {
+     "at": 0.52,
+     "text": "Thấy bàn học trống, sách vở biến mất sạch. Mẹ ngồi bên giường, gấp từng chiếc áo của tôi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s09",
+   "env": "bedroom",
+   "narration": "Tôi quay về nhà, mẹ đang ngủ say trong phòng. Áo của tôi vẫn treo nguyên trong tủ. Nhưng thư học bổng dưới gối đã bị xê dịch một chút.",
+   "subtitle": "Tôi quay về nhà, mẹ đang ngủ say trong phòng.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "confused",
+     "action": "kneel_look",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "kneel_look",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "me",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "sleepy",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "letter",
+    "label": "",
+    "before": "ÁO VẪN NGUYÊN",
+    "after": "THƯ BỊ XÊ DỊCH",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "lampGlow",
+    "books"
+   ],
+   "detailSeed": 11408,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi quay về nhà, mẹ đang ngủ say trong phòng."
+    },
+    {
+     "at": 0.52,
+     "text": "Áo của tôi vẫn treo nguyên trong tủ. Nhưng thư học bổng dưới gối đã bị xê dịch một chút."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s10",
+   "env": "street_night",
+   "narration": "Đêm thứ ba, đèn tầng mười ba sáng sớm hơn, 23 giờ 07. Bóng người trong cửa sổ không vẫy tay nữa. Nó đứng im, nhìn xuống tôi rất lâu.",
+   "subtitle": "Đêm thứ ba, đèn tầng mười ba sáng sớm hơn, 23 giờ 07.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "scared",
+     "action": "freeze",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "freeze",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "23:07",
+    "after": "ĐỨNG IM NHÌN XUỐNG",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "lampGlow"
+   ],
+   "detailSeed": 11409,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Đêm thứ ba, đèn tầng mười ba sáng sớm hơn, 23 giờ 07."
+    },
+    {
+     "at": 0.52,
+     "text": "Bóng người trong cửa sổ không vẫy tay nữa. Nó đứng im, nhìn xuống tôi rất lâu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s11",
+   "env": "street_night",
+   "narration": "Tôi đếm số lần đèn nhấp nháy: mười ba lần. Mỗi lần tắt, phòng trong cửa sổ lại trống thêm. Đến lần cuối, chỉ còn mẹ ngồi một mình.",
+   "subtitle": "Tôi đếm số lần đèn nhấp nháy: mười ba lần.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "hesitant",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "NHẤP NHÁY 13 LẦN",
+    "after": "CHỈ CÒN MẸ",
+    "effect": "count",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "lampGlow"
+   ],
+   "detailSeed": 11410,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi đếm số lần đèn nhấp nháy: mười ba lần."
+    },
+    {
+     "at": 0.52,
+     "text": "Mỗi lần tắt, phòng trong cửa sổ lại trống thêm. Đến lần cuối, chỉ còn mẹ ngồi một mình."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s12",
+   "env": "living_room",
+   "narration": "Sáng hôm sau, mẹ nấu toàn món tôi thích ăn. Mẹ hỏi dạo này học hành có mệt không con. Tôi suýt nói ra chuyện học bổng, rồi lại thôi.",
+   "subtitle": "Sáng hôm sau, mẹ nấu toàn món tôi thích ăn.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "tender",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "hesitant",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "TOÀN MÓN TÔI THÍCH",
+    "after": "SUÝT NÓI RA",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11411,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Sáng hôm sau, mẹ nấu toàn món tôi thích ăn."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ hỏi dạo này học hành có mệt không con. Tôi suýt nói ra chuyện học bổng, rồi lại thôi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s13",
+   "env": "bedroom",
+   "narration": "Tôi chợt nhận ra mẹ biết từ lâu rồi. Mẹ giặt sẵn áo ấm, loại chỉ mặc nơi xứ lạnh. Mẹ để vào tủ tôi một chiếc khăn len mới.",
+   "subtitle": "Tôi chợt nhận ra mẹ biết từ lâu rồi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "shock",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "tender",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "jacket",
+    "label": "",
+    "before": "ÁO ẤM XỨ LẠNH",
+    "after": "KHĂN LEN MỚI",
+    "effect": "appear",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "lampGlow",
+    "books"
+   ],
+   "detailSeed": 11412,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi chợt nhận ra mẹ biết từ lâu rồi."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ giặt sẵn áo ấm, loại chỉ mặc nơi xứ lạnh. Mẹ để vào tủ tôi một chiếc khăn len mới."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s14",
+   "env": "street_night",
+   "narration": "Đêm thứ tư, tôi đứng dưới sân một mình lần nữa. Tôi có thể xé thư học bổng, ở lại với mẹ. Hoặc lên nhà, nói thật mọi chuyện với mẹ.",
+   "subtitle": "Đêm thứ tư, tôi đứng dưới sân một mình lần nữa.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "hesitant",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "letter",
+    "label": "",
+    "before": "ĐÊM THỨ TƯ",
+    "after": "NÓI THẬT VỚI MẸ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "lampGlow"
+   ],
+   "detailSeed": 11413,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Đêm thứ tư, tôi đứng dưới sân một mình lần nữa."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi có thể xé thư học bổng, ở lại với mẹ. Hoặc lên nhà, nói thật mọi chuyện với mẹ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s15",
+   "env": "hallway",
+   "narration": "Tôi chạy lên nhà, gõ cửa phòng mẹ lúc nửa đêm. Mẹ mở cửa, tay cầm sẵn tờ giấy đồng ý. Mẹ đã ký từ tuần trước, chỉ chờ tôi tự nói.",
+   "subtitle": "Tôi chạy lên nhà, gõ cửa phòng mẹ lúc nửa đêm.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "tender",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "shock",
+     "action": "freeze",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "freeze",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "letter",
+    "label": "",
+    "before": "GIẤY ĐỒNG Ý",
+    "after": "MẸ KÝ TỪ TUẦN TRƯỚC",
+    "effect": "open",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 11414,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi chạy lên nhà, gõ cửa phòng mẹ lúc nửa đêm."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ mở cửa, tay cầm sẵn tờ giấy đồng ý. Mẹ đã ký từ tuần trước, chỉ chờ tôi tự nói."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s16",
+   "env": "hallway",
+   "narration": "Mẹ bảo mẹ thấy thư học bổng khi thay ga giường. Mẹ gấp áo dần mỗi đêm, sợ đến ngày đi không kịp. Cửa sổ tầng mười ba chỉ hiện điều mẹ đang chuẩn bị.",
+   "subtitle": "Mẹ bảo mẹ thấy thư học bổng khi thay ga giường.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "bittersweet",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "sad",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "blanket",
+    "label": "",
+    "before": "THAY GA GIƯỜNG",
+    "after": "MẸ GẤP ÁO MỖI ĐÊM",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 11415,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ bảo mẹ thấy thư học bổng khi thay ga giường."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ gấp áo dần mỗi đêm, sợ đến ngày đi không kịp. Cửa sổ tầng mười ba chỉ hiện điều mẹ đang chuẩn bị."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s17",
+   "env": "hallway",
+   "narration": "Bóng người vẫy tay là mẹ mặc áo khoác của tôi. Mẹ thử xem áo còn vừa với tôi không. Mẹ vẫy tay tập tiễn tôi, một mình trên sân thượng.",
+   "subtitle": "Bóng người vẫy tay là mẹ mặc áo khoác của tôi.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "bittersweet",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "cry",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "jacket",
+    "label": "",
+    "before": "ÁO KHOÁC CỦA TÔI",
+    "after": "TẬP TIỄN MỘT MÌNH",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 11416,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bóng người vẫy tay là mẹ mặc áo khoác của tôi."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ thử xem áo còn vừa với tôi không. Mẹ vẫy tay tập tiễn tôi, một mình trên sân thượng."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s18",
+   "env": "bedroom",
+   "narration": "Đêm đó hai mẹ con gấp áo cùng nhau đến khuya. Mẹ nhét vào vali một gói mì, một lọ dầu gió. Tôi cười mà mắt cay xè, không nói được.",
+   "subtitle": "Đêm đó hai mẹ con gấp áo cùng nhau đến khuya.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "tender",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -2.05,
+       "endRy": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "bittersweet",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "box",
+    "label": "",
+    "before": "VALI",
+    "after": "MÌ + DẦU GIÓ",
+    "effect": "open",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "lampGlow",
+    "books"
+   ],
+   "detailSeed": 11417,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Đêm đó hai mẹ con gấp áo cùng nhau đến khuya."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ nhét vào vali một gói mì, một lọ dầu gió. Tôi cười mà mắt cay xè, không nói được."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Sáng hôm sau, tôi để thư học bổng trên bàn ăn. Mẹ đọc lại lần nữa, gật đầu, rồi đi nấu cơm. Căn phòng của tôi vẫn chưa trống, chưa đâu.",
+   "subtitle": "Sáng hôm sau, tôi để thư học bổng trên bàn ăn.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "tender",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "letter",
+    "label": "",
+    "before": "THƯ TRÊN BÀN ĂN",
+    "after": "PHÒNG CHƯA TRỐNG",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11418,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Sáng hôm sau, tôi để thư học bổng trên bàn ăn."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ đọc lại lần nữa, gật đầu, rồi đi nấu cơm. Căn phòng của tôi vẫn chưa trống, chưa đâu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s20",
+   "env": "street_night",
+   "narration": "23 giờ 13, tôi lại ngước nhìn lên cao. Ô cửa tầng mười ba vẫn sáng đèn như cũ. Lần này, tôi vẫy lại.",
+   "subtitle": "23 giờ 13, tôi lại ngước nhìn lên cao.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "bittersweet",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "linh",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "23:13",
+    "after": "VẪN SÁNG ĐÈN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "lampGlow"
+   ],
+   "detailSeed": 11419,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "23 giờ 13, tôi lại ngước nhìn lên cao."
+    },
+    {
+     "at": 0.52,
+     "text": "Ô cửa tầng mười ba vẫn sáng đèn như cũ. Lần này, tôi vẫy lại."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  }
+ ]
+}

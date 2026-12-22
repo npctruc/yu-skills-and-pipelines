@@ -1,0 +1,632 @@
+{
+ "id": "155",
+ "slug": "155_do-vat-biet-nhay-theo-nhac",
+ "title": "Đồ vật biết nhảy theo nhạc",
+ "hook": "NAM BẬT CHIẾC LOA NHỎ, NHẠC VUI VANG KHẮP",
+ "rule": "LUẬT: Khi có tiếng nhạc vang lên ở Roloc, mọi đồ vật xung quanh sẽ nhảy múa theo nhịp.",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam bật chiếc loa nhỏ, nhạc vui vang khắp phòng. Nam nói: Nghe nhạc một chút cho tỉnh táo nào! Cả nhà ngắm nhìn thật.",
+   "subtitle": "Nam Bật Chiếc Loa Nhỏ, Nhạc Vui Vang Khắp",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Khi có tiếng nhạc vang lên ở Roloc, mọi đồ vật xung quanh sẽ nhảy múa theo nhịp."
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Chiếc gối trên ghế bắt đầu nảy lên theo nhịp. Linh nói: Nam ơi, cái gối đang nhảy kìa! Ông Tư mỉm cười, hai đứa.",
+   "subtitle": "Chiếc Gối Trên Ghế Bắt Đầu Nảy Lên Theo Nh",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Nam vỗ tay, chiếc bàn nhỏ rung rung như đang múa. Nam nói: Cả phòng khách thành sân khấu rồi! Mẹ khẽ nhắc cẩn thận.",
+   "subtitle": "Nam Vỗ Tay, Chiếc Bàn Nhỏ Rung Rung Như Đa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Những chiếc muỗng trong rổ gõ vào nhau leng keng. Mẹ nói: Sao muỗng đũa cũng nhảy theo nhạc vậy? Khoảnh khắc ấy khiến cả.",
+   "subtitle": "Những Chiếc Muỗng Trong Rổ Gõ Vào Nhau Len",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Linh lắc nhẹ chiếc chảo, nắp nồi xoay vòng. Linh nói: Nhà bếp đang biểu diễn nè Mẹ! Cả nhà nhìn nhau đầy ngạc nhiên.",
+   "subtitle": "Linh Lắc Nhẹ Chiếc Chảo, Nắp Nồi Xoay Vòng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Chiếc gậy của Ông Tư tự gõ nhịp xuống đất. Ông Tư nói: Luật mới của Roloc lại đến rồi. Ai cũng tò mò muốn.",
+   "subtitle": "Chiếc Gậy Của Ông Tư Tự Gõ Nhịp Xuống Đất",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "house_front",
+   "narration": "Nam đổi sang nhạc chậm, chậu cây đung đưa nhẹ nhàng. Nam nói: Nhạc chậm thì đồ vật múa chậm theo! Nam và Linh liếc.",
+   "subtitle": "Nam Đổi Sang Nhạc Chậm, Chậu Cây Đung Đưa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "house_front",
+   "narration": "Ông Tư vỗ tay theo nhịp, chiếc mũ nghiêng qua lại. Ông Tư nói: Ngay cả chiếc mũ của Ông cũng muốn nhảy.",
+   "subtitle": "Ông Tư Vỗ Tay Theo Nhịp, Chiếc Mũ Nghiêng",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "street_day",
+   "narration": "Tiếng nhạc từ tiệm gần đó khiến biển hiệu nhún nhảy. Linh nói: Cả con phố đang nhảy múa! Ở Mười Ba, không có gì.",
+   "subtitle": "Tiếng Nhạc Từ Tiệm Gần Đó Khiến Biển Hiệu",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "street_day",
+   "narration": "Giỏ hàng trong tay Mẹ lắc mạnh theo nhịp nhanh. Mẹ nói: Cẩn thận, trứng trong giỏ sắp nhảy ra rồi! Tiếng cười vang lên.",
+   "subtitle": "Giỏ Hàng Trong Tay Mẹ Lắc Mạnh Theo Nhịp N",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "street_day",
+   "narration": "Nam đỡ giỏ hàng, bước đều theo tiếng nhạc. Nam nói: Mình đi theo nhịp thì giỏ sẽ yên hơn. Cả nhà ngắm nhìn thật.",
+   "subtitle": "Nam Đỡ Giỏ Hàng, Bước Đều Theo Tiếng Nhạc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "market",
+   "narration": "Những quả cam trên quầy lăn qua lại như đang múa. Linh nói: Cam cũng biết nhảy luôn! Ông Tư mỉm cười, hai đứa trẻ.",
+   "subtitle": "Những Quả Cam Trên Quầy Lăn Qua Lại Như Đa",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "market",
+   "narration": "Ông Tư nhẹ nhàng xếp lại những quả cam. Ông Tư nói: Vui thì vui, nhưng đừng để đồ đạc rơi vỡ. Mẹ khẽ nhắc.",
+   "subtitle": "Ông Tư Nhẹ Nhàng Xếp Lại Những Quả Cam",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "supermarket",
+   "narration": "Các hộp bánh trên kệ rung lên theo tiếng chuông cửa. Mẹ nói: Tiếng chuông cũng làm đồ vật nhảy sao? Khoảnh khắc ấy khiến.",
+   "subtitle": "Các Hộp Bánh Trên Kệ Rung Lên Theo Tiếng C",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "supermarket",
+   "narration": "Nam giữ chặt hộp bánh đang nảy lên. Nam nói: Hộp bánh này muốn đi dự tiệc rồi! Cả nhà nhìn nhau đầy ngạc nhiên.",
+   "subtitle": "Nam Giữ Chặt Hộp Bánh Đang Nảy Lên",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "bus_stop",
+   "narration": "Chiếc vali gần ghế chờ xoay một vòng theo nhạc. Linh nói: Vali cũng đang chờ xe bằng điệu nhảy! Ai cũng tò mò muốn.",
+   "subtitle": "Chiếc Vali Gần Ghế Chờ Xoay Một Vòng Theo",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "forest",
+   "narration": "Cả nhà đặt loa giữa bãi cỏ, đồ vật quanh đó nhảy nhẹ nhàng. Mẹ nói: Âm nhạc làm mọi thứ vui hơn thật.",
+   "subtitle": "Cả Nhà Đặt Loa Giữa Bãi Cỏ, Đồ Vật Quanh Đ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s18",
+   "env": "forest",
+   "narration": "Ông Tư cùng Nam và Linh vỗ tay theo nhịp chậm. Ông Tư nói: Chọn nhịp vừa phải thì niềm vui sẽ trọn vẹn.",
+   "subtitle": "Ông Tư Cùng Nam Và Linh Vỗ Tay Theo Nhịp C",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Nam tắt nhạc, mọi đồ vật trở lại yên lặng. Nam nói: Buổi biểu diễn kết thúc rồi! Ở Mười Ba, không có gì miễn.",
+   "subtitle": "Nam Tắt Nhạc, Mọi Đồ Vật Trở Lại Yên Lặng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Linh nhìn vào máy quay, giơ tay hỏi khán giả. Linh nói: Nếu đồ vật nhảy theo nhạc, bạn muốn món đồ nào nhảy nhất? Comment nhé!",
+   "subtitle": "Linh Nhìn Vào Máy Quay, Giơ Tay Hỏi Khán G",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

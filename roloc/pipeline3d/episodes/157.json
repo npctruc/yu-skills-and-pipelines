@@ -1,0 +1,635 @@
+{
+ "id": "157",
+ "slug": "157_chiec-cau-vong-biet-di",
+ "title": "Chiếc cầu vồng biết đi",
+ "hook": "NAM MỞ CỬA, THẤY CHIẾC CẦU VỒNG NHỎ ĐANG B",
+ "rule": "LUẬT: Mỗi buổi sáng, một chiếc cầu vồng nhỏ sẽ xuất hiện và đi quanh Roloc, ai chạm và",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Nam mở cửa, thấy chiếc cầu vồng nhỏ đang bước qua sân. Nam nói: Cầu vồng biết đi kìa! Mẹ khẽ nhắc cẩn thận, nhưng.",
+   "subtitle": "Nam Mở Cửa, Thấy Chiếc Cầu Vồng Nhỏ Đang B",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Mỗi buổi sáng, một chiếc cầu vồng nhỏ sẽ xuất hiện và đi quanh Roloc, ai chạm và"
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Linh chạy theo, chạm nhẹ vào dải màu tím. Linh nói: Màu tím sáng rực luôn! Khoảnh khắc ấy khiến cả nhà gần nhau hơn.",
+   "subtitle": "Linh Chạy Theo, Chạm Nhẹ Vào Dải Màu Tím",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Nam chạm vào dải màu xanh, mắt mở to. Nam nói: Cây trong sân xanh hơn hẳn! Cả nhà nhìn nhau đầy ngạc nhiên trước.",
+   "subtitle": "Nam Chạm Vào Dải Màu Xanh, Mắt Mở To",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Mẹ nhìn giỏ trái cây bỗng rực rỡ sắc màu. Mẹ nói: Sao trái cây hôm nay đẹp thế? Ai cũng tò mò muốn xem.",
+   "subtitle": "Mẹ Nhìn Giỏ Trái Cây Bỗng Rực Rỡ Sắc Màu",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Linh giơ tay còn vương ánh cầu vồng. Linh nói: Nhờ cầu vồng đi ngang qua đó Mẹ! Nam và Linh liếc nhau, vừa hồi.",
+   "subtitle": "Linh Giơ Tay Còn Vương Ánh Cầu Vồng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Ông Tư chống gậy, nhìn cầu vồng bước ra đường. Ông Tư nói: Luật mới của Roloc lại ghé thăm rồi. Cả góc phố xôn.",
+   "subtitle": "Ông Tư Chống Gậy, Nhìn Cầu Vồng Bước Ra Đư",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "street_day",
+   "narration": "Nam và Linh đi theo cầu vồng dọc con phố. Nam nói: Mình xem nó đi đâu nhé! Ở Mười Ba, không có gì miễn.",
+   "subtitle": "Nam Và Linh Đi Theo Cầu Vồng Dọc Con Phố",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "street_day",
+   "narration": "Ông Tư chạm vào dải màu vàng, nắng trông ấm hơn. Ông Tư nói: Màu vàng hôm nay thật dịu dàng. Tiếng cười vang lên.",
+   "subtitle": "Ông Tư Chạm Vào Dải Màu Vàng, Nắng Trông Ấ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "market",
+   "narration": "Những sạp rau quả sáng bừng khi cầu vồng đi qua. Mẹ nói: Chợ Roloc đẹp như tranh vẽ! Cả nhà ngắm nhìn thật kỹ.",
+   "subtitle": "Những Sạp Rau Quả Sáng Bừng Khi Cầu Vồng Đ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "market",
+   "narration": "Linh ngắm những bông hoa đủ màu trên quầy. Linh nói: Hoa nào cũng rực rỡ hết! Ông Tư mỉm cười, hai đứa trẻ mắt.",
+   "subtitle": "Linh Ngắm Những Bông Hoa Đủ Màu Trên Quầy",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "supermarket",
+   "narration": "Cầu vồng dừng trước tiệm, các hộp bánh sáng màu hơn. Nam nói: Kẹo trong tiệm trông ngon hơn rồi! Mẹ khẽ nhắc cẩn thận.",
+   "subtitle": "Cầu Vồng Dừng Trước Tiệm, Các Hộp Bánh Sán",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "supermarket",
+   "narration": "Mẹ mua một gói kẹo nhỏ cho hai con. Mẹ nói: Hôm nay mình ăn mừng cầu vồng nhé. Khoảnh khắc ấy khiến cả nhà.",
+   "subtitle": "Mẹ Mua Một Gói Kẹo Nhỏ Cho Hai Con",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "bus_stop",
+   "narration": "Cầu vồng bước qua ghế chờ, mọi người cùng ngắm nhìn. Ông Tư nói: Chờ xe cũng thành niềm vui rồi. Cả nhà nhìn nhau.",
+   "subtitle": "Cầu Vồng Bước Qua Ghế Chờ, Mọi Người Cùng",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "bus_stop",
+   "narration": "Nam vẫy tay khi cầu vồng đi tiếp. Nam nói: Cầu vồng ơi, đừng đi nhanh quá! Ai cũng tò mò muốn xem chuyện lạ.",
+   "subtitle": "Nam Vẫy Tay Khi Cầu Vồng Đi Tiếp",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "forest",
+   "narration": "Cầu vồng dừng trên bãi cỏ, hoa nở rực rỡ. Linh nói: Công viên đẹp nhất từ trước tới nay! Nam và Linh liếc nhau.",
+   "subtitle": "Cầu Vồng Dừng Trên Bãi Cỏ, Hoa Nở Rực Rỡ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s16",
+   "env": "forest",
+   "narration": "Mẹ nắm tay Nam và Linh, cùng ngắm cảnh. Mẹ nói: Màu sắc làm lòng mình vui hơn. Cả góc phố xôn xao, người đi.",
+   "subtitle": "Mẹ Nắm Tay Nam Và Linh, Cùng Ngắm Cảnh",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s17",
+   "env": "forest",
+   "narration": "Ông Tư chỉ lên bầu trời, cầu vồng nhỏ dần bay lên. Ông Tư nói: Điều đẹp đẽ không ở mãi, nên ta càng phải trân trọng.",
+   "subtitle": "Ông Tư Chỉ Lên Bầu Trời, Cầu Vồng Nhỏ Dần",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Nam nhìn sân nhà trở lại màu sắc bình thường. Nam nói: Cầu vồng đi rồi, nhưng mình vẫn nhớ nó. Tiếng cười vang lên.",
+   "subtitle": "Nam Nhìn Sân Nhà Trở Lại Màu Sắc Bình Thườ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Linh vẽ lại chiếc cầu vồng biết đi vào sổ. Linh nói: Mình sẽ giữ kỷ niệm này trong tranh. Cả nhà ngắm nhìn thật.",
+   "subtitle": "Linh Vẽ Lại Chiếc Cầu Vồng Biết Đi Vào Sổ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Nam nhìn vào máy quay, giơ bức vẽ của Linh. Nam nói: Nếu cầu vồng biết đi ghé nhà bạn, bạn sẽ làm gì? Comment nhé!",
+   "subtitle": "Nam Nhìn Vào Máy Quay, Giơ Bức Vẽ Của Linh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

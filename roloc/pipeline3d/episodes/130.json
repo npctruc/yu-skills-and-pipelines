@@ -1,0 +1,2805 @@
+{
+ "id": "130",
+ "slug": "130_ten-trong-so-ho-khau",
+ "title": "Tên Trong Sổ Hộ Khẩu",
+ "hook": "TÊN TÔI BỊ GẠCH",
+ "rule": "LUẬT: Tên bị gạch khỏi sổ hộ khẩu sẽ mờ dần trong trí nhớ",
+ "philosophy": "Gạch một cái tên vì quá đau không làm nỗi đau biến mất, nó chỉ làm cả nhà mất luôn người để nhớ; gọi tên người đã mất cũng là một cách giữ họ ở lại",
+ "philosophyScore": 8.8,
+ "pinnedComment": "Viết lại tên người bị gạch thì tên bạn mờ thay họ, bạn có dám viết không? Vì sao?",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Tên bị gạch khỏi sổ hộ khẩu sẽ mờ dần trong trí nhớ. Sáng nay tên Nam trong sổ mờ một nét. Mẹ nhìn sổ lâu, hỏi nhà mình còn ai không.",
+   "subtitle": "Tên bị gạch khỏi sổ hộ khẩu sẽ mờ dần trong trí nhớ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "TÊN MỜ 1 NÉT",
+    "after": "NHÀ CÒN AI NỮA?",
+    "effect": "vanish",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 13000,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tên bị gạch khỏi sổ hộ khẩu sẽ mờ dần trong trí nhớ."
+    },
+    {
+     "at": 0.52,
+     "text": "Sáng nay tên Nam trong sổ mờ một nét. Mẹ nhìn sổ lâu, hỏi nhà mình còn ai không."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Mỗi ngày tên mờ thêm, một người quên gọi tên ấy. Mờ hết mười ba nét, cả nhà quên người đó từng sống. Sổ hộ khẩu ở thị trấn này không ai dám gạch tên.",
+   "subtitle": "Mỗi ngày tên mờ thêm, một người quên gọi tên ấy.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "worried",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "confused",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "MỜ 13 NÉT",
+    "after": "QUÊN LUÔN NGƯỜI ĐÓ",
+    "effect": "count",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 13001,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mỗi ngày tên mờ thêm, một người quên gọi tên ấy."
+    },
+    {
+     "at": 0.52,
+     "text": "Mờ hết mười ba nét, cả nhà quên người đó từng sống. Sổ hộ khẩu ở thị trấn này không ai dám gạch tên."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Nhà Linh giữ sổ hộ khẩu trong hộp thiếc khóa kỹ. Tên ai cũng rõ nét, ông bà được gọi mỗi bữa cơm. Linh bảo nhà đông, gọi tên nhau đủ vui rồi.",
+   "subtitle": "Nhà Linh giữ sổ hộ khẩu trong hộp thiếc khóa kỹ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "npc",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "smile",
+     "action": "laugh",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "laugh",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "teacher"
+    },
+    {
+     "who": "nam",
+     "x": 0.7,
+     "z": -2.2,
+     "ry": -0.4,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "box",
+    "label": "",
+    "before": "TÊN AI CŨNG RÕ",
+    "after": "GỌI TÊN NHAU",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 13002,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nhà Linh giữ sổ hộ khẩu trong hộp thiếc khóa kỹ."
+    },
+    {
+     "at": 0.52,
+     "text": "Tên ai cũng rõ nét, ông bà được gọi mỗi bữa cơm. Linh bảo nhà đông, gọi tên nhau đủ vui rồi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s04",
+   "env": "street_day",
+   "narration": "Còn tôi phát hiện tên mình mờ từ tuần trước rồi. Bác Sáu ngoài ngõ gọi tôi cháu kia, không nhớ tên. Tôi cười chào bác, về nhà soi gương lâu.",
+   "subtitle": "Còn tôi phát hiện tên mình mờ từ tuần trước rồi.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "confused",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "student"
+    },
+    {
+     "who": "nam",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "scared",
+     "action": "freeze",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "freeze",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "CHÁU KIA",
+    "after": "KHÔNG NHỚ TÊN TÔI",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 13003,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Còn tôi phát hiện tên mình mờ từ tuần trước rồi."
+    },
+    {
+     "at": 0.52,
+     "text": "Bác Sáu ngoài ngõ gọi tôi cháu kia, không nhớ tên. Tôi cười chào bác, về nhà soi gương lâu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1303,
+    "crowdEdge": true
+   }
+  },
+  {
+   "id": "s05",
+   "env": "classroom",
+   "narration": "Ba ngày sau, thầy giáo gọi tôi em bàn ba. Sổ điểm danh còn tên tôi, chữ mờ như khói. Linh viết tên tôi lên tay áo, chữ nhạt dần.",
+   "subtitle": "Ba ngày sau, thầy giáo gọi tôi em bàn ba.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "worried",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "EM BÀN BA",
+    "after": "CHỮ MỜ NHƯ KHÓI",
+    "effect": "vanish",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 13004,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ba ngày sau, thầy giáo gọi tôi em bàn ba."
+    },
+    {
+     "at": 0.52,
+     "text": "Sổ điểm danh còn tên tôi, chữ mờ như khói. Linh viết tên tôi lên tay áo, chữ nhạt dần."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1304,
+    "crowdEdge": true
+   }
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Tôi hỏi mẹ ai gạch tên tôi trong sổ hộ khẩu. Mẹ tái mặt, bảo không gạch tên con bao giờ. Dưới tên tôi còn dòng bị gạch đen từ lâu.",
+   "subtitle": "Tôi hỏi mẹ ai gạch tên tôi trong sổ hộ khẩu.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "hesitant",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "shock",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "AI GẠCH TÊN TÔI?",
+    "after": "DÒNG GẠCH ĐEN",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 13005,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi hỏi mẹ ai gạch tên tôi trong sổ hộ khẩu."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ tái mặt, bảo không gạch tên con bao giờ. Dưới tên tôi còn dòng bị gạch đen từ lâu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s07",
+   "env": "market",
+   "narration": "Ông Tư bảo dòng gạch đen ấy có mười ba năm. Hồi đó nhà tôi đông hơn, tiếng cười vang ngõ. Ông nói rồi im, như sợ nói thêm sẽ quên.",
+   "subtitle": "Ông Tư bảo dòng gạch đen ấy có mười ba năm.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "bittersweet",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "13 NĂM TRƯỚC",
+    "after": "NHÀ ĐÔNG HƠN",
+    "effect": "vanish",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 13006,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư bảo dòng gạch đen ấy có mười ba năm."
+    },
+    {
+     "at": 0.52,
+     "text": "Hồi đó nhà tôi đông hơn, tiếng cười vang ngõ. Ông nói rồi im, như sợ nói thêm sẽ quên."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1306,
+    "crowdEdge": true
+   }
+  },
+  {
+   "id": "s08",
+   "env": "bedroom",
+   "narration": "Đêm đó tôi soi đèn, đọc dòng gạch đen rất kỹ. Dưới mực đen còn chữ Mai, nét chữ run run. Tôi gọi khẽ chị Mai ơi, mẹ làm rơi bát.",
+   "subtitle": "Đêm đó tôi soi đèn, đọc dòng gạch đen rất kỹ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "me",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "shock",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "CHỮ MAI",
+    "after": "MẸ LÀM RƠI BÁT",
+    "effect": "appear",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "lampGlow",
+    "books"
+   ],
+   "detailSeed": 13007,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Đêm đó tôi soi đèn, đọc dòng gạch đen rất kỹ."
+    },
+    {
+     "at": 0.52,
+     "text": "Dưới mực đen còn chữ Mai, nét chữ run run. Tôi gọi khẽ chị Mai ơi, mẹ làm rơi bát."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s09",
+   "env": "market",
+   "narration": "Sáng hôm sau, hai người quên tên tôi ngoài chợ. Người bán rau hỏi tôi con nhà ai vậy cháu. Tôi về nhà, tên trong sổ mờ thêm hai nét.",
+   "subtitle": "Sáng hôm sau, hai người quên tên tôi ngoài chợ.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "confused",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "student"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "sad",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.3,
+       "toZ": -1.2,
+       "endRy": -0.65
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "stall",
+    "label": "",
+    "before": "2 NGƯỜI QUÊN TÊN",
+    "after": "MỜ THÊM 2 NÉT",
+    "effect": "count",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 13008,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Sáng hôm sau, hai người quên tên tôi ngoài chợ."
+    },
+    {
+     "at": 0.52,
+     "text": "Người bán rau hỏi tôi con nhà ai vậy cháu. Tôi về nhà, tên trong sổ mờ thêm hai nét."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1308,
+    "crowdEdge": true
+   }
+  },
+  {
+   "id": "s10",
+   "env": "school_hall",
+   "narration": "Linh tìm sổ hộ khẩu cũ ở thư viện thị trấn nhỏ. Sổ ghi nhà tôi bốn người, không phải ba người. Người thứ tư tên Mai, lớn hơn tôi ba tuổi.",
+   "subtitle": "Linh tìm sổ hộ khẩu cũ ở thư viện thị trấn nhỏ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "determined",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "shock",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "NHÀ 4 NGƯỜI",
+    "after": "NGƯỜI THỨ TƯ TÊN MAI",
+    "effect": "appear",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 13009,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh tìm sổ hộ khẩu cũ ở thư viện thị trấn nhỏ."
+    },
+    {
+     "at": 0.52,
+     "text": "Sổ ghi nhà tôi bốn người, không phải ba người. Người thứ tư tên Mai, lớn hơn tôi ba tuổi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1309,
+    "crowdEdge": true
+   }
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "Tôi hỏi mẹ chị Mai là ai, mẹ khóc không đáp. Mẹ bảo chị mất năm mười tuổi, đau nên gạch tên. Gạch rồi tưởng bớt đau, ai ngờ mẹ quên dần.",
+   "subtitle": "Tôi hỏi mẹ chị Mai là ai, mẹ khóc không đáp.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "cry",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "sad",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "photo",
+    "label": "",
+    "before": "CHỊ MẤT NĂM 10 TUỔI",
+    "after": "GẠCH VÌ QUÁ ĐAU",
+    "effect": "vanish",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 13010,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi hỏi mẹ chị Mai là ai, mẹ khóc không đáp."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ bảo chị mất năm mười tuổi, đau nên gạch tên. Gạch rồi tưởng bớt đau, ai ngờ mẹ quên dần."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s12",
+   "env": "street_day",
+   "narration": "Bảy người quên tên tôi, rồi mười, rồi mười ba người. Mẹ gọi tôi con ơi, không gọi tên tôi nữa. Tôi sợ mẹ nhìn tôi như người lạ trong nhà.",
+   "subtitle": "Bảy người quên tên tôi, rồi mười, rồi mười ba người.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "back_away",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "me",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "confused",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "13 NGƯỜI QUÊN TÊN",
+    "after": "MẸ KHÔNG GỌI TÊN",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 13011,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bảy người quên tên tôi, rồi mười, rồi mười ba người."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ gọi tôi con ơi, không gọi tên tôi nữa. Tôi sợ mẹ nhìn tôi như người lạ trong nhà."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1311,
+    "crowdEdge": true
+   }
+  },
+  {
+   "id": "s13",
+   "env": "market",
+   "narration": "Ông Tư bảo nhớ người bị gạch, tên mình mờ thay họ. Muốn tên rõ lại, viết tên người kia vào sổ trước. Viết sai một nét, hai cái tên cùng mờ hết.",
+   "subtitle": "Ông Tư bảo nhớ người bị gạch, tên mình mờ thay họ.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "blank",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "hesitant",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "TÊN MÌNH MỜ THAY",
+    "after": "VIẾT TÊN NGƯỜI KIA",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 13012,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư bảo nhớ người bị gạch, tên mình mờ thay họ."
+    },
+    {
+     "at": 0.52,
+     "text": "Muốn tên rõ lại, viết tên người kia vào sổ trước. Viết sai một nét, hai cái tên cùng mờ hết."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1312,
+    "crowdEdge": true
+   }
+  },
+  {
+   "id": "s14",
+   "env": "living_room",
+   "narration": "Linh hỏi tôi sợ bị quên hay sợ chị bị quên hơn. Tôi cầm bút run, nhìn hai dòng tên mờ dần. Mẹ đứng sau lưng tôi, tay mẹ lạnh ngắt.",
+   "subtitle": "Linh hỏi tôi sợ bị quên hay sợ chị bị quên hơn.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "worried",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "hesitant",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "SỢ BỊ QUÊN?",
+    "after": "SỢ CHỊ BỊ QUÊN?",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 13013,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh hỏi tôi sợ bị quên hay sợ chị bị quên hơn."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi cầm bút run, nhìn hai dòng tên mờ dần. Mẹ đứng sau lưng tôi, tay mẹ lạnh ngắt."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Tôi viết tên chị Mai vào sổ, chữ rõ từng nét. Tên tôi rõ lại, như ai trả tên cho tôi. Mẹ đọc tên chị, lần đầu sau mười ba năm.",
+   "subtitle": "Tôi viết tên chị Mai vào sổ, chữ rõ từng nét.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "determined",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "me",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "cry",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "VIẾT TÊN CHỊ MAI",
+    "after": "13 NĂM MỚI GỌI LẠI",
+    "effect": "appear",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 13014,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi viết tên chị Mai vào sổ, chữ rõ từng nét."
+    },
+    {
+     "at": 0.52,
+     "text": "Tên tôi rõ lại, như ai trả tên cho tôi. Mẹ đọc tên chị, lần đầu sau mười ba năm."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Mẹ kể chị thích chè đậu xanh, hay buộc tóc hai bên. Chị từng dắt tôi đi học, tôi không nhớ mặt chị. Cả nhà nghe mẹ kể, ghế trống bớt trống hơn.",
+   "subtitle": "Mẹ kể chị thích chè đậu xanh, hay buộc tóc hai bên.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "bittersweet",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "bittersweet",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "linh",
+     "x": -0.2,
+     "z": -2.45,
+     "ry": -0.45,
+     "expr": "smile",
+     "action": "clap",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "clap",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "CHÈ ĐẬU XANH",
+    "after": "GHẾ BỚT TRỐNG HƠN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 13015,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ kể chị thích chè đậu xanh, hay buộc tóc hai bên."
+    },
+    {
+     "at": 0.52,
+     "text": "Chị từng dắt tôi đi học, tôi không nhớ mặt chị. Cả nhà nghe mẹ kể, ghế trống bớt trống hơn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Đêm đó mẹ để thêm một bát trên bàn tối. Mẹ gọi Mai ơi ăn cơm, cười mà nước mắt rơi. Tôi gọi chị theo mẹ, lòng nhẹ đi nhiều.",
+   "subtitle": "Đêm đó mẹ để thêm một bát trên bàn tối.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "cry",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "cry",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "THÊM 1 CÁI BÁT",
+    "after": "MAI ƠI ĂN CƠM",
+    "effect": "appear",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 13016,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Đêm đó mẹ để thêm một bát trên bàn tối."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ gọi Mai ơi ăn cơm, cười mà nước mắt rơi. Tôi gọi chị theo mẹ, lòng nhẹ đi nhiều."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s18",
+   "env": "street_day",
+   "narration": "Từ hôm đó sổ nhà tôi có bốn tên rõ nét. Bác Sáu gọi đúng tên tôi, còn hỏi thăm mẹ. Thầy gọi tên tôi, cả lớp quay lại nhìn tôi cười.",
+   "subtitle": "Từ hôm đó sổ nhà tôi có bốn tên rõ nét.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "teacher"
+    },
+    {
+     "who": "nam",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": 0.2,
+     "z": -1.7,
+     "ry": -0.6,
+     "expr": "smile",
+     "action": "clap",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "clap",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "4 CÁI TÊN RÕ NÉT",
+    "after": "GỌI ĐÚNG TÊN TÔI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 13017,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Từ hôm đó sổ nhà tôi có bốn tên rõ nét."
+    },
+    {
+     "at": 0.52,
+     "text": "Bác Sáu gọi đúng tên tôi, còn hỏi thăm mẹ. Thầy gọi tên tôi, cả lớp quay lại nhìn tôi cười."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1317,
+    "crowdEdge": true
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Chỉ tiếc mặt chị Mai trong ảnh mờ như khói. Mẹ nhớ giọng chị cười, không nhớ chị cao bao nhiêu. Tên viết lại được, khuôn mặt thì không còn nữa.",
+   "subtitle": "Chỉ tiếc mặt chị Mai trong ảnh mờ như khói.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "sad",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "photo",
+    "label": "",
+    "before": "MẶT CHỊ VẪN MỜ",
+    "after": "TÊN VIẾT LẠI ĐƯỢC",
+    "effect": "vanish",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 13018,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Chỉ tiếc mặt chị Mai trong ảnh mờ như khói."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ nhớ giọng chị cười, không nhớ chị cao bao nhiêu. Tên viết lại được, khuôn mặt thì không còn nữa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Tối nay mẹ nấu chè đậu xanh, để bát cạnh ghế trống. Mẹ gọi tên chị, rồi gọi tên tôi, rõ ràng. Nhà mình, đủ tên rồi.",
+   "subtitle": "Tối nay mẹ nấu chè đậu xanh, để bát cạnh ghế trống.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "tender",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "CHÈ ĐẬU XANH",
+    "after": "ĐỦ TÊN RỒI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 13019,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tối nay mẹ nấu chè đậu xanh, để bát cạnh ghế trống."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ gọi tên chị, rồi gọi tên tôi, rõ ràng. Nhà mình, đủ tên rồi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  }
+ ]
+}

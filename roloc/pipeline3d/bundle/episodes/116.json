@@ -1,0 +1,717 @@
+{
+ "id": "116",
+ "slug": "116_thoi-gian-chay-nguoc",
+ "title": "Thời Gian Chạy Ngược",
+ "hook": "NAM VỪA ĐÁNH RĂNG XONG THÌ KEM ĐÁNH RĂNG T",
+ "rule": "LUẬT MỚI Ở ROLOC: THỜI GIAN CHẠY NGƯỢC",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "bedroom",
+   "narration": "Nam vừa đánh răng xong thì kem đánh răng tự quay lại tuýp, còn chiếc đồng hồ trên tường quay ngược nhanh đến mức kim.",
+   "subtitle": "Nam Vừa Đánh Răng Xong Thì Kem Đánh Răng T",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT MỚI Ở ROLOC: THỜI GIAN CHẠY NGƯỢC"
+  },
+  {
+   "id": "s02",
+   "env": "hallway",
+   "narration": "Mẹ bước dọc hành lang nhưng mỗi bước chân lại đưa bà lùi về vị trí cũ. Nam đứng nhìn.",
+   "subtitle": "Mẹ Bước Dọc Hành Lang Nhưng Mỗi Bước Chân",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư giải thích luật mới: thời gian sẽ chạy ngược từng đợt ngắn.",
+   "subtitle": "Ông Tư Giải Thích Luật Mới",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Linh vừa dọn xong bàn ăn thì bát đĩa tự quay về vị trí bừa bộn ban đầu. Nam cười thích thú.",
+   "subtitle": "Linh Vừa Dọn Xong Bàn Ăn Thì Bát Đĩa Tự Qu",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "house_front",
+   "narration": "Mẹ vừa khóa cửa xong, ổ khóa tự mở ra và chìa khóa quay lại túi của bà. Nam thử khóa lại nhiều lần nhưng kết quả vẫn.",
+   "subtitle": "Mẹ Vừa Khóa Cửa Xong, Ổ Khóa Tự Mở Ra Và C",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "street_day",
+   "narration": "Ngoài phố, một chiếc xe đạp chạy ngược lại phía sau dù người lái vẫn đạp về phía trước. Linh kéo Nam tránh sang lề.",
+   "subtitle": "Ngoài Phố, Một Chiếc Xe Đạp Chạy Ngược Lại",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s07",
+   "env": "market",
+   "narration": "Mẹ vừa trả tiền mua rau thì tiền tự quay lại ví, còn giỏ rau trở về sạp hàng. Linh phải giải thích mãi người bán mới.",
+   "subtitle": "Mẹ Vừa Trả Tiền Mua Rau Thì Tiền Tự Quay L",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "supermarket",
+   "narration": "Nam ăn hết chiếc bánh rồi thời gian chạy ngược, chiếc bánh nguyên vẹn trở lại trên tay cậu. Linh tức giận ngăn Nam ăn.",
+   "subtitle": "Nam Ăn Hết Chiếc Bánh Rồi Thời Gian Chạy N",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "classroom",
+   "narration": "Trong lớp học, bài viết của Linh tự xóa dần từng chữ một, quay về trang giấy trắng. Nam bật cười khi bài của mình.",
+   "subtitle": "Trong Lớp Học, Bài Viết Của Linh Tự Xóa Dầ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "bus_stop",
+   "narration": "Ở bến xe, chiếc xe vừa rời bến lại chạy ngược về vị trí cũ, hành khách bước xuống theo thứ tự ngược. Ông Tư bình tĩnh.",
+   "subtitle": "Ở Bến Xe, Chiếc Xe Vừa Rời Bến Lại Chạy Ng",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "forest",
+   "narration": "Trong rừng, dấu chân của Nam và Linh tự biến mất dần phía sau họ. Cả hai hoảng hốt vì không còn dấu vết để tìm đường.",
+   "subtitle": "Trong Rừng, Dấu Chân Của Nam Và Linh Tự Bi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true
+   }
+  },
+  {
+   "id": "s12",
+   "env": "clock_tower",
+   "narration": "Ông Tư nhận thấy thời gian chỉ chạy ngược khi chuông tháp đồng hồ vang lên. Nam ghi lại khoảng cách giữa các tiếng.",
+   "subtitle": "Ông Tư Nhận Thấy Thời Gian Chỉ Chạy Ngược",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s13",
+   "env": "bedroom",
+   "narration": "Mẹ mệt mỏi vì bữa cơm nấu xong cứ quay lại trạng thái nguyên liệu sống. Linh ôm Mẹ an ủi và đề nghị chờ luật kết thúc.",
+   "subtitle": "Mẹ Mệt Mỏi Vì Bữa Cơm Nấu Xong Cứ Quay Lại",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "hallway",
+   "narration": "Nam cố tình chạy thật nhanh dọc hành lang rồi để thời gian kéo mình quay lại điểm xuất phát. Linh tức giận vì cậu xem.",
+   "subtitle": "Nam Cố Tình Chạy Thật Nhanh Dọc Hành Lang",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Chiếc bình hoa vừa vỡ bỗng tự ghép lại nguyên vẹn trên bàn. Ông Tư cảnh báo mọi người tránh xa đồ vật sắc nhọn vì.",
+   "subtitle": "Chiếc Bình Hoa Vừa Vỡ Bỗng Tự Ghép Lại Ngu",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "house_front",
+   "narration": "Linh nhận ra những việc làm thật chậm sẽ ít bị hoàn tác hơn. Cả nhà bắt đầu di chuyển chậm rãi.",
+   "subtitle": "Linh Nhận Ra Những Việc Làm Thật Chậm Sẽ Í",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "street_day",
+   "narration": "Đợt chạy ngược mạnh nhất kéo Nam lùi nhanh về phía ngã tư đông xe. Linh và Mẹ giữ chặt tay cậu.",
+   "subtitle": "Đợt Chạy Ngược Mạnh Nhất Kéo Nam Lùi Nhanh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "clock_tower",
+   "narration": "Ông Tư yêu cầu mọi người bám chặt vào cột cổng tháp đồng hồ khi tiếng chuông cuối cùng vang lên. Nam dồn hết sức giữ.",
+   "subtitle": "Ông Tư Yêu Cầu Mọi Người Bám Chặt Vào Cột",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Khi thời gian chạy xuôi trở lại, mọi thứ trong nhà ổn định như cũ. Mẹ ôm Nam và Linh.",
+   "subtitle": "Khi Thời Gian Chạy Xuôi Trở Lại, Mọi Thứ T",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Nam hỏi khán giả: nếu thời gian chạy ngược mười phút, bạn sẽ quay lại sửa điều gì đầu tiên trong ngày hôm nay? Hãy comment nhé!",
+   "subtitle": "Nam Hỏi Khán Giả",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

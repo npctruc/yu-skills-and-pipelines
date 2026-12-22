@@ -1,0 +1,732 @@
+{
+ "id": "167",
+ "slug": "167_cay-moc-nguoc",
+ "title": "Cây Mọc Ngược",
+ "hook": "NAM PHÁT HIỆN CÂY CỐI TRONG ROLOC ĐANG MỌC",
+ "rule": "LUẬT: Mọi vật thể hữu cơ phải mọc theo hướng ngón tay người gần nhất",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "street_day",
+   "narration": "Nam phát hiện cây cối trong Roloc đang mọc ngược xuống lòng đất, còn những chiếc lá rơi lại bay lên trời khiến quảng trường hỗn loạn ngay.",
+   "subtitle": "Nam Phát Hiện Cây Cối Trong Roloc Đang Mọc",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "ruleCard": "LUẬT: Mọi vật thể hữu cơ phải mọc theo hướng ngón tay người gần nhất"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Linh kéo Nam tránh khỏi thân cây vừa bật khỏi mặt đường, trong khi Mẹ nhìn thấy rễ cây đang quấn quanh mái nhà của gia đình.",
+   "subtitle": "Linh Kéo Nam Tránh Khỏi Thân Cây Vừa Bật K",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư đọc luật mới của Roloc: mọi vật thể hữu cơ phải mọc theo hướng ngón tay người gần nhất, dù hướng đó trái tự nhiên.",
+   "subtitle": "Ông Tư Đọc Luật Mới Của Roloc",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "hallway",
+   "narration": "Nam thử chỉ lên trời, khiến bụi cỏ dưới chân lập tức mọc dựng đứng, còn cây cổ thụ bên cạnh nghiêng rễ về phía đám mây.",
+   "subtitle": "Nam Thử Chỉ Lên Trời",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "Mẹ yêu cầu mọi người không chỉ tay nữa, nhưng cơn gió mạnh khiến cánh tay Linh vô tình hướng về khu vườn sau căn nhà của họ.",
+   "subtitle": "Mẹ Yêu Cầu Mọi Người Không Chỉ Tay Nữa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "street_sunset",
+   "narration": "Cả nhóm chạy đến khu vườn, phát hiện những củ cà rốt đang mọc thành cột, còn dây leo quấn chặt cổng sắt như sợi dây thừng.",
+   "subtitle": "Cả Nhóm Chạy Đến Khu Vườn",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "market",
+   "narration": "Ông Tư nhận ra hiện tượng bắt đầu từ hạt giống phát sáng nằm dưới gốc cây đa, nơi từng bị sét đánh vào đêm hôm trước.",
+   "subtitle": "Ông Tư Nhận Ra Hiện Tượng Bắt Đầu Từ Hạt G",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "classroom",
+   "narration": "Linh dùng chiếc xẻng nhỏ đào quanh gốc cây, nhưng mỗi nhát cuốc khiến những rễ cây gần đó lập tức đổi hướng và trồi lên mặt đất.",
+   "subtitle": "Linh Dùng Chiếc Xẻng Nhỏ Đào Quanh Gốc Cây",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "supermarket",
+   "narration": "Nam phát hiện hạt giống đang phản chiếu hình ảnh khu rừng lộn ngược, nơi những thân cây mọc từ bầu trời xuống mặt đất Roloc ấy.",
+   "subtitle": "Nam Phát Hiện Hạt Giống Đang Phản Chiếu Hì",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "bus_stop",
+   "narration": "Mẹ tìm thấy trong nhà kho chiếc bình đất cũ, bên ngoài khắc biểu tượng bàn tay chỉ hướng giống hệt dấu hiệu trên hạt giống ấy.",
+   "subtitle": "Mẹ Tìm Thấy Trong Nhà Kho Chiếc Bình Đất C",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "forest",
+   "narration": "Ông Tư giải thích chiếc bình có thể giữ hạt giống lại, nhưng cần đặt nó đúng nơi đầu tiên hạt giống được gieo xuống Roloc.",
+   "subtitle": "Ông Tư Giải Thích Chiếc Bình Có Thể Giữ Hạ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "clock_tower",
+   "narration": "Cả nhóm lần theo những rễ cây phát sáng, đi qua quảng trường đang bị dây leo phủ kín và tiến đến khu đất trống cạnh trường.",
+   "subtitle": "Cả Nhóm Lần Theo Những Rễ Cây Phát Sáng",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s13",
+   "env": "living_room",
+   "narration": "Linh phát hiện chiếc hố tròn dưới nền đất, bên trong có dấu chân trẻ nhỏ cùng những chiếc lá bạc đang phát sáng yếu ớt đấy.",
+   "subtitle": "Linh Phát Hiện Chiếc Hố Tròn Dưới Nền Đất",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "hallway",
+   "narration": "Nam đặt hạt giống vào chiếc bình, nhưng nó lập tức rung lên khiến những thân cây quanh quảng trường đồng loạt quay về phía cả nhóm.",
+   "subtitle": "Nam Đặt Hạt Giống Vào Chiếc Bình",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "street_night",
+   "narration": "Mẹ giữ chặt chiếc bình, còn Ông Tư phát hiện biểu tượng trên thân bình đang dần biến mất như thể có thứ gì hút cạn năng lượng.",
+   "subtitle": "Mẹ Giữ Chặt Chiếc Bình",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "market",
+   "narration": "Ông Tư yêu cầu Nam chỉ tay xuống hố, nhưng cậu ngập ngừng vì những rễ cây bên dưới đang chuyển động như sinh vật khổng lồ vậy.",
+   "subtitle": "Ông Tư Yêu Cầu Nam Chỉ Tay Xuống Hố",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "clock_tower",
+   "narration": "Nam quyết định làm theo, khiến mặt đất nứt toác, hàng trăm rễ cây bật lên cuốn lấy chiếc bình và kéo cả nhóm sát miệng hố.",
+   "subtitle": "Nam Quyết Định Làm Theo",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s18",
+   "env": "clock_tower",
+   "narration": "Linh cùng Mẹ giữ Nam lại, còn Ông Tư xoay chiếc bình ngược chiều kim đồng hồ khiến hạt giống phát sáng rồi rơi xuống đáy hố.",
+   "subtitle": "Linh Cùng Mẹ Giữ Nam Lại",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Những thân cây lập tức mọc đúng chiều, khu vườn trở lại bình thường, nhưng chiếc lá bạc vẫn bay lơ lửng phía trên đầu Nam mãi.",
+   "subtitle": "Những Thân Cây Lập Tức Mọc Đúng Chiều",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Nam nhìn chiếc lá không chịu rơi xuống đất, theo bạn cả nhóm nên bắt lấy nó hay để mặc nó bay đi, hãy comment nhé.",
+   "subtitle": "Nam Nhìn Chiếc Lá Không Chịu Rơi Xuống Đất",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

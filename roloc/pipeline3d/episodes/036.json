@@ -1,0 +1,725 @@
+{
+ "id": "036",
+ "slug": "036_can-phong-khong-co-cua-ra",
+ "title": "Căn Phòng Không Có Cửa Ra",
+ "hook": "CĂN PHÒNG KHÔNG CỬA RA",
+ "rule": "LUẬT: THỪA NHẬN MỚI RA ĐƯỢC",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "bedroom",
+   "narration": "Linh sờ bức tường nơi từng có cửa. Linh: Cửa phòng mình biến mất rồi! Tường liền lại như chưa từng có cửa.",
+   "subtitle": "Căn Phòng Không Cửa Ra",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {},
+   "ruleCard": "LUẬT: THỪA NHẬN MỚI RA ĐƯỢC"
+  },
+  {
+   "id": "s02",
+   "env": "bedroom",
+   "narration": "Ông Tư xuất hiện trong gương. Ông Tư: Chào mừng đến phòng chờ của sự thật. Gương gợn sóng. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Phòng Chờ Sự Thật",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "banSao",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s03",
+   "env": "bedroom",
+   "narration": "bốn bức tường nhích vào một chút. Ông Tư: Luật 36: Phòng không cửa chỉ mở khi chủ nhân thừa nhận điều mình trốn tránh; mỗi lần nói dối, phòng nhỏ lại.",
+   "subtitle": "Luật 36: Thừa Nhận Mới Ra Được",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s04",
+   "env": "bedroom",
+   "narration": "Linh đập tường. Linh: Mình chẳng trốn tránh gì cả! Tường tiến gần hơn. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Lần Thử 1: Phủ Nhận",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "giường bị ép sát tường. Linh: Phòng đang nhỏ lại thật... Đồ vật kêu răng rắc. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Đã Mất: Không Gian",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s06",
+   "env": "bedroom",
+   "narration": "Linh ôm gối thú bông. Linh: Mình sợ bóng tối, được chưa? Đèn nhấp nháy. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Lần Thử 2: Thừa Nhận Một Phần",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s07",
+   "env": "bedroom",
+   "narration": "Linh cúi người tránh trần. Linh: Sao trần nhà thấp xuống? Trần hạ xuống. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Đã Mất: Chiều Cao Căn Phòng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s08",
+   "env": "bedroom",
+   "narration": "gương nứt hình số 13. Ông Tư: Ở Ông Tư, không có gì miễn phí. Vết nứt phát sáng. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Ở Mười Ba, Không Có Gì Miễn Phí",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s09",
+   "env": "bedroom",
+   "narration": "Linh nhìn cặp sách bị tường ép. Linh: Mình không muốn đi học nữa... Cặp sách phát tiếng thì thầm.",
+   "subtitle": "Điều Trốn Tránh Thứ Hai",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s10",
+   "env": "classroom",
+   "narration": "cả lớp cười, Linh cúi đầu. Bạn học: Linh lại đọc sai rồi! Tiếng cười vang vọng. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Ký Ức Bị Cười Nhạo",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle",
+     "job": "student"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s11",
+   "env": "bedroom",
+   "narration": "Linh chạm vào trán mình. Linh: Mình sợ bị cười nên giả ốm. Một vệt sáng xuất hiện trên tường. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Sự Thật Đầu Tiên",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s12",
+   "env": "bedroom",
+   "narration": "tiếng mẹ vọng qua tường. Mẹ: Linh ơi, con sao vậy? Tường rung theo tiếng gọi. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Mẹ Đang Ở Ngoài",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s13",
+   "env": "bedroom",
+   "narration": "Linh lấy ghế đập vào vệt sáng. Linh: Mình sẽ tự phá tường! Ghế vỡ, tường không xước. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Lần Thử 3: Phá Tường",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s14",
+   "env": "bedroom",
+   "narration": "Linh ngồi sụp xuống sàn. Linh: Không khí... khó thở quá. Căn phòng tối dần. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Đã Mất: Không Khí",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s15",
+   "env": "bedroom",
+   "narration": "Linh ôm gối khóc. Linh: Điều mình trốn nhất là... mình nghĩ mình không đủ giỏi. Vệt sáng mở rộng thành hình cánh cửa.",
+   "subtitle": "Sự Thật Sâu Nhất",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s16",
+   "env": "bedroom",
+   "narration": "cánh cửa sáng hé mở nửa chừng. Ông Tư: Cửa chỉ mở một nửa. Còn một điều nữa. Ánh sáng lọt qua khe cửa.",
+   "subtitle": "Còn Một Điều Nữa",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s17",
+   "env": "bedroom",
+   "narration": "Linh gõ lên cánh cửa sáng. Linh: Mình cần mẹ giúp, mình không tự làm được. Cánh cửa mở bung. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Cao Trào: Xin Giúp Đỡ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s18",
+   "env": "hallway",
+   "narration": "Linh lao ra ôm mẹ. Mẹ: Mẹ ở đây rồi. Ánh sáng hành lang tràn vào. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Cửa Đã Mở",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "hai mẹ con mở sách cùng đọc. Linh: Mẹ giúp con tập đọc nhé? Nắng ấm qua cửa sổ. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Không Ai Phải Tự Mình Mạnh Mẽ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Linh nhìn vào máy quay, cửa phòng mở phía sau. Linh: Bạn đang trốn tránh điều gì? Cánh cửa sáng nhẹ.",
+   "subtitle": "Comment: Điều Bạn Trốn Tránh",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  }
+ ]
+}

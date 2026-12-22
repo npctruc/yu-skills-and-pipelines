@@ -1,0 +1,716 @@
+{
+ "id": "064",
+ "slug": "064_am-thanh-co-hinh-dang",
+ "title": "Âm Thanh Có Hình Dạng",
+ "hook": "TIẾNG HÉT THÀNH BỨC TƯỜNG",
+ "rule": "LUẬT: Ở thị trấn này, âm thanh lớn nhất trong một khu vực sẽ hóa thành vật t",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "hallway",
+   "narration": "Nam: \"Chạy đi Linh! Tiếng hét của tớ vừa biến thành bức tường!\" Bức tường sóng âm trong suốt chặn ngang cả hành lang. Thật lạ!",
+   "subtitle": "Tiếng Hét Thành Bức Tường",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Ở thị trấn này, âm thanh lớn nhất trong một khu vực sẽ hóa thành vật t"
+  },
+  {
+   "id": "s02",
+   "env": "hallway",
+   "narration": "Linh: \"Cậu chỉ hét một tiếng thôi mà!\" Nam chạm tay vào tường, bàn tay lập tức bị đẩy ngược trở lại ngay. Thật kỳ lạ.",
+   "subtitle": "Âm Thanh Có Thể Chạm Được",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "hallway",
+   "narration": "Ông Tư vỗ tay, một khối vuông nhỏ xuất hiện rồi biến mất: \"Âm thanh lớn nhất sẽ hóa vật thể, càng lớn càng cứng!\"",
+   "subtitle": "Luật Âm Thanh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "hallway",
+   "narration": "Nam hít sâu định hét lớn hơn, Linh vội bịt miệng cậu: \"Đừng! Cậu sẽ tạo ra bức tường còn lớn hơn đấy!\" Thật kỳ lạ.",
+   "subtitle": "Đừng Hét!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "hallway",
+   "narration": "Nam vỗ tay một cái, tấm chắn nhỏ hình bàn tay xuất hiện: \"Thử tiếng vỗ tay xem sao, một cái thôi nhé Linh.\" Thật lạ!",
+   "subtitle": "Tiếng Vỗ Tay",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "hallway",
+   "narration": "Linh: \"Nó chắn đường rồi!\" Hai đứa cố đẩy tấm chắn nhưng nó không nhúc nhích, cứ đứng yên giữa hành lang hẹp. Thật kỳ lạ.",
+   "subtitle": "Âm Thanh Không Tự Tan",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "hallway",
+   "narration": "Nam gõ mạnh vào tường, khối âm thanh lớn hơn xuất hiện: \"Tiếng lớn phá cái cũ nhưng lại tạo thứ mới to hơn!\" Thật lạ!",
+   "subtitle": "Lớn Hơn = Cứng Hơn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "hallway",
+   "narration": "Linh nhìn các khối âm thanh xếp chồng khóa hết lối đi: \"Mình đang tự xây nhà tù cho chính mình rồi Nam ơi!\" Thật lạ!",
+   "subtitle": "Hành Lang Bị Khóa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "hallway",
+   "narration": "Linh ra hiệu im lặng, cả hai đứng bất động: \"Nếu mình không phát ra âm thanh nữa thì tường có tan không?\" Thật kỳ lạ.",
+   "subtitle": "Im Lặng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "hallway",
+   "narration": "Một tiếng tích tắc vang lên, bức tường xuất hiện vết nứt nhỏ: \"Nam nghe thấy không, tiếng gì đó rất khẽ kìa!\" Thật kỳ lạ.",
+   "subtitle": "Tiếng Nhỏ Nhất",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "hallway",
+   "narration": "Linh nhìn chiếc đồng hồ nhỏ cuối hành lang: \"Đó là tiếng đồng hồ, nhưng nó không phá nổi bức tường đâu Nam.\" Thật kỳ lạ.",
+   "subtitle": "Chưa Đủ Nhỏ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "hallway",
+   "narration": "Nam chỉ chiếc lá nhỏ dưới sàn, thì thầm thật khẽ: \"Âm thanh nhỏ nhất trong im lặng, có khi là lá rơi.\" Thật kỳ lạ.",
+   "subtitle": "Kẽ Hở",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "hallway",
+   "narration": "Nam nhẹ nhàng nhấc chiếc lá lên ngang tầm mắt: \"Tiếng lá chạm đất nhỏ hơn tiếng vỗ tay rất nhiều lần đấy Linh.\" Thật lạ!",
+   "subtitle": "Tiếng Lá Rơi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "hallway",
+   "narration": "Linh ra hiệu cả hai ngừng cử động, nín thở hoàn toàn: \"Phải tắt mọi tiếng động trước, kể cả tiếng thở của mình.\" Thật lạ!",
+   "subtitle": "Im Lặng Tuyệt Đối",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "hallway",
+   "narration": "Nam thả chiếc lá xuống nền, cả hai nín thở quan sát: chiếc lá rơi chậm rãi với âm thanh cực kỳ nhỏ bé. Thật lạ!",
+   "subtitle": "Đừng Phát Ra Tiếng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "hallway",
+   "narration": "Bức tường âm thanh tách ra một khe hở vừa đủ một người: \"Nó đang mở ra kìa Nam, một lối nhỏ thôi!\" Thật kỳ lạ.",
+   "subtitle": "Lối Thoát Xuất Hiện",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "hallway",
+   "narration": "Hai đứa bò qua khe hở, các khối âm thanh rung lên: \"Không được nói, thêm một tiếng lớn là khe đóng lại!\" Thật kỳ lạ.",
+   "subtitle": "Còn 5 Giây",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "hallway",
+   "narration": "Linh vừa qua khỏi khe, Nam làm rơi vòng tay nhưng kịp giữ lại trước khi nó chạm xuống sàn nhà lạnh lẽo. Thật kỳ lạ.",
+   "subtitle": "Đừng Để Rơi!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "hallway",
+   "narration": "Mẹ và Ông Tư nhìn bức tường dần tan biến: \"Hai đứa hiểu sức mạnh của sự im lặng rồi đấy các cháu.\" Thật kỳ lạ.",
+   "subtitle": "Im Lặng Đã Cứu Họ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 1.6,
+     "z": -3.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "hallway",
+   "narration": "Nam nhặt chiếc lá, bước đi thật nhẹ nhàng: \"Chỉ có một tiếng nhỏ để thoát hiểm, bạn sẽ chọn tiếng gì?\" Cả hai sững sờ.",
+   "subtitle": "Tiếng Nhỏ Nhất Là Gì?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": -1.6,
+     "z": -3.4,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

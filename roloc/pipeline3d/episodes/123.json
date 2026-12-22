@@ -1,0 +1,2613 @@
+{
+ "id": "123",
+ "slug": "123_cau-thang-truong-6-gio",
+ "title": "Cầu Thang 6 Giờ",
+ "hook": "ĐỪNG LÊN SAU 6 GIỜ",
+ "rule": "LUẬT: Sau 6 giờ tối, đừng lên cầu thang trường",
+ "philosophy": "Cầu thang vắng đáng sợ vì có đứa trẻ vẫn tin anh mình sẽ quay lại đón",
+ "philosophyScore": 8.7,
+ "pinnedComment": "Nếu tiếng bước nhỏ trên cầu thang là người chờ bạn, bạn chạy lên hay gọi bác bảo vệ?",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "school_hall",
+   "narration": "Ở thị trấn Mười Ba, đừng lên cầu thang trường sau 6 giờ. Nam lên chiếu nghỉ lúc 18:03, nghe tiếng bước nhỏ chạy xuống. Trên bậc mười ba, một hộp sữa còn ấm đặt ngay ngắn.",
+   "subtitle": "Ở thị trấn Mười Ba, đừng lên cầu thang trường sau 6 giờ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "scared",
+     "action": "freeze",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "freeze",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "emBe",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "footstep",
+    "label": "",
+    "before": "SAU 6 GIỜ",
+    "after": "HỘP SỮA CÒN ẤM",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12300,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở thị trấn Mười Ba, đừng lên cầu thang trường sau 6 giờ."
+    },
+    {
+     "at": 0.52,
+     "text": "Nam lên chiếu nghỉ lúc 18:03, nghe tiếng bước nhỏ chạy xuống. Trên bậc mười ba, một hộp sữa còn ấm đặt ngay ngắn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s02",
+   "env": "school_hall",
+   "narration": "Vì cầu thang trường sau 18 giờ đếm người còn chờ được đón. Đi lên đó, bạn nghe bước chân của người chờ mình. Mỗi bậc thang, tiếng bước ấy lại gần thêm một nhịp.",
+   "subtitle": "Vì cầu thang trường sau 18 giờ đếm người còn chờ được đón.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "guard"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "footstep",
+    "label": "",
+    "before": "NGƯỜI CHỜ ĐƯỢC ĐÓN",
+    "after": "GẦN THÊM MỘT NHỊP",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12301,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Vì cầu thang trường sau 18 giờ đếm người còn chờ được đón."
+    },
+    {
+     "at": 0.52,
+     "text": "Đi lên đó, bạn nghe bước chân của người chờ mình. Mỗi bậc thang, tiếng bước ấy lại gần thêm một nhịp."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s03",
+   "env": "school_hall",
+   "narration": "Cô lao công luôn quét cầu thang trước 18 giờ. Cô bảo sau giờ đó, trường chỉ còn tiếng của người chờ. Ba năm nay, cô chưa từng khóa cổng đúng giờ.",
+   "subtitle": "Cô lao công luôn quét cầu thang trước 18 giờ.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "tender",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.1,
+       "toZ": -1.85,
+       "endRy": 0.45
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "teacher"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "TRƯỚC 18 GIỜ",
+    "after": "CHƯA KHÓA CỔNG ĐÚNG GIỜ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12302,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cô lao công luôn quét cầu thang trước 18 giờ."
+    },
+    {
+     "at": 0.52,
+     "text": "Cô bảo sau giờ đó, trường chỉ còn tiếng của người chờ. Ba năm nay, cô chưa từng khóa cổng đúng giờ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s04",
+   "env": "street_sunset",
+   "narration": "Em gái tôi học lớp hai ở dãy nhà đối diện. Tôi hứa đón em lúc 17 giờ mỗi chiều. Nhưng đội tuyển tan muộn, tôi thường đến trễ mười lăm phút.",
+   "subtitle": "Em gái tôi học lớp hai ở dãy nhà đối diện.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "hesitant",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -2.2,
+       "toZ": -1.2,
+       "endRy": 0.35
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "emBe",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "HỨA 17 GIỜ",
+    "after": "TRỄ 15 PHÚT",
+    "effect": "count",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 12303,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Em gái tôi học lớp hai ở dãy nhà đối diện."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi hứa đón em lúc 17 giờ mỗi chiều. Nhưng đội tuyển tan muộn, tôi thường đến trễ mười lăm phút."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s05",
+   "env": "school_hall",
+   "narration": "18:05, tôi lên cầu thang dãy nhà của em gái. Đèn hành lang tắt, chỉ còn ánh sáng cuối ngày. Trên chiếu nghỉ, tôi nghe tiếng bước nhỏ chạy trốn.",
+   "subtitle": "18:05, tôi lên cầu thang dãy nhà của em gái.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "scared",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.7,
+       "toZ": -1.55,
+       "endRy": 0.65
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "emBe",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "footstep",
+    "label": "",
+    "before": "18:05",
+    "after": "TIẾNG BƯỚC NHỎ",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12304,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "18:05, tôi lên cầu thang dãy nhà của em gái."
+    },
+    {
+     "at": 0.52,
+     "text": "Đèn hành lang tắt, chỉ còn ánh sáng cuối ngày. Trên chiếu nghỉ, tôi nghe tiếng bước nhỏ chạy trốn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s06",
+   "env": "school_hall",
+   "narration": "Tôi gọi tên em ba lần, không ai trả lời. Bậc thang thứ bảy có một chiếc dép hồng nhỏ xíu. Chiếc dép còn lại nằm ở bậc thứ mười ba.",
+   "subtitle": "Tôi gọi tên em ba lần, không ai trả lời.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "worried",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "emBe",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "GỌI BA LẦN",
+    "after": "DÉP HỒNG BẬC 13",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12305,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi gọi tên em ba lần, không ai trả lời."
+    },
+    {
+     "at": 0.52,
+     "text": "Bậc thang thứ bảy có một chiếc dép hồng nhỏ xíu. Chiếc dép còn lại nằm ở bậc thứ mười ba."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s07",
+   "env": "school_hall",
+   "narration": "18:09, tiếng bước nhỏ vang lên từ tầng trên. Tôi chạy lên, lớp học nào cũng khóa chặt cửa. Trên bảng đen lớp em, phấn viết một dòng chữ nguệch ngoạc.",
+   "subtitle": "18:09, tiếng bước nhỏ vang lên từ tầng trên.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "scared",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.4,
+       "toZ": -1.3,
+       "endRy": 0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "emBe",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "18:09",
+    "after": "DÒNG CHỮ NGUỆCH NGOẠC",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12306,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "18:09, tiếng bước nhỏ vang lên từ tầng trên."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi chạy lên, lớp học nào cũng khóa chặt cửa. Trên bảng đen lớp em, phấn viết một dòng chữ nguệch ngoạc."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s08",
+   "env": "classroom",
+   "narration": "Dòng chữ chỉ có ba chữ: anh hai ơi. Bên dưới vẽ một ngôi nhà và hai người nắm tay. Tôi đứng im, nghe tim mình đập rất to.",
+   "subtitle": "Dòng chữ chỉ có ba chữ: anh hai ơi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "shock",
+     "action": "freeze",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "freeze",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "emBe",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "BA CHỮ",
+    "after": "ANH HAI ƠI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12307,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Dòng chữ chỉ có ba chữ: anh hai ơi."
+    },
+    {
+     "at": 0.52,
+     "text": "Bên dưới vẽ một ngôi nhà và hai người nắm tay. Tôi đứng im, nghe tim mình đập rất to."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s09",
+   "env": "school_hall",
+   "narration": "18:13, điện thoại tôi còn chín phần trăm pin. Mẹ nhắn hai tin, hỏi hai anh em về chưa. Tôi chưa dám trả lời, tay run cầm điện thoại.",
+   "subtitle": "18:13, điện thoại tôi còn chín phần trăm pin.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "worried",
+     "action": "phone",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "phone",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "phone",
+    "label": "",
+    "before": "18:13 PIN 9%",
+    "after": "2 TIN NHẮN",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12308,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "18:13, điện thoại tôi còn chín phần trăm pin."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ nhắn hai tin, hỏi hai anh em về chưa. Tôi chưa dám trả lời, tay run cầm điện thoại."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s10",
+   "env": "school_hall",
+   "narration": "Tiếng bước nhỏ lại vang lên sau lưng tôi. Tôi quay phắt lại, cầu thang trống trơn, gió lạnh. Hộp sữa trên bậc mười ba đã vơi đi một nửa.",
+   "subtitle": "Tiếng bước nhỏ lại vang lên sau lưng tôi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "scared",
+     "action": "turn",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "turn",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "emBe",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "cup",
+    "label": "",
+    "before": "SAU LƯNG TÔI",
+    "after": "HỘP SỮA VƠI MỘT NỬA",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12309,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tiếng bước nhỏ lại vang lên sau lưng tôi."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi quay phắt lại, cầu thang trống trơn, gió lạnh. Hộp sữa trên bậc mười ba đã vơi đi một nửa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s11",
+   "env": "school_hall",
+   "narration": "18:17, bác bảo vệ bắt đầu khóa cổng trường phía trước. Bác gọi vọng lên: còn ai trên đó không cháu. Tôi định trả lời, rồi nghe tiếng khóc rất khẽ.",
+   "subtitle": "18:17, bác bảo vệ bắt đầu khóa cổng trường phía trước.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "blank",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "vendor"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "hesitant",
+     "action": "freeze",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "freeze",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "18:17",
+    "after": "TIẾNG KHÓC RẤT KHẼ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12310,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "18:17, bác bảo vệ bắt đầu khóa cổng trường phía trước."
+    },
+    {
+     "at": 0.52,
+     "text": "Bác gọi vọng lên: còn ai trên đó không cháu. Tôi định trả lời, rồi nghe tiếng khóc rất khẽ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s12",
+   "env": "school_hall",
+   "narration": "Tiếng khóc phát ra từ góc khuất dưới cầu thang. Tôi cúi xuống, thấy một chiếc cặp hồng quen thuộc. Cặp của em gái tôi, khóa kéo mở hé một nửa.",
+   "subtitle": "Tiếng khóc phát ra từ góc khuất dưới cầu thang.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "hesitant",
+     "action": "kneel_look",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "kneel_look",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "emBe",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "box",
+    "label": "",
+    "before": "GÓC KHUẤT",
+    "after": "CẶP HỒNG QUEN THUỘC",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12311,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tiếng khóc phát ra từ góc khuất dưới cầu thang."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi cúi xuống, thấy một chiếc cặp hồng quen thuộc. Cặp của em gái tôi, khóa kéo mở hé một nửa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s13",
+   "env": "school_hall",
+   "narration": "Trong cặp có hộp bánh em để dành từ bữa xế. Bánh còn nguyên, kèm tờ giấy vẽ hình hai anh em. Em viết: phần của anh hai, đừng ăn hết nhé.",
+   "subtitle": "Trong cặp có hộp bánh em để dành từ bữa xế.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "sad",
+     "action": "kneel_look",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "kneel_look",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "emBe",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "HỘP BÁNH BỮA XẾ",
+    "after": "PHẦN CỦA ANH HAI",
+    "effect": "open",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12312,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Trong cặp có hộp bánh em để dành từ bữa xế."
+    },
+    {
+     "at": 0.52,
+     "text": "Bánh còn nguyên, kèm tờ giấy vẽ hình hai anh em. Em viết: phần của anh hai, đừng ăn hết nhé."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s14",
+   "env": "school_hall",
+   "narration": "Bác bảo vệ sắp khóa nốt cánh cổng phía sau trường. Tôi có thể chạy xuống gọi bác mở cửa ngay. Hoặc ngồi xuống bậc mười ba, chờ em tự bước ra.",
+   "subtitle": "Bác bảo vệ sắp khóa nốt cánh cổng phía sau trường.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "hesitant",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "student"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CỔNG PHÍA SAU",
+    "after": "BẬC MƯỜI BA",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12313,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bác bảo vệ sắp khóa nốt cánh cổng phía sau trường."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi có thể chạy xuống gọi bác mở cửa ngay. Hoặc ngồi xuống bậc mười ba, chờ em tự bước ra."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s15",
+   "env": "school_hall",
+   "narration": "Từ góc khuất, em gái tôi bò ra, mắt đỏ hoe. Em ôm hộp sữa, dép hồng chỉ còn một chiếc. Hóa ra tiếng bước nhỏ là của em.",
+   "subtitle": "Từ góc khuất, em gái tôi bò ra, mắt đỏ hoe.",
+   "chars": [
+    {
+     "who": "emBe",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "cry",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.1,
+       "toZ": -1.85,
+       "endRy": 0.45
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "scale": 0.62
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "shock",
+     "action": "freeze",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "freeze",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "footstep",
+    "label": "",
+    "before": "TIẾNG BƯỚC NHỎ",
+    "after": "LÀ CỦA EM",
+    "effect": "appear",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12314,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Từ góc khuất, em gái tôi bò ra, mắt đỏ hoe."
+    },
+    {
+     "at": 0.52,
+     "text": "Em ôm hộp sữa, dép hồng chỉ còn một chiếc. Hóa ra tiếng bước nhỏ là của em."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s16",
+   "env": "school_hall",
+   "narration": "Em bảo em chờ tôi từ 17 giờ đến giờ. Em trốn dưới cầu thang vì sợ bác bảo vệ đuổi về. Em sợ về một mình, mẹ sẽ biết tôi đón trễ.",
+   "subtitle": "Em bảo em chờ tôi từ 17 giờ đến giờ.",
+   "chars": [
+    {
+     "who": "emBe",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "sad",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "scale": 0.62
+    },
+    {
+     "who": "nam",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "sad",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "clock",
+    "label": "",
+    "before": "CHỜ TỪ 17 GIỜ",
+    "after": "SỢ MẸ BIẾT",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12315,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Em bảo em chờ tôi từ 17 giờ đến giờ."
+    },
+    {
+     "at": 0.52,
+     "text": "Em trốn dưới cầu thang vì sợ bác bảo vệ đuổi về. Em sợ về một mình, mẹ sẽ biết tôi đón trễ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s17",
+   "env": "school_hall",
+   "narration": "Cô lao công nói em đã chờ như vậy mười ba chiều. Em nhịn hộp sữa bữa xế, để dành phần bánh cho tôi. Vậy mà gặp tôi, em chỉ hỏi anh có mệt không.",
+   "subtitle": "Cô lao công nói em đã chờ như vậy mười ba chiều.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "bittersweet",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "guard"
+    },
+    {
+     "who": "emBe",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "tender",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "13 CHIỀU",
+    "after": "ĐỂ DÀNH PHẦN BÁNH",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12316,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cô lao công nói em đã chờ như vậy mười ba chiều."
+    },
+    {
+     "at": 0.52,
+     "text": "Em nhịn hộp sữa bữa xế, để dành phần bánh cho tôi. Vậy mà gặp tôi, em chỉ hỏi anh có mệt không."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s18",
+   "env": "school_hall",
+   "narration": "Tôi cõng em xuống cầu thang, tay cầm chiếc dép hồng. Hai anh em chia hộp bánh ngay trên bậc mười ba. Em cười, nước mắt còn dính trên má.",
+   "subtitle": "Tôi cõng em xuống cầu thang, tay cầm chiếc dép hồng.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "tender",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -2.05,
+       "endRy": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "emBe",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.6,
+       "toZ": -1.35,
+       "endRy": 0.6
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "BẬC MƯỜI BA",
+    "after": "CHIA HỘP BÁNH",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12317,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi cõng em xuống cầu thang, tay cầm chiếc dép hồng."
+    },
+    {
+     "at": 0.52,
+     "text": "Hai anh em chia hộp bánh ngay trên bậc mười ba. Em cười, nước mắt còn dính trên má."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s19",
+   "env": "street_sunset",
+   "narration": "Chiều hôm sau, tôi xin đội tuyển về sớm mười lăm phút. Tôi đứng ở cổng trường lúc 17 giờ đúng. Em gái chạy ra, dép hồng kêu lẹp xẹp.",
+   "subtitle": "Chiều hôm sau, tôi xin đội tuyển về sớm mười lăm phút.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "emBe",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.7,
+       "endRy": -0.55
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "17 GIỜ ĐÚNG",
+    "after": "DÉP HỒNG LẸP XẸP",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 12318,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Chiều hôm sau, tôi xin đội tuyển về sớm mười lăm phút."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi đứng ở cổng trường lúc 17 giờ đúng. Em gái chạy ra, dép hồng kêu lẹp xẹp."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s20",
+   "env": "school_hall",
+   "narration": "18 giờ, cầu thang trường lại vắng tanh. Trên bậc mười ba, không còn hộp sữa nào nữa. Lần này, tôi đến trước.",
+   "subtitle": "18 giờ, cầu thang trường lại vắng tanh.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "bittersweet",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.65,
+       "endRy": -0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "emBe",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.45,
+       "toZ": -1.25,
+       "endRy": 0.6
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "scale": 0.62
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "footstep",
+    "label": "",
+    "before": "18 GIỜ",
+    "after": "BẬC MƯỜI BA",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12319,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "18 giờ, cầu thang trường lại vắng tanh."
+    },
+    {
+     "at": 0.52,
+     "text": "Trên bậc mười ba, không còn hộp sữa nào nữa. Lần này, tôi đến trước."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,696 @@
+{
+ "id": "044",
+ "slug": "044_chiec-ghe-nghe-duoc-suy-nghi",
+ "title": "Chiếc Ghế Nghe Được Suy Nghĩ",
+ "hook": "GIỌNG NÓI PHÁT RA TỪ GHẾ TRỐNG",
+ "rule": "LUẬT: GHẾ NÓI THAY SUY NGHĨ NGƯỜI NGỒI",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "classroom",
+   "narration": "Linh: “Ai vừa nói tôi sẽ trượt kiểm tra?” Linh đứng bật dậy, cả lớp im lặng.",
+   "subtitle": "Giọng nói phát ra từ ghế trống",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   },
+   "ruleCard": "LUẬT: GHẾ NÓI THAY SUY NGHĨ NGƯỜI NGỒI"
+  },
+  {
+   "id": "s02",
+   "env": "classroom",
+   "narration": "Nam: “Ghế bên cạnh em tự rung.” Chiếc ghế trống rung nhẹ. Ở Mười Ba, những chuyện kỳ lạ chưa bao giờ đến một mình, và lần.",
+   "subtitle": "Ghế bên cạnh em tự rung.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "tremble"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s03",
+   "env": "hallway",
+   "narration": "Bà Tám: “Ngồi lên ghế ấy, suy nghĩ sẽ thành tiếng.” Bà Tám đặt tay lên lưng ghế.",
+   "subtitle": "Ngồi lên ghế ấy, suy nghĩ sẽ thành tiếng.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "classroom",
+   "narration": "Bạn học: “Tôi chưa học bài!” Bạn học ngồi xuống, ghế phát ra giọng của cậu.",
+   "subtitle": "Tôi chưa học bài!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "sit",
+     "job": "student"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s05",
+   "env": "classroom",
+   "narration": "Cả lớp: “Thật kìa!” Mọi người cười, tranh nhau thử. Không khí ở thị trấn Mười Ba bỗng lặng đi, như thể cả con phố đều đang.",
+   "subtitle": "Thật kìa!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "job": "student",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s06",
+   "env": "classroom",
+   "narration": "Linh: “Đừng ngồi nữa!” Linh kéo ghế ra góc. Ở Mười Ba, những chuyện kỳ lạ chưa bao giờ đến một mình, và lần này cũng vậy.",
+   "subtitle": "Đừng ngồi nữa!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s07",
+   "env": "classroom",
+   "narration": "Thầy giáo: “Ai nghĩ thầy chấm bài không công bằng?” Ghế phát ra suy nghĩ của một học sinh.",
+   "subtitle": "Ai nghĩ thầy chấm bài không công bằng?",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "job": "teacher",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s08",
+   "env": "hallway",
+   "narration": "Nam: “Ghế đang giữ lại mọi suy nghĩ.” Nam nghe tiếng thì thầm từ ghế.",
+   "subtitle": "Ghế đang giữ lại mọi suy nghĩ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s09",
+   "env": "living_room",
+   "narration": "Linh: “Nó theo em về nhà rồi.” Chiếc ghế xuất hiện trong phòng khách.",
+   "subtitle": "Nó theo em về nhà rồi.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "appear"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "living_room",
+   "narration": "Mẹ Linh: “Con đang giấu mẹ chuyện gì?” Ghế phát ra suy nghĩ Linh muốn bỏ học nhạc.",
+   "subtitle": "Con đang giấu mẹ chuyện gì?",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s11",
+   "env": "bedroom",
+   "narration": "Linh: “Mình không muốn ai nghe nữa.” Linh trùm chăn lên ghế. Mọi ánh mắt xung quanh đều đổ dồn về phía họ, còn tiếng chuông tháp.",
+   "subtitle": "Mình không muốn ai nghe nữa.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "market",
+   "narration": "Nam: “Ghế này từng thuộc về một thẩm phán.” Nam tìm thấy dấu khắc dưới ghế.",
+   "subtitle": "Ghế này từng thuộc về một thẩm phán.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s13",
+   "env": "street_day",
+   "narration": "Bà Tám: “Nó chỉ im khi người ngồi nói thật bằng miệng.” Bà Tám chỉ vào Linh.",
+   "subtitle": "Nó chỉ im khi người ngồi nói thật bằng…",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s14",
+   "env": "classroom",
+   "narration": "Linh: “Em sợ làm mẹ thất vọng.” Linh ngồi lên ghế và tự nói thành tiếng.",
+   "subtitle": "Em sợ làm mẹ thất vọng.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "sit"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s15",
+   "env": "classroom",
+   "narration": "Bạn học: “Tớ cũng sợ.” Từng người đứng lên chia sẻ. Mọi ánh mắt xung quanh đều đổ dồn về phía họ, còn tiếng chuông tháp đồng.",
+   "subtitle": "Tớ cũng sợ.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "job": "student",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s16",
+   "env": "classroom",
+   "narration": "Thầy giáo: “Thầy cũng từng sợ bị học trò ghét.” Thầy ngồi lên ghế, ghế im lặng.",
+   "subtitle": "Thầy cũng từng sợ bị học trò ghét.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "sit",
+     "job": "teacher"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s17",
+   "env": "hallway",
+   "narration": "Linh: “Còn một giọng chưa nói.” Ghế phát ra giọng Linh tương lai cầu cứu.",
+   "subtitle": "“Đừng để tôi biến mất”",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "classroom",
+   "narration": "Linh: “Tôi sẽ nhớ nỗi sợ này để không trốn tránh.” Linh đặt tay lên ghế, một sợi tóc bạc xuất hiện.",
+   "subtitle": "Ở MƯỜI BA, KHÔNG CÓ GÌ MIỄN PHÍ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "appear"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s19",
+   "env": "classroom",
+   "narration": "Nam: “Nó im rồi.” Chiếc ghế trở thành ghế thường. Mọi ánh mắt xung quanh đều đổ dồn về phía họ, còn tiếng chuông tháp đồng hồ.",
+   "subtitle": "Nó im rồi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s20",
+   "env": "classroom",
+   "narration": "Linh: “Nếu ghế nói ra suy nghĩ của bạn, bạn dám ngồi không?” Ghế trống tự xoay về phía máy quay.",
+   "subtitle": "Nếu ghế nói ra suy nghĩ của bạn, bạn dám…",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "turn",
+     "toRy": 2.6,
+     "at": 0.3,
+     "span": 0.45
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  }
+ ]
+}

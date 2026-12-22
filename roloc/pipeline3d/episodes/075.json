@@ -1,0 +1,1018 @@
+{
+ "id": "075",
+ "slug": "075_cuoi-la-bay-len",
+ "title": "Cười Là Bay Lên",
+ "hook": "CƯỜI LÀ BAY?!",
+ "rule": "LUẬT: Ai cười thành tiếng ở Roloc sẽ bay lên khỏi mặt đất; cười càng to bay ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Linh: “Ha ha!” Nam: “Linh, cậu bay rồi! Linh cười, người nhấc khỏi ghế. Linh lơ lửng, bong bóng bay.",
+   "subtitle": "Cười Là Bay?!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Ai cười thành tiếng ở Roloc sẽ bay lên khỏi mặt đất; cười càng to bay ",
+   "event": {
+    "kind": "balloon",
+    "label": "CƯỜI LÀ BAY",
+    "before": "CHÂN CHẠM ĐẤT",
+    "after": "BAY LÊN!",
+    "effect": "float",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Mẹ: “Con xuống ngay!” Linh: “Con không nín cười được! Linh bay chạm trần nhà. Trần nhà rung nhẹ.",
+   "subtitle": "Chạm Trần Rồi!",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "balloon",
+    "label": "CƯỜI LÀ BAY",
+    "before": "BAY LÊN!",
+    "after": "CHÂN CHẠM ĐẤT",
+    "effect": "fall",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Ông Tư: “Luật hôm nay: cười thành tiếng là bay lên! Ông Tư giữ dây buộc vào chân Linh. Bảng luật có hình bong bóng.",
+   "subtitle": "Luật Cười Bay",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "balloon",
+    "label": "CƯỜI LÀ BAY",
+    "before": "LUẬT MỚI!",
+    "after": "BAY LÊN!",
+    "effect": "float",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "classroom",
+   "narration": "Nam: “Cấm kể chuyện cười.” Linh: “Tớ nghiêm túc đây. Cả lớp mặt nghiêm như tượng. Không khí căng thẳng.",
+   "subtitle": "Cấm Cười",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "classroom",
+   "narration": "Linh: “Tóc cậu dính phấn kìa… hi hi.” Nam: “Đừng cười! Linh nhấc nhẹ khỏi ghế. Ghế rung.",
+   "subtitle": "Sắp Bay!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI THẬT: TÓC XẸP",
+    "after": "NÓI DỐI: TÓC DỰNG!",
+    "effect": "grow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "supermarket",
+   "narration": "Mẹ: “Đừng làm mẹ cười.” Nam: “Con im lặng đây. Hai mẹ con đi như robot. Tiếng máy móc.",
+   "subtitle": "Đi Như Robot",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "balloon",
+    "label": "CƯỜI LÀ BAY",
+    "before": "BAY LÊN!",
+    "after": "CHÂN CHẠM ĐẤT",
+    "effect": "fall",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "market",
+   "narration": "Ông Tư: “Cháu thấy con gà này buồn cười không?” Linh: “Ông đừng chọc cháu! Gà đội mũ, Linh cố nín cười. Gà kêu cục tác.",
+   "subtitle": "Gà Đội Mũ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "balloon",
+    "label": "CƯỜI LÀ BAY",
+    "before": "BAY LÊN!",
+    "after": "CHÂN CHẠM ĐẤT",
+    "effect": "fall",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "hallway",
+   "narration": "Nam: “Buộc dây vào cặp đi.” Linh: “Như diều vậy! Linh bay lên, Nam giữ dây như thả diều. Dây căng, gió thổi.",
+   "subtitle": "Thả Diều Linh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "forest",
+   "narration": "Linh: “Bay trên rừng đẹp quá!” Nam: “Cười nhỏ thôi kẻo bay xa! Linh bay trên ngọn cây, Nam chạy theo giữ dây.",
+   "subtitle": "Bay Trên Rừng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog"
+   },
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "bus_stop",
+   "narration": "Mẹ: “Xuống xe buýt không được cười.” Linh: “Dạ, con nín đây. Cả ba mặt nghiêm lên xe. Hành khách nhìn lạ.",
+   "subtitle": "Mặt Nghiêm Lên Xe",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "balloon",
+    "label": "CƯỜI LÀ BAY",
+    "before": "BAY LÊN!",
+    "after": "CHÂN CHẠM ĐẤT",
+    "effect": "fall",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "street_day",
+   "narration": "Ông Tư: “Ta kể chuyện cười nhé?” Nam: “Ông ơi đừng! Ông Tư nháy mắt, Nam bịt tai. Dấu hỏi bay.",
+   "subtitle": "Ông Tư Chọc Cười",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "balloon",
+    "label": "CƯỜI LÀ BAY",
+    "before": "CHÂN CHẠM ĐẤT",
+    "after": "BAY LÊN!",
+    "effect": "float",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "bedroom",
+   "narration": "Linh: “Nghĩ chuyện buồn đi.” Nam: “Bài kiểm tra ngày mai… Hai đứa mặt buồn, chân chạm đất. Mây đen nhỏ.",
+   "subtitle": "Nghĩ Buồn Để Hạ Cánh",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "CHIẾC GHẾ",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI XUỐNG!",
+    "effect": "shake",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "clock_tower",
+   "narration": "Ông Tư: “Ai cười to nhất sẽ bay tới đỉnh tháp.” Linh: “Thử không Nam? Ba người nhìn đỉnh tháp cao. Đỉnh tháp phát sáng.",
+   "subtitle": "Bay Tới Đỉnh Tháp?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "balloon",
+    "label": "CƯỜI LÀ BAY",
+    "before": "CHÂN CHẠM ĐẤT",
+    "after": "BAY LÊN!",
+    "effect": "float",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "house_front",
+   "narration": "Mẹ: “Mẹ làm bánh, đừng cười khi ăn.” Linh: “Bánh ngon quá, hi hi! Linh bay lên cùng miếng bánh. Bánh lơ lửng.",
+   "subtitle": "Bánh Bay",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Nam: “Con kể chuyện này mẹ đừng cười nhé.” Mẹ: “Mẹ nghiêm túc. Nam kể, Mẹ cố giữ mặt nghiêm. Đồng hồ đếm giây.",
+   "subtitle": "Thử Thách Nín Cười",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "clock",
+    "label": "ĐỒNG HỒ",
+    "before": "CHƯA TỚI GIỜ",
+    "after": "ĐÚNG GIỜ!",
+    "effect": "count",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "street_day",
+   "narration": "Linh: “Gió mạnh quá!” Nam: “Giữ dây chặt vào! Gió thổi Linh bay xa, Nam kéo dây. Lá cuốn xoáy.",
+   "subtitle": "Gió Mạnh!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "balloon",
+    "label": "CƯỜI LÀ BAY",
+    "before": "CHÂN CHẠM ĐẤT",
+    "after": "BAY LÊN!",
+    "effect": "float",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "clock_tower",
+   "narration": "Linh: “Ha ha ha!” Nam: “Linh bay tới đỉnh tháp rồi! Linh cười to, bay vút lên đỉnh tháp. Quay chậm, mây trôi.",
+   "subtitle": "Cao Trào: Bay Lên Đỉnh Tháp",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "balloon",
+    "label": "CƯỜI LÀ BAY",
+    "before": "CHÂN CHẠM ĐẤT",
+    "after": "BAY LÊN!",
+    "effect": "float",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "clock_tower",
+   "narration": "Nam: “Nghĩ bài kiểm tra đi!” Linh: “Ừ… con hạ xuống đây. Linh nín cười, từ từ hạ xuống. Dù nhỏ mở ra.",
+   "subtitle": "Hạ Cánh An Toàn",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "balloon",
+    "label": "CƯỜI LÀ BAY",
+    "before": "BAY LÊN!",
+    "after": "CHÂN CHẠM ĐẤT",
+    "effect": "fall",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Ông Tư: “Cười là liều thuốc, nhưng hôm nay hơi quá liều. Cả nhà cười nhẹ, chân vẫn chạm đất vì luật sắp hết.",
+   "subtitle": "Cười Vừa Đủ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "balloon",
+    "label": "CƯỜI LÀ BAY",
+    "before": "BAY LÊN!",
+    "after": "CHÂN CHẠM ĐẤT",
+    "effect": "fall",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Nam: “Nếu cười là bay lên, bạn có dám cười to không? Comment nhé! Chỉ vào camera, nhấc nhẹ. Bong bóng bay.",
+   "subtitle": "Comment: Dám Cười To?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "balloon",
+    "label": "CƯỜI LÀ BAY",
+    "before": "CHÂN CHẠM ĐẤT",
+    "after": "BAY LÊN!",
+    "effect": "float",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  }
+ ]
+}

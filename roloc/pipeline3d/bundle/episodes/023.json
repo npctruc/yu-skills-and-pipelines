@@ -1,0 +1,692 @@
+{
+ "id": "023",
+ "slug": "023_nham-mat-la-gap",
+ "title": "Nhắm mắt là gặp",
+ "hook": "NAM MỞ MẮT, ĐIỆN THOẠI HIỆN “7 NGÀY SAU”!",
+ "rule": "LUẬT: NHẮM MẮT MƯỜI GIÂY LÀ GẶP NGƯỜI NHỚ NHẤT",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "bedroom",
+   "narration": "Nam mở mắt, điện thoại hiện “7 ngày sau”. Cậu ngồi bật dậy, tim đập thình thịch, phòng vẫn tối om như cũ.",
+   "subtitle": "Điện thoại hiện: 7 ngày sau!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "phone"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "7 NGÀY SAU",
+    "priceX": 2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     2.3,
+     1.75,
+     -2.2
+    ]
+   },
+   "ruleCard": "LUẬT: NHẮM MẮT MƯỜI GIÂY LÀ GẶP NGƯỜI NHỚ NHẤT"
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Linh đứng ngoài cửa, mắt sưng húp: “Cậu ngủ một tuần rồi đó! Cả thị trấn đi tìm cậu khắp nơi luôn!”",
+   "subtitle": "Cậu ngủ một tuần rồi!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư giải thích: nhắm mắt mười giây là gặp người mình nhớ nhất trong phòng trắng, nhưng ngoài đời trôi mất một ngày.",
+   "subtitle": "Nhắm mắt là gặp, mất một ngày",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 2.7,
+     "z": -2.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s04",
+   "env": "bedroom",
+   "narration": "Đêm đó Nam nằm nhắm mắt đếm thầm: một, hai, ba... Đến mười, tiếng quạt bỗng im bặt, không gian trắng xóa hiện ra.",
+   "subtitle": "Một, hai, ba... đến mười",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "freeze"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "ĐẾM: 3",
+    "priceX": 2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     2.3,
+     1.75,
+     -2.2
+    ],
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "ĐẾM: 3"
+     },
+     {
+      "at_frac": 0.5,
+      "text": "ĐẾM: 7"
+     },
+     {
+      "at_frac": 0.85,
+      "text": "ĐẾM: 10"
+     }
+    ]
+   },
+   "flicker": true
+  },
+  {
+   "id": "s05",
+   "env": "hallway",
+   "narration": "Trong phòng trắng, ông nội đã mất ngồi mỉm cười: “Cháu lớn nhanh quá, lại đây ông xem nào, Nam của ông.”",
+   "subtitle": "Ông nội trong phòng trắng",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "job": "farmer",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s06",
+   "env": "hallway",
+   "narration": "Ông kể chuyện ngày xưa, Nam cười rồi khóc. Ở đây không có đồng hồ, chỉ có giọng ông ấm như nắng sớm.",
+   "subtitle": "Giọng ông ấm như nắng sớm",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "job": "farmer",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s07",
+   "env": "house_front",
+   "narration": "Nam mở mắt, trời đã sáng hôm sau. Linh chờ ngoài cổng từ sớm, cầm hai ổ bánh mì nguội ngắt, mặt buồn thiu.",
+   "subtitle": "Linh chờ từ sớm, bánh nguội ngắt",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "bedroom",
+   "narration": "Nam hứa không nhắm mắt nữa. Nhưng đêm xuống, nỗi nhớ ông lại cồn cào, cậu đếm đến mười lúc nào không hay.",
+   "subtitle": "Nỗi nhớ lại cồn cào...",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "freeze"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "flicker": true
+  },
+  {
+   "id": "s09",
+   "env": "hallway",
+   "narration": "Lần này ông nội khỏe hơn, trẻ hơn, còn rủ Nam chơi cờ. Nam thắng một ván, ông cười ha hả vỗ đùi.",
+   "subtitle": "Ông rủ Nam chơi cờ",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "wave",
+     "job": "farmer",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s10",
+   "env": "living_room",
+   "narration": "Ngoài đời, mẹ ngồi bên giường Nam khóc, sinh nhật mẹ trôi qua lặng lẽ, bài kiểm tra cũng bị bỏ lỡ luôn.",
+   "subtitle": "Sinh nhật mẹ trôi qua lặng lẽ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "sit"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s11",
+   "env": "street_day",
+   "narration": "Linh giận đến run giọng: “Cậu cứ bỏ rơi người còn sống để thăm người đã mất, cậu có biết tụi tớ lo không?”",
+   "subtitle": "Cậu bỏ rơi người còn sống!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "back_away",
+     "at": 0.3,
+     "span": 0.5,
+     "dist": 1.6
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "living_room",
+   "narration": "Lần sau vào phòng trắng, nơi đó có thêm giường, bàn ăn, như một căn nhà nhỏ đang chờ Nam ở lại hẳn.",
+   "subtitle": "Phòng trắng thành căn nhà nhỏ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle",
+     "job": "farmer"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "flicker": true
+  },
+  {
+   "id": "s13",
+   "env": "living_room",
+   "narration": "Ông nội bỗng nói những chuyện ông thật chưa từng biết, rồi lặp lại một câu ba lần, y hệt từng chữ một.",
+   "subtitle": "Ông lặp lại một câu ba lần...",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "job": "farmer",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "flicker": true
+  },
+  {
+   "id": "s14",
+   "env": "hallway",
+   "narration": "Nam lạnh sống lưng: người trong phòng không phải ông, mà là ký ức của cậu, đang học cách giữ cậu ở lại.",
+   "subtitle": "Đó là ký ức đang giữ cậu lại",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "tremble"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smug",
+     "action": "idle",
+     "job": "farmer"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "shake": 0.03,
+   "shakeAt": 0.55
+  },
+  {
+   "id": "s15",
+   "env": "hallway",
+   "narration": "Cánh cửa biến mất. “Ông” mỉm cười hiền lành: “Ở lại đi cháu, ngoài kia có gì vui đâu mà về chứ?”",
+   "subtitle": "Ở lại đi cháu...",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "job": "farmer",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "at": 0.3,
+     "span": 0.5,
+     "dist": 1.6
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "shake": 0.04,
+   "shakeAt": 0.4,
+   "flicker": true
+  },
+  {
+   "id": "s16",
+   "env": "hallway",
+   "narration": "Nam khóc nấc, nhưng giọng ông thật vang lên trong đầu: đừng thăm người đã mất bằng cách bỏ rơi người còn sống.",
+   "subtitle": "Đừng bỏ rơi người còn sống",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "tremble"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "vanish",
+     "job": "farmer",
+     "at": 0.45
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s17",
+   "env": "street_dawn",
+   "narration": "Nam mở choàng mắt, chạy một mạch đi tìm Linh giữa trời sớm, vừa chạy vừa gọi tên cô khắp con phố vắng.",
+   "subtitle": "Nam chạy đi tìm Linh!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "walk",
+     "toX": -1.15,
+     "endRy": 0.3,
+     "at": 0.05,
+     "span": 0.7
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "bus_stop",
+   "narration": "Linh đứng ở trạm xe, Nam thở hổn hển: “Xin lỗi cậu. Từ nay tớ sẽ ở đây, thật sự ở đây với cậu.”",
+   "subtitle": "Từ nay tớ sẽ ở đây với cậu",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s19",
+   "env": "street_sunset",
+   "narration": "Chiều đó Nam kể cho Linh nghe về ông nội, kể thật lâu. Nỗi nhớ vẫn còn, nhưng không còn nuốt mất ngày của cậu nữa.",
+   "subtitle": "Nỗi nhớ không nuốt mất ngày nữa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s20",
+   "env": "street_sunset",
+   "narration": "Nếu nhắm mắt mười giây gặp được người nhớ nhất, nhưng mất một ngày thật, bạn có dám nhắm mắt không? Comment nhé!",
+   "subtitle": "Bạn có dám nhắm mắt không?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  }
+ ]
+}

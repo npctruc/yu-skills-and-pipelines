@@ -1,0 +1,2966 @@
+{
+ "id": "126",
+ "slug": "126_vach-nuoc-mat",
+ "title": "Vạch Nước Mắt",
+ "hook": "MẸ CÒN HAI VẠCH",
+ "rule": "LUẬT: Khóc một lần, vạch má tụt một nấc, hết vạch hết khóc",
+ "philosophy": "Nước mắt không cạn vì khóc nhiều, nó cạn vì khóc một mình; để dành nước mắt cho ngày buồn nhất chỉ làm mình quên mất cách khóc đúng ngày đó",
+ "philosophyScore": 8.7,
+ "pinnedComment": "Bạn đang để dành nước mắt cho ngày nào: một ngày buồn chưa tới, hay bạn sẽ khóc cho ngày buồn hôm nay?",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "market",
+   "narration": "Ở thị trấn Mười Ba, ai cũng có vạch nước mắt trên má. Mẹ còn hai vạch, hai vệt mờ dưới mắt trái. Mẹ vẫn cười, xách giỏ rau đi giữa buổi chợ đông.",
+   "subtitle": "Ở thị trấn Mười Ba, ai cũng có vạch nước mắt trên má.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.7,
+       "endRy": -0.55
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "basket",
+    "label": "",
+    "before": "MẸ CÒN 2 VẠCH",
+    "after": "HAI VỆT MỜ",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 12600,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở thị trấn Mười Ba, ai cũng có vạch nước mắt trên má."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ còn hai vạch, hai vệt mờ dưới mắt trái. Mẹ vẫn cười, xách giỏ rau đi giữa buổi chợ đông."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1260,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 2,
+    "from": 2,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s02",
+   "env": "street_day",
+   "narration": "Khóc một lần, vạch trên má tụt một nấc. Hết vạch thì không khóc được nữa, mắt khô hẳn. Ông Tư không còn vạch nào từ mười năm trước.",
+   "subtitle": "Khóc một lần, vạch trên má tụt một nấc.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "ÔNG CÒN 0 VẠCH",
+    "after": "MƯỜI NĂM MẮT KHÔ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 12601,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Khóc một lần, vạch trên má tụt một nấc."
+    },
+    {
+     "at": 0.52,
+     "text": "Hết vạch thì không khóc được nữa, mắt khô hẳn. Ông Tư không còn vạch nào từ mười năm trước."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1261,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 0,
+    "from": 0,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s03",
+   "env": "classroom",
+   "narration": "Linh khóc một mình ở góc lớp vì điểm kém. Vạch của Linh tụt còn tám, mắt Linh đỏ hoe. Cả lớp nhìn vạch trên má Linh mà im lặng.",
+   "subtitle": "Linh khóc một mình ở góc lớp vì điểm kém.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cry",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "npc",
+     "x": 0.7,
+     "z": -2.2,
+     "ry": -0.4,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "LINH CÒN 8 VẠCH",
+    "after": "KHÓC MỘT MÌNH",
+    "effect": "fall",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12602,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh khóc một mình ở góc lớp vì điểm kém."
+    },
+    {
+     "at": 0.52,
+     "text": "Vạch của Linh tụt còn tám, mắt Linh đỏ hoe. Cả lớp nhìn vạch trên má Linh mà im lặng."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1262,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 8,
+    "from": 9,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Còn tôi thì chỉ còn bốn vạch trên má. Từ nhỏ tôi khóc dễ, bạn bè trêu là mít ướt. Tôi quyết giữ bốn vạch này cho ngày thật buồn.",
+   "subtitle": "Còn tôi thì chỉ còn bốn vạch trên má.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "hesitant",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "tender",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "TÔI CÒN 4 VẠCH",
+    "after": "GIỮ CHO NGÀY THẬT BUỒN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12603,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Còn tôi thì chỉ còn bốn vạch trên má."
+    },
+    {
+     "at": 0.52,
+     "text": "Từ nhỏ tôi khóc dễ, bạn bè trêu là mít ướt. Tôi quyết giữ bốn vạch này cho ngày thật buồn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 4,
+    "from": 4,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Bà nội ốm nặng, nằm viện đã ba tuần rồi. Tôi sợ ngày bà mất, mình không còn vạch nào. Tôi giữ bốn vạch này, không khóc chuyện nhỏ nữa.",
+   "subtitle": "Bà nội ốm nặng, nằm viện đã ba tuần rồi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "worried",
+     "action": "phone",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "phone",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "phone",
+    "label": "",
+    "before": "GIỮ 4 VẠCH",
+    "after": "BÀ ỐM BA TUẦN",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12604,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bà nội ốm nặng, nằm viện đã ba tuần rồi."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi sợ ngày bà mất, mình không còn vạch nào. Tôi giữ bốn vạch này, không khóc chuyện nhỏ nữa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 4,
+    "from": 4,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s06",
+   "env": "school_hall",
+   "narration": "Bạn thân nói xấu tôi, cả lớp đều biết hết. Tôi nén nước mắt, vạch vẫn bốn, cổ họng nghẹn. Đêm đó tôi nằm nghĩ mãi, không ngủ được.",
+   "subtitle": "Bạn thân nói xấu tôi, cả lớp đều biết hết.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "freeze",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "freeze",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "npc",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "vendor"
+    },
+    {
+     "who": "linh",
+     "x": 0.2,
+     "z": -1.7,
+     "ry": -0.6,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "VẪN 4 VẠCH",
+    "after": "NÉN NƯỚC MẮT",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12605,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bạn thân nói xấu tôi, cả lớp đều biết hết."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi nén nước mắt, vạch vẫn bốn, cổ họng nghẹn. Đêm đó tôi nằm nghĩ mãi, không ngủ được."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1265,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 4,
+    "from": 4,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s07",
+   "env": "living_room",
+   "narration": "Đêm nay mẹ khóc một mình trong bếp vì mệt. Vạch của mẹ tụt còn một, mẹ vội lau mắt. Tôi nghe thấy, sợ khóc theo nên đứng ngoài cửa.",
+   "subtitle": "Đêm nay mẹ khóc một mình trong bếp vì mệt.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cry",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "hesitant",
+     "action": "freeze",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "freeze",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "MẸ CÒN 1 VẠCH",
+    "after": "KHÓC MỘT MÌNH",
+    "effect": "fall",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12606,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Đêm nay mẹ khóc một mình trong bếp vì mệt."
+    },
+    {
+     "at": 0.52,
+     "text": "Vạch của mẹ tụt còn một, mẹ vội lau mắt. Tôi nghe thấy, sợ khóc theo nên đứng ngoài cửa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 1,
+    "from": 2,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s08",
+   "env": "street_sunset",
+   "narration": "Linh khóc một mình sau trường vì cãi nhau với bạn. Vạch Linh tụt còn bảy, Linh bảo khóc xong nhẹ hẳn. Tôi nhìn bảy vạch của Linh mà thấy ghen.",
+   "subtitle": "Linh khóc một mình sau trường vì cãi nhau với bạn.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cry",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "LINH CÒN 7 VẠCH",
+    "after": "KHÓC XONG NHẸ HẲN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 12607,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh khóc một mình sau trường vì cãi nhau với bạn."
+    },
+    {
+     "at": 0.52,
+     "text": "Vạch Linh tụt còn bảy, Linh bảo khóc xong nhẹ hẳn. Tôi nhìn bảy vạch của Linh mà thấy ghen."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1267,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 7,
+    "from": 8,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s09",
+   "env": "bedroom",
+   "narration": "Tôi nhìn ảnh bà nội trên bàn, suýt khóc thành tiếng. Tôi giữ được bốn vạch, cười gượng với mẹ. Mẹ nhìn má tôi rất lâu, không hỏi gì thêm nữa.",
+   "subtitle": "Tôi nhìn ảnh bà nội trên bàn, suýt khóc thành tiếng.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "sad",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "me",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "VẪN 4 VẠCH",
+    "after": "CƯỜI GƯỢNG VỚI MẸ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "lampGlow",
+    "books"
+   ],
+   "detailSeed": 12608,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi nhìn ảnh bà nội trên bàn, suýt khóc thành tiếng."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi giữ được bốn vạch, cười gượng với mẹ. Mẹ nhìn má tôi rất lâu, không hỏi gì thêm nữa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 4,
+    "from": 4,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s10",
+   "env": "hallway",
+   "narration": "Trong bệnh viện, mẹ ngồi cạnh giường bà cả đêm. Mẹ còn một vạch, mẹ dành vạch cuối cho bà. Tôi nắm tay bà, bà cười, tay bà lạnh.",
+   "subtitle": "Trong bệnh viện, mẹ ngồi cạnh giường bà cả đêm.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "npc",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "sleepy",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "job": "farmer"
+    },
+    {
+     "who": "nam",
+     "x": -0.2,
+     "z": -2.45,
+     "ry": -0.45,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "MẸ CÒN 1 VẠCH",
+    "after": "VẠCH CUỐI CHO BÀ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 12609,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Trong bệnh viện, mẹ ngồi cạnh giường bà cả đêm."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ còn một vạch, mẹ dành vạch cuối cho bà. Tôi nắm tay bà, bà cười, tay bà lạnh."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 1,
+    "from": 1,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s11",
+   "env": "classroom",
+   "narration": "Ở lớp tôi bị trêu, chạy ra hành lang khóc một mình. Vạch tôi tụt còn ba, tôi giận mình phí quá. Một vạch để dành, mất vì chuyện không đáng.",
+   "subtitle": "Ở lớp tôi bị trêu, chạy ra hành lang khóc một mình.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cry",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "worried",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "TÔI CÒN 3 VẠCH",
+    "after": "PHÍ MỘT VẠCH",
+    "effect": "fall",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12610,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở lớp tôi bị trêu, chạy ra hành lang khóc một mình."
+    },
+    {
+     "at": 0.52,
+     "text": "Vạch tôi tụt còn ba, tôi giận mình phí quá. Một vạch để dành, mất vì chuyện không đáng."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1270,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 3,
+    "from": 4,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s12",
+   "env": "street_day",
+   "narration": "Ông Tư kể cho tôi nghe ngày vợ ông mất. Ông không còn vạch nào, đau mà mắt vẫn khô. Ông bảo không khóc được còn đau hơn khóc.",
+   "subtitle": "Ông Tư kể cho tôi nghe ngày vợ ông mất.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "bittersweet",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "sad",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "ÔNG CÒN 0 VẠCH",
+    "after": "ĐAU HƠN KHÓC",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 12611,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư kể cho tôi nghe ngày vợ ông mất."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông không còn vạch nào, đau mà mắt vẫn khô. Ông bảo không khóc được còn đau hơn khóc."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1271,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 0,
+    "from": 0,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s13",
+   "env": "hallway",
+   "narration": "Bà yếu hơn, bác sĩ bảo nhà mình chuẩn bị tinh thần. Tôi thăm bà, bà cười, tôi không khóc, vạch vẫn ba. Bà hỏi cháu giữ nước mắt để làm gì vậy.",
+   "subtitle": "Bà yếu hơn, bác sĩ bảo nhà mình chuẩn bị tinh thần.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "sleepy",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "job": "teacher"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "me",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "chair",
+    "label": "",
+    "before": "VẪN 3 VẠCH",
+    "after": "GIỮ ĐỂ LÀM GÌ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "lampGlow"
+   ],
+   "detailSeed": 12612,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bà yếu hơn, bác sĩ bảo nhà mình chuẩn bị tinh thần."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi thăm bà, bà cười, tôi không khóc, vạch vẫn ba. Bà hỏi cháu giữ nước mắt để làm gì vậy."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 3,
+    "from": 3,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s14",
+   "env": "bedroom",
+   "narration": "Đêm qua bà mất, mẹ gọi tôi dậy lúc ba giờ. Tôi còn ba vạch mà không khóc nổi giọt nào. Giữ nước mắt lâu quá, tôi quên cách khóc rồi.",
+   "subtitle": "Đêm qua bà mất, mẹ gọi tôi dậy lúc ba giờ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "shock",
+     "action": "freeze",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "freeze",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "me",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "cry",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "door",
+    "label": "",
+    "before": "CÒN 3 VẠCH",
+    "after": "KHÔNG KHÓC NỔI",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "lampGlow",
+    "books"
+   ],
+   "detailSeed": 12613,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Đêm qua bà mất, mẹ gọi tôi dậy lúc ba giờ."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi còn ba vạch mà không khóc nổi giọt nào. Giữ nước mắt lâu quá, tôi quên cách khóc rồi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 3,
+    "from": 3,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Mẹ khóc cho bà, tôi ngồi cạnh lau nước mắt mẹ. Vạch của mẹ vẫn một, không tụt xuống nữa. Mẹ ôm tôi, khóc hết buổi sáng hôm đó.",
+   "subtitle": "Mẹ khóc cho bà, tôi ngồi cạnh lau nước mắt mẹ.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cry",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "tender",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "hug",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "MẸ VẪN 1 VẠCH",
+    "after": "TÔI LAU NƯỚC MẮT",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12614,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ khóc cho bà, tôi ngồi cạnh lau nước mắt mẹ."
+    },
+    {
+     "at": 0.52,
+     "text": "Vạch của mẹ vẫn một, không tụt xuống nữa. Mẹ ôm tôi, khóc hết buổi sáng hôm đó."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 1,
+    "from": 1,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Tôi mới hiểu vạch chỉ tụt khi khóc một mình. Có người lau nước mắt, vạch trên má đứng yên. Mẹ còn một vạch vì tôi đã ở cạnh mẹ.",
+   "subtitle": "Tôi mới hiểu vạch chỉ tụt khi khóc một mình.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "shock",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "me",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "tender",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "MẸ VẪN 1 VẠCH",
+    "after": "KHÓC MỘT MÌNH MỚI TỤT",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12615,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi mới hiểu vạch chỉ tụt khi khóc một mình."
+    },
+    {
+     "at": 0.52,
+     "text": "Có người lau nước mắt, vạch trên má đứng yên. Mẹ còn một vạch vì tôi đã ở cạnh mẹ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 1,
+    "from": 1,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Tôi khóc cho bà, khóc thật lâu trong lòng mẹ. Mẹ lau nước mắt tôi, vạch tôi vẫn ba. Hóa ra khóc cùng nhau không làm mình cạn đi.",
+   "subtitle": "Tôi khóc cho bà, khóc thật lâu trong lòng mẹ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cry",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "tender",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "hug",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "TÔI VẪN 3 VẠCH",
+    "after": "KHÓC CÙNG NHAU",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 12616,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi khóc cho bà, khóc thật lâu trong lòng mẹ."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ lau nước mắt tôi, vạch tôi vẫn ba. Hóa ra khóc cùng nhau không làm mình cạn đi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 3,
+    "from": 3,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s18",
+   "env": "street_day",
+   "narration": "Ông Tư đến thắp hương bà, mắt ông vẫn khô. Ông không còn vạch nào, nhưng ông nắm tay tôi. Tôi ngồi cạnh ông, không để ông một mình nữa.",
+   "subtitle": "Ông Tư đến thắp hương bà, mắt ông vẫn khô.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "nam",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "tender",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "ÔNG CÒN 0 VẠCH",
+    "after": "KHÔNG MỘT MÌNH NỮA",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 12617,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư đến thắp hương bà, mắt ông vẫn khô."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông không còn vạch nào, nhưng ông nắm tay tôi. Tôi ngồi cạnh ông, không để ông một mình nữa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1277,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 0,
+    "from": 0,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s19",
+   "env": "school_hall",
+   "narration": "Linh khóc vì nhớ bà tôi, tôi lau nước mắt Linh. Vạch Linh vẫn bảy, Linh cười qua nước mắt. Linh bảo có người ở cạnh, khóc không sợ nữa.",
+   "subtitle": "Linh khóc vì nhớ bà tôi, tôi lau nước mắt Linh.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cry",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "tender",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "LINH VẪN 7 VẠCH",
+    "after": "TÔI LAU NƯỚC MẮT",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 12618,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh khóc vì nhớ bà tôi, tôi lau nước mắt Linh."
+    },
+    {
+     "at": 0.52,
+     "text": "Vạch Linh vẫn bảy, Linh cười qua nước mắt. Linh bảo có người ở cạnh, khóc không sợ nữa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1278,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 7,
+    "from": 7,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Tối nay tôi khóc trước ảnh bà, mẹ ngồi cạnh tôi suốt. Mẹ lau nước mắt, vạch tôi vẫn ba vạch. Ba vạch. Đủ khóc cả đời.",
+   "subtitle": "Tối nay tôi khóc trước ảnh bà, mẹ ngồi cạnh tôi suốt.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "cry",
+     "action": "cry",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cry",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "tender",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "hug",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "linh",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "VẪN 3 VẠCH",
+    "after": "ĐỦ KHÓC CẢ ĐỜI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 12619,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tối nay tôi khóc trước ảnh bà, mẹ ngồi cạnh tôi suốt."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ lau nước mắt, vạch tôi vẫn ba vạch. Ba vạch. Đủ khóc cả đời."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "💧 VẠCH NƯỚC MẮT TRÊN MÁ",
+    "max": 10,
+    "total": 3,
+    "from": 3,
+    "delta": 0,
+    "at": 0.52
+   }
+  }
+ ]
+}

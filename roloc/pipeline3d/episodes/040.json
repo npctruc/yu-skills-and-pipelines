@@ -1,0 +1,786 @@
+{
+ "id": "040",
+ "slug": "040_loi-hua-duoi-thap-dong-ho",
+ "title": "Lời Hứa Dưới Tháp Đồng Hồ",
+ "hook": "LỰA CHỌN CUỐI CÙNG",
+ "rule": "LUẬT: NGƯỜI GIỮ THÀNH PHỐ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "clock_tower",
+   "narration": "tháp đồng hồ mở ra cánh cửa đen. Ông Tư: Đêm nay, cháu phải chọn ở lại Roloc mãi mãi hoặc quên hết mọi người.",
+   "subtitle": "Lựa Chọn Cuối Cùng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "banSao",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {},
+   "ruleCard": "LUẬT: NGƯỜI GIỮ THÀNH PHỐ"
+  },
+  {
+   "id": "s02",
+   "env": "street_night",
+   "narration": "Linh lùi lại, nhìn thành phố. Linh: Sao lại là cháu? Đèn phố tắt dần. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Tại Sao Là Linh?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s03",
+   "env": "clock_tower",
+   "narration": "bản đồ Roloc hiện ra, một góc mờ đi. Ông Tư: Luật 40: Người phá được mười luật sẽ thành người giữ thành phố; mỗi lần từ chối, thành phố mất một nơi chốn.",
+   "subtitle": "Luật 40: Người Giữ Thành Phố",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s04",
+   "env": "street_night",
+   "narration": "Linh quay lưng bỏ đi. Linh: Cháu từ chối! Mặt đất rung. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Lần Thử 1: Từ Chối",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s05",
+   "env": "market",
+   "narration": "chợ trống trơn, chỉ còn sương. Linh: Chợ biến mất rồi! Sương nuốt gian hàng. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Đã Mất: Chợ Roloc",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s06",
+   "env": "classroom",
+   "narration": "bạn học mờ dần. Bạn học: Linh... mình sắp quên cậu. Hình ảnh bạn nhấp nháy. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Lần Thử 2: Giữ Bạn Lại",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle",
+     "job": "student"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s07",
+   "env": "classroom",
+   "narration": "Linh ôm bạn nhưng tay xuyên qua. Linh: Đừng biến mất! Lớp học tan thành bụi sáng. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Đã Mất: Lớp Học",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s08",
+   "env": "clock_tower",
+   "narration": "Ông Tư giơ chiếc chìa khóa thành phố. Ông Tư: Ở Ông Tư, không có gì miễn phí. Chìa khóa phát sáng đen.",
+   "subtitle": "Ở Mười Ba, Không Có Gì Miễn Phí",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s09",
+   "env": "house_front",
+   "narration": "mẹ đứng ở cửa, nhà mờ dần. Mẹ: Linh, con đi đâu vậy? Ngôi nhà nhấp nháy. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Nhà Cũng Sắp Mất",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s10",
+   "env": "living_room",
+   "narration": "Linh ôm ảnh gia đình. Linh: Con không muốn quên mọi người. Ảnh phát sáng ấm. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Không Muốn Quên",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s11",
+   "env": "forest",
+   "narration": "nai cọ vào Linh, lá rơi quanh. Cây: Thành phố cần người giữ có trái tim. Đom đóm bay lên. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Rừng Tin Linh",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s12",
+   "env": "bus_stop",
+   "narration": "những người Linh từng giúp xuất hiện. Mọi người: Linh, chúng tôi ở đây vì cậu. Ánh sáng tụ lại.",
+   "subtitle": "Những Người Linh Đã Giúp",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle",
+     "job": "student"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "supermarket",
+   "narration": "mọi người nắm tay nhau thành vòng tròn. Khách hàng: Cảm ơn cháu đã chia cái giá với chúng tôi. Vòng sáng mở rộng.",
+   "subtitle": "Lần Thử 3: Cùng Nhau Giữ Thành Phố",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "street_night",
+   "narration": "mọi người cùng bước về tháp. Linh: Một mình cháu không giữ nổi, nhưng tất cả chúng ta thì được.",
+   "subtitle": "Cùng Nhau Giữ Roloc",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s15",
+   "env": "clock_tower",
+   "narration": "gió đen đẩy mọi người lùi lại. Ông Tư: Luật chỉ cho một người giữ! Bão đen quanh tháp. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Luật Không Cho Phép",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s16",
+   "env": "clock_tower",
+   "narration": "mẹ nắm tay Linh bước lên bậc tháp. Mẹ: Mẹ giữ cùng con. Ánh ấm chống lại gió đen. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Mẹ Không Bỏ Con",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s17",
+   "env": "clock_tower",
+   "narration": "Linh cầm chìa khóa, chìa khóa tách thành nhiều mảnh sáng. Linh: Cháu nhận làm người giữ, nhưng chia cho mọi người.",
+   "subtitle": "Cao Trào: Chia Chìa Khóa",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s18",
+   "env": "clock_tower",
+   "narration": "Ông Tư cúi đầu, bóng tối tan, chuông đánh mười ba tiếng êm. Ông Tư: Mười luật bị phá... bằng lòng tốt. Ta thua rồi.",
+   "subtitle": "Roloc Được Cứu",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s19",
+   "env": "street_day",
+   "narration": "thành phố hồi sinh, chợ, lớp học, rừng đều trở lại. Mọi người: Chào buổi sáng, Thành phố Roloc!",
+   "subtitle": "Thành Phố Đã Trở Lại",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s20",
+   "env": "clock_tower",
+   "narration": "Linh giơ mảnh chìa khóa sáng, nhìn vào máy quay. Linh: Nếu bạn là người giữ Roloc, luật đầu tiên bạn phá sẽ là gì?",
+   "subtitle": "Comment: Luật Bạn Muốn Phá",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  }
+ ]
+}

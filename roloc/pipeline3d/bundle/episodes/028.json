@@ -1,0 +1,762 @@
+{
+ "id": "028",
+ "slug": "028_khong-bong",
+ "title": "Không bóng",
+ "hook": "LINH ĐỨNG GIỮA SÂN TRƯỜNG MÀ KHÔNG AI NHÌN THẤY CÔ.",
+ "rule": "LUẬT: NÓI DỐI Ở QUẢNG TRƯỜNG, MẤT BÓNG MỘT NGÀY",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "school_hall",
+   "narration": "Linh đứng giữa sân trường, mọi người đi xuyên qua cô như không thấy, dưới chân cô chẳng có bóng nào. Cô vẫy tay cũng vô ích.",
+   "subtitle": "Mọi người đi xuyên qua Linh, cô không có bóng!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "tremble",
+     "at": 0.2,
+     "span": 0.6
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 10
+   },
+   "ruleCard": "LUẬT: NÓI DỐI Ở QUẢNG TRƯỜNG, MẤT BÓNG MỘT NGÀY"
+  },
+  {
+   "id": "s02",
+   "env": "clock_tower",
+   "narration": "Ông Tư bảo ai nói dối ở quảng trường sẽ mất bóng một ngày, người khác cũng khó nhận ra mình. Nam nuốt nước bọt cái ực.",
+   "subtitle": "Nói dối ở quảng trường là mất bóng!",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 8,
+    "time": "09:00",
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "09:00"
+     },
+     {
+      "at_frac": 0.6,
+      "text": "MẤT BÓNG"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "env": "market",
+   "narration": "Ở chợ, ông bán hàng vừa nói dối giá, bóng ông biến mất ngay, cả chợ biết ông nói dối luôn. Cả chợ ồ lên kinh ngạc.",
+   "subtitle": "Nói dối giá, bóng biến mất ngay!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle",
+     "job": "vendor"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "GIÁ 50.000đ",
+    "priceX": 2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     2.3,
+     1.75,
+     -2.2
+    ],
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "50.000đ"
+     },
+     {
+      "at_frac": 0.5,
+      "text": "NÓI DỐI!"
+     },
+     {
+      "at_frac": 0.85,
+      "text": "5.000đ"
+     }
+    ],
+    "crowd": 8
+   }
+  },
+  {
+   "id": "s04",
+   "env": "market",
+   "narration": "Nhờ vậy cảnh sát tìm kẻ trộm rất dễ, ai không có bóng giữa quảng trường là người vừa nói dối ngay. Kẻ trộm cúi đầu nhận tội.",
+   "subtitle": "Ai không bóng là người vừa nói dối!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "job": "police",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 8
+   }
+  },
+  {
+   "id": "s05",
+   "env": "classroom",
+   "narration": "Nam hỏi: Cậu nói dối chuyện gì vậy? Linh cười gượng: Không có gì đâu, tớ ổn mà, thật đấy. Linh quay mặt đi chỗ khác.",
+   "subtitle": "Cậu nói dối gì vậy? Tớ ổn mà!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "school_hall",
+   "narration": "Thật ra hôm qua Linh nói dối thầy để bảo vệ Nam, nhận hết lỗi về mình dù không phải cô. Nam đứng chết lặng nhìn.",
+   "subtitle": "Linh nói dối để bảo vệ Nam!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "point",
+     "job": "teacher",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "classroom",
+   "narration": "Đến trưa, bạn bè quên mất chỗ ngồi của Linh, cô giơ tay mãi mà thầy cũng không nhìn thấy cô. Linh tủi thân lắm luôn.",
+   "subtitle": "Bạn bè quên mất chỗ ngồi của Linh!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "hallway",
+   "narration": "Linh chạy khắp hành lang gọi tên mọi người, nhưng ai cũng đi qua cô như đi qua không khí vậy. Nước mắt cô lăn dài.",
+   "subtitle": "Ai cũng đi qua Linh như không khí!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "living_room",
+   "narration": "Về đến nhà, mẹ dọn cơm chỉ hai phần, Linh đứng ngay cạnh mà mẹ chẳng hề nhìn thấy cô đâu. Cô lặng lẽ quay đi.",
+   "subtitle": "Mẹ cũng không nhìn thấy Linh!",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "tremble",
+     "at": 0.2,
+     "span": 0.6
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "street_night",
+   "narration": "Linh ngồi khóc một mình dưới mưa, tự hỏi nếu mai vẫn không ai nhớ mình thì sao bây giờ đây. Mưa lạnh buốt cả người.",
+   "subtitle": "Nếu mai không ai nhớ mình thì sao?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "sit"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "rain"
+   }
+  },
+  {
+   "id": "s11",
+   "env": "street_night",
+   "narration": "Chỉ có Nam đi tìm cô khắp phố, gọi tên Linh thật to, dù mọi người bảo chẳng có ai tên vậy. Giọng Nam khàn cả đi.",
+   "subtitle": "Chỉ Nam đi tìm Linh khắp phố!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "rain",
+    "crowd": 5
+   }
+  },
+  {
+   "id": "s12",
+   "env": "street_night",
+   "narration": "Nam tìm thấy Linh dưới cột đèn, cô khóc: Sao cậu còn nhớ tớ, ai cũng quên tớ hết rồi mà? Linh ngước lên nhìn cậu.",
+   "subtitle": "Sao cậu còn nhớ tớ?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "clock_tower",
+   "narration": "Linh thú nhận cô đã nói dối nhiều năm rằng mình ổn, nên bóng cô mới mờ dần như thế này. Nam lặng người nghe hết.",
+   "subtitle": "Cô nói dối nhiều năm rằng mình ổn!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "sunset": true
+   }
+  },
+  {
+   "id": "s14",
+   "env": "clock_tower",
+   "narration": "Cô sợ nếu nói thật là mình buồn, mình mệt, thì sẽ chẳng ai muốn ở cạnh cô nữa đâu. Giọng cô nhỏ dần đi.",
+   "subtitle": "Nói thật mình buồn, sợ không ai ở cạnh!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "tremble",
+     "at": 0.2,
+     "span": 0.6
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s15",
+   "env": "street_sunset",
+   "narration": "Nam nói: Vậy từ nay buồn thì cứ nói buồn, tớ ở đây nghe hết, không đi đâu hết đâu mà. Linh gật đầu thật khẽ.",
+   "subtitle": "Buồn thì cứ nói buồn, tớ nghe hết!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 4
+   }
+  },
+  {
+   "id": "s16",
+   "env": "street_sunset",
+   "narration": "Nam đứng sát cạnh Linh dưới nắng chiều, bóng cậu đổ dài, che phủ cả hai người trên mặt đất luôn. Hai cái bóng nhập làm một.",
+   "subtitle": "Bóng Nam che cả hai người!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "market",
+   "narration": "Bỗng mọi người quay lại nhìn: Ơ Linh kìa, cậu ở đâu cả ngày nay vậy, làm tớ tìm mãi thôi! Linh cười trong nước mắt.",
+   "subtitle": "Ơ Linh kìa, cậu ở đâu cả ngày?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 10
+   }
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Mẹ chạy ra ôm Linh thật chặt: Con đi đâu cả ngày, mẹ lo muốn chết, vào ăn cơm đi con. Cô ôm mẹ thật chặt.",
+   "subtitle": "Con đi đâu cả ngày, mẹ lo muốn chết!",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "noNumber": true
+   }
+  },
+  {
+   "id": "s19",
+   "env": "street_dawn",
+   "narration": "Sáng hôm sau bóng Linh trở lại rõ nét, cô nhảy lên bóng mình, cười như chưa từng bị lãng quên. Cô cười tươi như nắng.",
+   "subtitle": "Bóng Linh trở lại rõ nét rồi!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "school_hall",
+   "narration": "Linh nói: Hôm nay tớ không ổn lắm. Nam gật đầu. Còn bạn, bạn có đang giấu điều gì không? Nam mỉm cười gật đầu.",
+   "subtitle": "Còn bạn, bạn có đang giấu điều gì không?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  }
+ ]
+}

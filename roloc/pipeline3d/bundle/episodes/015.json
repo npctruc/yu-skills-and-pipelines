@@ -1,0 +1,468 @@
+{
+ "id": "015",
+ "slug": "015_di-la-toi",
+ "title": "Đi là tới",
+ "hook": "NAM BƯỚC MỘT BƯỚC TRONG THANG MÁY, ĐÃ TỚI NƠI CẬU NGHĨ TRONG ĐẦU.",
+ "rule": "LUẬT: BƯỚC MỘT BƯỚC LÀ TỚI NƠI MÌNH NGHĨ TỚI",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "elevator",
+   "narration": "Ở thế giới này, cứ bước một bước là tới nơi mình nghĩ tới cơ mà.",
+   "subtitle": "Ở thế giới này, một bước tới mọi nơi!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "dist": 1.4,
+     "at": 0.15,
+     "span": 0.6
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.5,
+     7.2
+    ],
+    "to": [
+     0,
+     2.3,
+     5.8
+    ],
+    "look": [
+     0,
+     1.9,
+     -3.6
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "ruleCard": "LUẬT: BƯỚC MỘT BƯỚC LÀ TỚI NƠI MÌNH NGHĨ TỚI"
+  },
+  {
+   "id": "s02",
+   "env": "classroom",
+   "narration": "Nam nghĩ tới lớp học, bước nhẹ một cái đã ngồi ngay cạnh Linh rồi nè.",
+   "subtitle": "Tới lớp trong một bước!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "appear",
+     "at": 0.45
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.7,
+     7.6
+    ],
+    "to": [
+     0,
+     2.45,
+     6.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.0
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s03",
+   "env": "supermarket",
+   "narration": "Hai đứa bước khắp thị trấn, mua đồ, ngắm phố, chẳng cần xe buýt nữa nha.",
+   "subtitle": "Đi khắp nơi không cần xe!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "phone",
+     "phone": true
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.7,
+     8.0
+    ],
+    "to": [
+     0,
+     2.45,
+     6.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.4
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s04",
+   "env": "street_night",
+   "narration": "Ông Tư nghĩ tới quán cũ, bước một bước là tới nơi ông từng hẹn hò.",
+   "subtitle": "Ông Tư tới quán cũ!",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "Nhưng Nam lỡ nghĩ tới bài kiểm tra điểm kém, lập tức bị kéo về lớp học.",
+   "subtitle": "Nghĩ xấu là tới chỗ xấu!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "tremble",
+     "at": 0.3
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": 0,
+     "expr": "scared",
+     "action": "turn",
+     "toRy": 2.6,
+     "at": 0.35,
+     "span": 0.45
+    }
+   ],
+   "camera": {
+    "from": [
+     0.3,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s06",
+   "env": "school_hall",
+   "narration": "Linh nghĩ tới lúc cãi nhau với Mẹ, bước chân đưa cô về cửa nhà tối om.",
+   "subtitle": "Kỷ niệm buồn kéo cô về.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "back_away",
+     "dist": 1.4,
+     "at": 0.15,
+     "span": 0.6
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     8.2
+    ],
+    "to": [
+     0,
+     2.4,
+     6.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.4
+    ]
+   },
+   "sfx": [
+    {
+     "name": "creak",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s07",
+   "env": "door_interior",
+   "narration": "Mẹ mở cửa, hai mẹ con nhìn nhau, chẳng ai dám bước thêm bước nào nữa.",
+   "subtitle": "Không ai dám bước tiếp.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": 0,
+     "expr": "sad",
+     "action": "turn",
+     "toRy": 2.6,
+     "at": 0.35,
+     "span": 0.45
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.4,
+     6.4
+    ],
+    "to": [
+     0,
+     2.15,
+     5.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -4.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s08",
+   "env": "living_room",
+   "narration": "Linh nghĩ tới bữa cơm nhà, bước vào ôm Mẹ, mọi giận hờn tan biến hết.",
+   "subtitle": "Bước về phía yêu thương.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0.4,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0.1,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s09",
+   "env": "street_dawn",
+   "narration": "Đi đâu cũng được, quan trọng là nghĩ tới đâu, bạn sẽ bước tới nơi nào trước?",
+   "subtitle": "Bạn bước tới nơi nào trước?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": -0.40000000000000013,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": 1.2,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": -0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.2
+    ],
+    "to": [
+     0,
+     2.4,
+     8.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  }
+ ]
+}

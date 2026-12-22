@@ -1,0 +1,2783 @@
+{
+ "id": "076",
+ "slug": "076_guong-noi-nguoc",
+ "title": "Gương Nói Ngược",
+ "hook": "GƯƠNG NÓI NGƯỢC?!",
+ "rule": "LUẬT: Mọi tấm gương ở Roloc sẽ nói ngược lại điều người soi gương vừa nói, v",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "bedroom",
+   "narration": "Nam: “Mình đẹp trai quá!” Gương: “Mình xấu quá! Nam soi gương, hình trong gương lắc đầu. Gương phát sáng, giọng vọng.",
+   "subtitle": "Nam: Mình đẹp trai quá!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": 0.72,
+     "z": -1.75,
+     "ry": 0.35,
+     "expr": "proud",
+     "action": "touch_mirror",
+     "talk": true,
+     "exprIntensity": 3,
+     "exprAt": 0.45,
+     "expr2": "shock"
+    },
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.9,
+     "ry": 0.25,
+     "expr": "shock",
+     "action": "recoil",
+     "exprIntensity": 4
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "ĐẸP TRAI!",
+    "after": "XẤU QUÁ!",
+    "effect": "shake",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "normal",
+    "reflect": {
+     "who": "nam",
+     "action": "headshake",
+     "expr": "scream",
+     "at": 0.35
+    },
+    "icons": "star",
+    "iconColor": 16765502
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "dust",
+    "plants",
+    "frames",
+    "books",
+    "rug",
+    "lampGlow",
+    "windowLight",
+    "toys"
+   ],
+   "detailSeed": 24,
+   "handheld": false,
+   "contract": {
+    "actor": "Nam",
+    "verb": "soi/chạm gương",
+    "object": "gương phòng ngủ",
+    "tool": "tay",
+    "contact": "tay chạm mặt gương",
+    "change": "hình trong gương lắc đầu, bảng đổi XẤU QUÁ",
+    "evidence": "reflection headshake + sign",
+    "endState": "gương mở, luật bắt đầu"
+   },
+   "worldState": "gương mở, luật bắt đầu",
+   "focusPoint": [
+    2.05,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam: Mình đẹp trai quá!"
+    },
+    {
+     "at": 0.42,
+     "text": "Gương: Mình xấu quá!"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "env": "hallway",
+   "narration": "Linh: “Tớ vui quá!” Gương: “Tớ buồn quá! Linh lùi khỏi gương. Hình trong gương khóc.",
+   "subtitle": "Linh: Tớ vui quá!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": 0.55,
+     "z": -1.6,
+     "ry": 0.35,
+     "expr": "laugh",
+     "action": "back_away",
+     "talk": true,
+     "dist": 0.7,
+     "exprIntensity": 4,
+     "exprAt": 0.45,
+     "expr2": "scared"
+    },
+    {
+     "who": "nam",
+     "x": -1.35,
+     "z": -2.0,
+     "ry": 0.3,
+     "expr": "confused",
+     "action": "headshake",
+     "exprIntensity": 3
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "VUI QUÁ!",
+    "after": "BUỒN QUÁ!",
+    "effect": "shake",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "normal",
+    "reflect": {
+     "who": "linh",
+     "action": "cry",
+     "expr": "cry",
+     "at": 0.3
+    },
+    "icons": "tear"
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "dust",
+    "frames",
+    "rug",
+    "lampGlow",
+    "plants"
+   ],
+   "detailSeed": 31,
+   "handheld": false,
+   "contract": {
+    "actor": "Linh",
+    "verb": "lùi khỏi gương",
+    "object": "gương hành lang",
+    "tool": "—",
+    "contact": "chân bước lùi",
+    "change": "reflection khóc, nước mắt rơi",
+    "evidence": "tear icons + cry reflection",
+    "endState": "gương vẫn mở"
+   },
+   "worldState": "gương vẫn mở",
+   "focusPoint": [
+    2.05,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh: Tớ vui quá!"
+    },
+    {
+     "at": 0.42,
+     "text": "Gương: Tớ buồn quá!"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Ông Tư: “Luật hôm nay: gương nói ngược, làm ngược! Ông Tư che gương bằng vải. Bảng luật phản chiếu.",
+   "subtitle": "Ông Tư: Luật hôm nay: gương nói ngược, làm ngược!",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": 0.62,
+     "z": -1.7,
+     "ry": 0.35,
+     "expr": "determined",
+     "action": "cover_mirror",
+     "talk": true,
+     "exprIntensity": 3
+    },
+    {
+     "who": "nam",
+     "x": -0.95,
+     "z": -1.9,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "shockjump",
+     "exprIntensity": 4
+    },
+    {
+     "who": "linh",
+     "x": -1.95,
+     "z": -2.35,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "flail",
+     "exprIntensity": 4
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.35
+    },
+    {
+     "name": "knock",
+     "at_frac": 0.82
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "NÓI NGƯỢC!",
+    "after": "ĐÃ CHE!",
+    "effect": "glow",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "cover",
+    "coverAt": 0.3,
+    "coverEnd": 0.72,
+    "clothColor": 3122074,
+    "reflect": {
+     "who": "ongTu",
+     "action": "talk",
+     "expr": "determined"
+    }
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "streetExtras",
+    "ruleBoard",
+    "dust"
+   ],
+   "detailSeed": 38,
+   "handheld": false,
+   "contract": {
+    "actor": "Ông Tư",
+    "verb": "che gương",
+    "object": "gương cửa nhà",
+    "tool": "vải teal",
+    "contact": "hai tay nắm mép vải kéo xuống",
+    "change": "vải phủ kín gương dần",
+    "evidence": "cloth unroll + ĐÃ CHE GƯƠNG",
+    "endState": "gương cửa nhà ĐÃ CHE"
+   },
+   "worldState": "gương cửa nhà ĐÃ CHE",
+   "focusPoint": [
+    2.05,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư: Luật hôm nay: gương nói ngược, làm ngược!"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Mẹ: “Che hết gương trong nhà đi.” Nam: “Dạ, con che đây. Hai mẹ con phủ vải lên gương. Vải bay.",
+   "subtitle": "Mẹ: Che hết gương trong nhà đi.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -0.55,
+     "z": -1.55,
+     "ry": 0.35,
+     "expr": "determined",
+     "action": "cover_mirror",
+     "talk": true,
+     "exprIntensity": 4
+    },
+    {
+     "who": "nam",
+     "x": 0.45,
+     "z": -1.6,
+     "ry": 0.3,
+     "expr": "determined",
+     "action": "cover_mirror",
+     "at": 0.12,
+     "exprIntensity": 3
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.32
+    },
+    {
+     "name": "knock",
+     "at_frac": 0.84
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "CHE HẾT!",
+    "after": "PHỦ XONG!",
+    "effect": "vanish",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "cover",
+    "coverAt": 0.28,
+    "coverEnd": 0.74,
+    "clothColor": 15228574,
+    "secondMirror": false,
+    "secondCovered": true,
+    "reflect": {
+     "who": "me",
+     "action": "angry",
+     "expr": "angry"
+    }
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "dust",
+    "plants",
+    "frames",
+    "books",
+    "rug",
+    "lampGlow",
+    "windowLight"
+   ],
+   "detailSeed": 45,
+   "handheld": false,
+   "contract": {
+    "actor": "Mẹ+Nam",
+    "verb": "phủ vải",
+    "object": "gương phòng khách",
+    "tool": "vải hồng",
+    "contact": "bốn tay kéo vải",
+    "change": "gương chính + gương phụ đều kín vải",
+    "evidence": "2 cloths covered",
+    "endState": "gương trong nhà ĐÃ CHE hết"
+   },
+   "worldState": "gương trong nhà ĐÃ CHE hết",
+   "focusPoint": [
+    2.05,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ: Che hết gương trong nhà đi."
+    },
+    {
+     "at": 0.42,
+     "text": "Nam: Dạ, con che đây."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "supermarket",
+   "narration": "Linh: “Siêu thị nhiều gương quá!” Nam: “Đừng nhìn vào! Hai đứa cúi đầu đi qua dãy gương. Hình phản chiếu méo mó.",
+   "subtitle": "Linh: Siêu thị nhiều gương quá!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.5,
+     "z": -1.3,
+     "ry": 0.9,
+     "expr": "scared",
+     "action": "sneak",
+     "talk": true,
+     "toX": 0.55,
+     "toZ": -1.3,
+     "endRy": 0.4,
+     "exprIntensity": 4
+    },
+    {
+     "who": "nam",
+     "x": -3.3,
+     "z": -1.95,
+     "ry": 0.9,
+     "expr": "scared",
+     "action": "sneak",
+     "toX": -0.45,
+     "toZ": -1.95,
+     "endRy": 0.3,
+     "exprIntensity": 4
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "ĐỪNG NHÌN!",
+    "after": "MÉO MÓ!",
+    "effect": "shake",
+    "x": 0.75,
+    "z": -2.15,
+    "mode": "row",
+    "reflects": [
+     {
+      "who": "linh",
+      "action": "flail",
+      "expr": "scared"
+     },
+     {
+      "who": "nam",
+      "action": "dizzy",
+      "expr": "dizzy"
+     },
+     {
+      "who": "linh",
+      "action": "cry",
+      "expr": "cry"
+     }
+    ]
+   },
+   "eventFocus": [
+    0.75,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "priceTags",
+    "carts",
+    "dust"
+   ],
+   "detailSeed": 52,
+   "handheld": false,
+   "contract": {
+    "actor": "Linh+Nam",
+    "verb": "cúi đầu đi qua",
+    "object": "dãy 3 gương siêu thị",
+    "tool": "—",
+    "contact": "đầu cúi, bước lén qua",
+    "change": "3 reflection méo mó vẫy/khóc",
+    "evidence": "warped row mirrors",
+    "endState": "gương công cộng không che được"
+   },
+   "worldState": "gương công cộng không che được",
+   "focusPoint": [
+    0.6,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh: Siêu thị nhiều gương quá!"
+    },
+    {
+     "at": 0.42,
+     "text": "Nam: Đừng nhìn vào!"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "classroom",
+   "narration": "Nam: “Tớ giơ tay phải.” Gương: “Tay trái! Hình trong gương giơ tay ngược. Gương cửa sổ phản chiếu.",
+   "subtitle": "Nam: Tớ giơ tay phải.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": 0.45,
+     "z": -1.05,
+     "ry": 0.15,
+     "expr": "confused",
+     "action": "raise_hand",
+     "talk": true,
+     "exprIntensity": 3,
+     "lookAtEvent": false
+    },
+    {
+     "who": "linh",
+     "x": -1.25,
+     "z": -1.8,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "laugh",
+     "exprIntensity": 4
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "TAY PHẢI!",
+    "after": "TAY TRÁI!",
+    "effect": "swap",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "normal",
+    "reflect": {
+     "who": "nam",
+     "action": "wave",
+     "expr": "grin",
+     "at": 0.35
+    },
+    "icons": "star",
+    "iconColor": 8374514
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "classroomExtras",
+    "dust",
+    "windowLight"
+   ],
+   "detailSeed": 59,
+   "handheld": false,
+   "contract": {
+    "actor": "Nam",
+    "verb": "giơ tay phải",
+    "object": "gương lớp học",
+    "tool": "—",
+    "contact": "tay phải giơ thẳng",
+    "change": "reflection giơ tay ngược",
+    "evidence": "mirror wave opposite",
+    "endState": "luật làm ngược rõ"
+   },
+   "worldState": "luật làm ngược rõ",
+   "focusPoint": [
+    2.05,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam: Tớ giơ tay phải."
+    },
+    {
+     "at": 0.42,
+     "text": "Gương: Tay trái!"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "market",
+   "narration": "Mẹ: “Chiếc váy này đẹp không?” Gương: “Xấu lắm! Mẹ giận gương, Linh cười. Gương rung.",
+   "subtitle": "Mẹ: Chiếc váy này đẹp không?",
+   "chars": [
+    {
+     "who": "me",
+     "x": -0.75,
+     "z": -1.45,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "hold_dress",
+     "talk": true,
+     "exprIntensity": 4,
+     "exprAt": 0.45,
+     "expr2": "angry"
+    },
+    {
+     "who": "linh",
+     "x": -1.8,
+     "z": -2.05,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "laugh",
+     "exprIntensity": 3
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 1
+   },
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "VÁY ĐẸP?",
+    "after": "XẤU LẮM!",
+    "effect": "shake",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "dress",
+    "reflect": {
+     "who": "me",
+     "action": "facepalm",
+     "expr": "angry",
+     "at": 0.35
+    }
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "marketExtras",
+    "dust"
+   ],
+   "detailSeed": 66,
+   "handheld": false,
+   "contract": {
+    "actor": "Mẹ",
+    "verb": "cầm váy hỏi gương",
+    "object": "váy + gương chợ",
+    "tool": "váy hồng",
+    "contact": "hai tay cầm váy đung đưa",
+    "change": "váy xoay, gương rung, bảng XẤU LẮM",
+    "evidence": "dress sway + shake",
+    "endState": "mẹ giận gương"
+   },
+   "worldState": "mẹ giận gương",
+   "focusPoint": [
+    2.05,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ: Chiếc váy này đẹp không?"
+    },
+    {
+     "at": 0.42,
+     "text": "Gương: Xấu lắm!"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "bedroom",
+   "narration": "Linh: “Mình ghét luật này!” Gương: “Mình yêu luật này! Linh chỉ gương, hình trong gương làm tim. Tim ngược.",
+   "subtitle": "Linh: Mình ghét luật này!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": 0.55,
+     "z": -1.65,
+     "ry": 0.35,
+     "expr": "angry",
+     "action": "point",
+     "talk": true,
+     "exprIntensity": 4
+    },
+    {
+     "who": "nam",
+     "x": -1.3,
+     "z": -2.0,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "recoil",
+     "exprIntensity": 4
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "GHÉT LUẬT!",
+    "after": "YÊU LUẬT!",
+    "effect": "glow",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "normal",
+    "reflect": {
+     "who": "linh",
+     "action": "heart_hands",
+     "expr": "love",
+     "at": 0.35
+    },
+    "icons": "heart"
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "dust",
+    "plants",
+    "frames",
+    "books",
+    "rug",
+    "lampGlow",
+    "toys"
+   ],
+   "detailSeed": 73,
+   "handheld": false,
+   "contract": {
+    "actor": "Linh",
+    "verb": "chỉ gương",
+    "object": "gương phòng ngủ",
+    "tool": "ngón tay",
+    "contact": "tay chỉ thẳng gương",
+    "change": "reflection làm tim, tim bay",
+    "evidence": "heart_hands + hearts",
+    "endState": "gương yêu luật"
+   },
+   "worldState": "gương yêu luật",
+   "focusPoint": [
+    2.05,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh: Mình ghét luật này!"
+    },
+    {
+     "at": 0.42,
+     "text": "Gương: Mình yêu luật này!"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "bus_stop",
+   "narration": "Ông Tư: “Kính xe cũng là gương đó.” Nam: “Cháu không nhìn đâu! Nam quay mặt khỏi kính xe. Kính xe lấp lánh.",
+   "subtitle": "Ông Tư: Kính xe cũng là gương đó.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.55,
+     "z": -1.8,
+     "ry": 0.35,
+     "expr": "wink",
+     "action": "point",
+     "talk": true,
+     "exprIntensity": 2
+    },
+    {
+     "who": "nam",
+     "x": -0.25,
+     "z": -1.25,
+     "ry": -0.55,
+     "expr": "scared",
+     "action": "turn",
+     "toRy": -1.0,
+     "exprIntensity": 4
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 1
+   },
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "KÍNH=GƯƠNG",
+    "after": "ĐỪNG NHÌN!",
+    "effect": "shake",
+    "x": 0.75,
+    "z": -2.15,
+    "mode": "busglass",
+    "reflect": {
+     "who": "nam",
+     "action": "flail",
+     "expr": "scared",
+     "at": 0.35
+    }
+   },
+   "eventFocus": [
+    0.75,
+    1.6,
+    -2.15
+   ],
+   "detail": [
+    "streetExtras",
+    "busExtras",
+    "dust"
+   ],
+   "detailSeed": 80,
+   "handheld": false,
+   "contract": {
+    "actor": "Nam",
+    "verb": "quay mặt khỏi kính xe",
+    "object": "kính xe buýt",
+    "tool": "—",
+    "contact": "đầu/thân quay đi",
+    "change": "reflection trong kính vẫy hoảng",
+    "evidence": "bus glass reflection",
+    "endState": "kính xe cũng là gương"
+   },
+   "worldState": "kính xe cũng là gương",
+   "focusPoint": [
+    1.15,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư: Kính xe cũng là gương đó."
+    },
+    {
+     "at": 0.42,
+     "text": "Nam: Cháu không nhìn đâu!"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "forest",
+   "narration": "Linh: “Mặt hồ như gương kìa.” Nam: “Đừng nói gì hết. Hai đứa im lặng nhìn mặt hồ. Mặt nước phản chiếu ngược.",
+   "subtitle": "Linh: Mặt hồ như gương kìa.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.0,
+     "z": -1.15,
+     "ry": 0.35,
+     "expr": "scared",
+     "action": "kneel_look",
+     "talk": true,
+     "exprIntensity": 1,
+     "lookWeight": 0.25
+    },
+    {
+     "who": "nam",
+     "x": -0.1,
+     "z": -1.25,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "kneel_look",
+     "at": 0.1,
+     "exprIntensity": 3,
+     "lookWeight": 0.25
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "weather": "fog"
+   },
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "HỒ=GƯƠNG",
+    "after": "IM LẶNG!",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -3.3,
+    "mode": "lake",
+    "reflect": {
+     "who": "linh",
+     "action": "headshake",
+     "expr": "blank"
+    },
+    "scale": 1.05
+   },
+   "eventFocus": [
+    0.85,
+    0.5,
+    -3.0
+   ],
+   "detail": [
+    "forestExtras",
+    "dust"
+   ],
+   "detailSeed": 87,
+   "handheld": false,
+   "contract": {
+    "actor": "Linh+Nam",
+    "verb": "quỳ nhìn mặt hồ im lặng",
+    "object": "mặt hồ",
+    "tool": "—",
+    "contact": "gối chạm đất, tay chống",
+    "change": "gợn sóng lan, reflection ngược dưới nước",
+    "evidence": "ripples + inverted reflection",
+    "endState": "im lặng để tránh luật"
+   },
+   "worldState": "im lặng để tránh luật",
+   "focusPoint": [
+    0.9,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh: Mặt hồ như gương kìa."
+    },
+    {
+     "at": 0.42,
+     "text": "Nam: Đừng nói gì hết."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "street_day",
+   "narration": "Nam: “Tớ đi bên trái.” Gương tiệm: “Bên phải! Hình trong gương bước ngược hướng. Mũi tên đảo chiều.",
+   "subtitle": "Nam: Tớ đi bên trái.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.4,
+     "ry": -1.35,
+     "expr": "determined",
+     "action": "march",
+     "talk": true,
+     "toX": -0.35,
+     "toZ": -1.4,
+     "endRy": 0.6,
+     "exprIntensity": 3
+    },
+    {
+     "who": "linh",
+     "x": -2.1,
+     "z": -2.15,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "laugh",
+     "exprIntensity": 4
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "tick",
+     "at_frac": 0.3
+    },
+    {
+     "name": "tick",
+     "at_frac": 0.5
+    },
+    {
+     "name": "tick",
+     "at_frac": 0.7
+    }
+   ],
+   "props": {
+    "crowd": 1
+   },
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "BÊN TRÁI!",
+    "after": "BÊN PHẢI!",
+    "effect": "swap",
+    "x": 0.85,
+    "z": -2.15,
+    "mode": "shopwindow",
+    "reflect": {
+     "who": "nam",
+     "action": "march",
+     "expr": "grin",
+     "walkDir": -1
+    }
+   },
+   "eventFocus": [
+    0.85,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "streetExtras",
+    "dust"
+   ],
+   "detailSeed": 94,
+   "handheld": false,
+   "contract": {
+    "actor": "Nam",
+    "verb": "bước đi bên trái",
+    "object": "gương tiệm",
+    "tool": "—",
+    "contact": "chân bước trái",
+    "change": "reflection bước ngược, mũi tên đảo chiều",
+    "evidence": "arrow flip + walkDir",
+    "endState": "đi ngược"
+   },
+   "worldState": "đi ngược",
+   "focusPoint": [
+    0.9,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam: Tớ đi bên trái."
+    },
+    {
+     "at": 0.42,
+     "text": "Gương tiệm: Bên phải!"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "hallway",
+   "narration": "Mẹ: “Con ngoan lắm.” Gương: “Con hư lắm! Linh tủi thân, Mẹ ôm con. Nước mắt rơi.",
+   "subtitle": "Mẹ: Con ngoan lắm.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -0.45,
+     "z": -1.6,
+     "ry": 0.35,
+     "expr": "sad",
+     "action": "hug",
+     "talk": true,
+     "exprIntensity": 2
+    },
+    {
+     "who": "linh",
+     "x": 0.38,
+     "z": -1.7,
+     "ry": -0.2,
+     "expr": "sad",
+     "action": "cry",
+     "exprIntensity": 4
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at_frac": 0.5
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "NGOAN LẮM",
+    "after": "HƯ LẮM!",
+    "effect": "shake",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "normal",
+    "reflect": {
+     "who": "linh",
+     "action": "cry",
+     "expr": "cry",
+     "at": 0.3
+    },
+    "icons": "tear"
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "dust",
+    "frames",
+    "rug",
+    "lampGlow",
+    "plants"
+   ],
+   "detailSeed": 101,
+   "handheld": false,
+   "contract": {
+    "actor": "Mẹ",
+    "verb": "ôm Linh",
+    "object": "Linh + gương hành lang",
+    "tool": "vòng tay",
+    "contact": "tay ôm quanh người Linh",
+    "change": "Linh khóc trong lòng mẹ, nước mắt rơi",
+    "evidence": "hug + tears",
+    "endState": "gương nói ngược tình cảm"
+   },
+   "worldState": "gương nói ngược tình cảm",
+   "focusPoint": [
+    2.05,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ: Con ngoan lắm."
+    },
+    {
+     "at": 0.42,
+     "text": "Gương: Con hư lắm!"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "living_room",
+   "narration": "Ông Tư: “Muốn gương khen thì tự chê mình trước.” Nam: “Thật hả ông? Ông Tư nháy mắt. Bóng đèn ý tưởng.",
+   "subtitle": "Ông Tư: Muốn gương khen thì tự chê mình trước.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.6,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "talk",
+     "talk": true,
+     "exprIntensity": 2
+    },
+    {
+     "who": "nam",
+     "x": 0.15,
+     "z": -1.85,
+     "ry": 0.25,
+     "expr": "shock",
+     "action": "shockjump",
+     "exprIntensity": 4
+    },
+    {
+     "who": "linh",
+     "x": -1.95,
+     "z": -2.4,
+     "ry": 0.1,
+     "expr": "laugh",
+     "action": "cheer",
+     "exprIntensity": 4
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "TỰ CHÊ TRƯỚC",
+    "after": "SẼ KHEN!",
+    "effect": "glow",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "covered",
+    "clothColor": 8014494,
+    "reflect": {
+     "who": "ongTu",
+     "action": "talk",
+     "expr": "smug"
+    }
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "dust",
+    "plants",
+    "frames",
+    "books",
+    "rug",
+    "lampGlow",
+    "idea"
+   ],
+   "detailSeed": 108,
+   "handheld": false,
+   "ideaX": -1.15,
+   "contract": {
+    "actor": "Ông Tư",
+    "verb": "nháy mắt chỉ mẹo",
+    "object": "gương đã che vải tím",
+    "tool": "bóng đèn ý tưởng",
+    "contact": "tay chỉ + nháy mắt",
+    "change": "đèn ý tưởng bật sáng trên đầu",
+    "evidence": "idea bulb pop",
+    "endState": "gương nhà vẫn che (continuity)"
+   },
+   "worldState": "gương nhà vẫn che (continuity)",
+   "focusPoint": [
+    2.05,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư: Muốn gương khen thì tự chê mình trước."
+    },
+    {
+     "at": 0.42,
+     "text": "Nam: Thật hả ông?"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "bedroom",
+   "narration": "Nam: “Mình học dở quá!” Gương: “Mình học giỏi quá! Nam cười, gương khen ngược. Sao vàng.",
+   "subtitle": "Nam: Mình học dở quá!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": 0.5,
+     "z": -1.7,
+     "ry": 0.35,
+     "expr": "sad",
+     "action": "pull_cloth",
+     "talk": true,
+     "exprIntensity": 4,
+     "exprAt": 0.5,
+     "expr2": "laugh"
+    },
+    {
+     "who": "linh",
+     "x": -1.3,
+     "z": -2.0,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "clap",
+     "exprIntensity": 4
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.4
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "HỌC DỞ!",
+    "after": "HỌC GIỎI!",
+    "effect": "glow",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "uncover",
+    "reflect": {
+     "who": "nam",
+     "action": "cheer",
+     "expr": "proud",
+     "at": 0.35
+    },
+    "icons": "star",
+    "clothColor": 8014494
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "dust",
+    "frames",
+    "books",
+    "rug",
+    "lampGlow",
+    "trophy",
+    "toys"
+   ],
+   "detailSeed": 115,
+   "handheld": false,
+   "contract": {
+    "actor": "Nam",
+    "verb": "tự chê để được khen",
+    "object": "gương phòng ngủ",
+    "tool": "—",
+    "contact": "tay vỗ/ cười",
+    "change": "reflection ăn mừng, sao vàng + trophy",
+    "evidence": "cheer reflection + stars",
+    "endState": "mẹo hoạt động"
+   },
+   "worldState": "mẹo hoạt động",
+   "focusPoint": [
+    2.05,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam: Mình học dở quá!"
+    },
+    {
+     "at": 0.42,
+     "text": "Gương: Mình học giỏi quá!"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "bedroom",
+   "narration": "Linh: “Mình hát dở lắm!” Gương: “Mình hát hay lắm! Linh hát, gương vỗ tay ngược. Nốt nhạc ngược.",
+   "subtitle": "Linh: Mình hát dở lắm!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -0.35,
+     "z": -1.5,
+     "ry": 0.35,
+     "expr": "love",
+     "action": "sing",
+     "talk": true,
+     "exprIntensity": 3
+    },
+    {
+     "who": "nam",
+     "x": -1.7,
+     "z": -2.1,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "cheer",
+     "exprIntensity": 2
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "HÁT DỞ!",
+    "after": "HÁT HAY!",
+    "effect": "glow",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "normal",
+    "reflect": {
+     "who": "linh",
+     "action": "clap",
+     "expr": "love",
+     "at": 0.35
+    },
+    "icons": "note",
+    "iconColor": 15228574
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "dust",
+    "plants",
+    "frames",
+    "rug",
+    "lampGlow",
+    "mic",
+    "toys"
+   ],
+   "detailSeed": 122,
+   "handheld": false,
+   "micX": 0.05,
+   "contract": {
+    "actor": "Linh",
+    "verb": "hát với mic",
+    "object": "gương + mic",
+    "tool": "mic",
+    "contact": "mic sát miệng, thân đung đưa",
+    "change": "reflection vỗ tay, nốt nhạc bay",
+    "evidence": "clap reflection + notes",
+    "endState": "mẹo hoạt động"
+   },
+   "worldState": "mẹo hoạt động",
+   "focusPoint": [
+    2.05,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh: Mình hát dở lắm!"
+    },
+    {
+     "at": 0.42,
+     "text": "Gương: Mình hát hay lắm!"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "clock_tower",
+   "narration": "Mẹ: “Sắp hết luật, đừng soi gương lớn ở tháp.” Ông Tư: “Gương đó mạnh nhất. Cả nhà tránh gương tháp. Gương tháp phát sáng.",
+   "subtitle": "Mẹ: Sắp hết luật, đừng soi gương lớn ở tháp.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.85,
+     "z": -1.8,
+     "ry": 0.35,
+     "expr": "scared",
+     "action": "point",
+     "talk": true,
+     "exprIntensity": 4
+    },
+    {
+     "who": "nam",
+     "x": -0.95,
+     "z": -1.5,
+     "ry": 0.35,
+     "expr": "scared",
+     "action": "back_away",
+     "dist": 0.55,
+     "exprIntensity": 1
+    },
+    {
+     "who": "linh",
+     "x": -0.05,
+     "z": -1.65,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "dist": 0.55,
+     "exprIntensity": 1
+    },
+    {
+     "who": "ongTu",
+     "x": 0.55,
+     "z": -2.35,
+     "ry": 0.15,
+     "expr": "determined",
+     "action": "talk",
+     "talk": true,
+     "exprIntensity": 3
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "GƯƠNG THÁP!",
+    "after": "TRÁNH XA!",
+    "effect": "grow",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "tower",
+    "reflect": {
+     "who": "nam",
+     "action": "flail",
+     "expr": "scared",
+     "at": 0.3
+    },
+    "reflectScale": 0.95
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "towerExtras",
+    "dust"
+   ],
+   "detailSeed": 129,
+   "handheld": false,
+   "contract": {
+    "actor": "Cả nhà",
+    "verb": "lùi tránh gương tháp",
+    "object": "gương tháp lớn",
+    "tool": "—",
+    "contact": "bước lùi, tay chỉ cảnh báo",
+    "change": "gương tháp lớn dần phát sáng",
+    "evidence": "grow + glow",
+    "endState": "gương tháp mạnh nhất, chưa che"
+   },
+   "worldState": "gương tháp mạnh nhất, chưa che",
+   "focusPoint": [
+    2.35,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ: Sắp hết luật, đừng soi gương lớn ở tháp."
+    },
+    {
+     "at": 0.42,
+     "text": "Ông Tư: Gương đó mạnh nhất."
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s17",
+   "env": "clock_tower",
+   "narration": "Nam: “Chúng mình thua rồi!” Gương: “Chúng mình thắng rồi! Hai đứa cố tình nói ngược để gương nói đúng. Gương rung mạnh, ánh sáng bùng.",
+   "subtitle": "Nam: Chúng mình thua rồi!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.95,
+     "z": -1.5,
+     "ry": 0.35,
+     "expr": "grin",
+     "action": "point",
+     "talk": true,
+     "exprIntensity": 3
+    },
+    {
+     "who": "linh",
+     "x": -0.05,
+     "z": -1.65,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "cheer",
+     "talk": true,
+     "exprIntensity": 3
+    },
+    {
+     "who": "me",
+     "x": -1.85,
+     "z": -2.35,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "recoil",
+     "exprIntensity": 3
+    },
+    {
+     "who": "ongTu",
+     "x": 0.55,
+     "z": -2.45,
+     "ry": 0.2,
+     "expr": "determined",
+     "action": "point",
+     "exprIntensity": 3
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "THUA RỒI!",
+    "after": "THẮNG RỒI!",
+    "effect": "shake",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "tower",
+    "reflect": {
+     "who": "nam",
+     "action": "cheer",
+     "expr": "grin",
+     "at": 0.4
+    },
+    "reflectScale": 0.95,
+    "icons": "star"
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "towerExtras",
+    "dust"
+   ],
+   "detailSeed": 136,
+   "handheld": false,
+   "contract": {
+    "actor": "Nam+Linh",
+    "verb": "nói ngược lừa gương",
+    "object": "gương tháp",
+    "tool": "—",
+    "contact": "chỉ gương + ăn mừng",
+    "change": "gương rung mạnh, vòng sáng bùng, reflection thắng",
+    "evidence": "shake + burst ring",
+    "endState": "cao trào"
+   },
+   "worldState": "cao trào",
+   "focusPoint": [
+    2.35,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam: Chúng mình thua rồi!"
+    },
+    {
+     "at": 0.42,
+     "text": "Gương: Chúng mình thắng rồi!"
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s18",
+   "env": "clock_tower",
+   "narration": "Linh: “Gương chịu thua rồi!” Ông Tư: “Thông minh lắm! Gương trở lại bình thường. Pháo giấy.",
+   "subtitle": "Linh: Gương chịu thua rồi!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.5,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "dance",
+     "talk": true,
+     "exprIntensity": 4
+    },
+    {
+     "who": "nam",
+     "x": -0.25,
+     "z": -1.65,
+     "ry": 0.25,
+     "expr": "laugh",
+     "action": "cheer",
+     "exprIntensity": 4
+    },
+    {
+     "who": "me",
+     "x": 0.55,
+     "z": -2.35,
+     "ry": 0.1,
+     "expr": "proud",
+     "action": "clap",
+     "exprIntensity": 3
+    },
+    {
+     "who": "ongTu",
+     "x": -1.85,
+     "z": -2.4,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "clap",
+     "talk": true,
+     "exprIntensity": 2
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.45
+    },
+    {
+     "name": "ding",
+     "at_frac": 0.6
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "CHỊU THUA!",
+    "after": "BÌNH THƯỜNG!",
+    "effect": "glow",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "tower",
+    "reflect": {
+     "who": "linh",
+     "action": "dance",
+     "expr": "laugh",
+     "at": 0.3
+    },
+    "reflectScale": 0.95,
+    "confetti": true,
+    "icons": "heart"
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "towerExtras",
+    "dust"
+   ],
+   "detailSeed": 143,
+   "handheld": false,
+   "contract": {
+    "actor": "Cả nhà",
+    "verb": "ăn mừng",
+    "object": "gương tháp",
+    "tool": "pháo giấy",
+    "contact": "vỗ tay/nhảy múa",
+    "change": "confetti rơi, reflection nhảy theo",
+    "evidence": "confetti + dance reflection",
+    "endState": "gương bình thường lại"
+   },
+   "worldState": "gương bình thường lại",
+   "focusPoint": [
+    2.35,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh: Gương chịu thua rồi!"
+    },
+    {
+     "at": 0.42,
+     "text": "Ông Tư: Thông minh lắm!"
+    }
+   ],
+   "props": {
+    "crowd": 0
+   }
+  },
+  {
+   "id": "s19",
+   "env": "bedroom",
+   "narration": "Nam: “Mai gương bình thường rồi.” Linh: “Tớ sẽ tự khen mình thật. Hai đứa soi gương cười. Ánh sáng dịu.",
+   "subtitle": "Nam: Mai gương bình thường rồi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": 0.35,
+     "z": -1.7,
+     "ry": 0.35,
+     "expr": "smile",
+     "action": "touch_mirror",
+     "talk": true,
+     "exprIntensity": 2
+    },
+    {
+     "who": "linh",
+     "x": -0.95,
+     "z": -1.85,
+     "ry": 0.35,
+     "expr": "smile",
+     "action": "nod",
+     "talk": true,
+     "exprIntensity": 2
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "TỰ KHEN THẬT",
+    "after": "CƯỜI THEO",
+    "effect": "glow",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "normal",
+    "reflect": {
+     "who": "nam",
+     "action": "nod",
+     "expr": "smile",
+     "at": 0.3
+    },
+    "secondMirror": true,
+    "secondReflect": {
+     "who": "linh",
+     "action": "wave",
+     "expr": "smile"
+    },
+    "icons": "heart",
+    "iconN": 6
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "dust",
+    "plants",
+    "frames",
+    "books",
+    "rug",
+    "lampGlow",
+    "windowLight"
+   ],
+   "detailSeed": 150,
+   "handheld": false,
+   "contract": {
+    "actor": "Nam+Linh",
+    "verb": "soi gương cười",
+    "object": "2 gương phòng ngủ",
+    "tool": "tay",
+    "contact": "tay chạm gương nhẹ",
+    "change": "2 reflection gật/vẫy cười theo",
+    "evidence": "dual reflections + hearts",
+    "endState": "tự tin thật"
+   },
+   "worldState": "tự tin thật",
+   "focusPoint": [
+    2.05,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "medium",
+     "target": 1,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam: Mai gương bình thường rồi."
+    },
+    {
+     "at": 0.42,
+     "text": "Linh: Tớ sẽ tự khen mình thật."
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "bedroom",
+   "narration": "Linh: “Nếu gương nói ngược, bạn sẽ nói gì để gương khen bạn? Comment nhé! Chỉ vào camera qua gương. Gương lấp lánh.",
+   "subtitle": "Linh: Nếu gương nói ngược, bạn sẽ nói gì để gương khen bạn?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": 0.05,
+     "z": -1.4,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "point",
+     "talk": true,
+     "exprIntensity": 3,
+     "lookAtEvent": false
+    },
+    {
+     "who": "nam",
+     "x": -1.25,
+     "z": -1.9,
+     "ry": 0.15,
+     "expr": "smile",
+     "action": "wave",
+     "exprIntensity": 2,
+     "lookAtEvent": false
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 0.95,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "BẠN NÓI GÌ?",
+    "after": "COMMENT NHÉ!",
+    "effect": "glow",
+    "x": 1.15,
+    "z": -2.15,
+    "mode": "normal",
+    "reflect": {
+     "who": "linh",
+     "action": "wave",
+     "expr": "wink",
+     "at": 0.3
+    },
+    "icons": "star"
+   },
+   "eventFocus": [
+    1.15,
+    1.5,
+    -2.15
+   ],
+   "detail": [
+    "dust",
+    "plants",
+    "frames",
+    "rug",
+    "lampGlow",
+    "toys"
+   ],
+   "detailSeed": 157,
+   "handheld": false,
+   "contract": {
+    "actor": "Linh",
+    "verb": "chỉ camera hỏi khán giả",
+    "object": "gương + camera",
+    "tool": "ngón tay",
+    "contact": "tay chỉ thẳng camera",
+    "change": "reflection vẫy nháy mắt, sao lấp lánh",
+    "evidence": "wave wink reflection + burst",
+    "endState": "CTA comment"
+   },
+   "worldState": "CTA comment",
+   "focusPoint": [
+    2.05,
+    1.6,
+    -2.15
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.18
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.18,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.42,
+     "dur_frac": 0.22
+    },
+    {
+     "preset": "wide",
+     "target": 0,
+     "at_frac": 0.64,
+     "dur_frac": 0.16
+    },
+    {
+     "preset": "close_face",
+     "target": 0,
+     "at_frac": 0.8,
+     "dur_frac": 0.12
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.92,
+     "dur_frac": 0.08
+    }
+   ],
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh: Nếu gương nói ngược, bạn sẽ nói gì để gương khen bạn?"
+    },
+    {
+     "at": 0.72,
+     "text": "Linh: Comment nhé!"
+    }
+   ]
+  }
+ ]
+}

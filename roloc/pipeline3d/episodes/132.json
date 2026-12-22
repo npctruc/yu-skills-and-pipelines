@@ -1,0 +1,765 @@
+{
+ "id": "132",
+ "slug": "132_vat-do-nguy-hiem",
+ "title": "Vật Đỏ Nguy Hiểm",
+ "hook": "LINH NHÌN BÀN TAY NAM ĐANG PHÁT SÁNG ĐỎ RỰ",
+ "rule": "LUẬT: Không được chạm vào bất kỳ đồ vật màu đỏ nào",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "supermarket",
+   "narration": "Linh nhìn bàn tay Nam đang phát sáng đỏ rực sau khi chạm vào quả táo, cô bé hoảng hốt kêu lên tay cậu biến thành màu đỏ rồi.",
+   "subtitle": "Linh Nhìn Bàn Tay Nam Đang Phát Sáng Đỏ Rự",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "ruleCard": "LUẬT: Không được chạm vào bất kỳ đồ vật màu đỏ nào"
+  },
+  {
+   "id": "s02",
+   "env": "supermarket",
+   "narration": "Nam cố lau sạch bàn tay nhưng màu đỏ vẫn lan dần lên cánh tay, cậu sợ hãi nói mình chỉ chạm nhẹ thôi mà sao lại thế này.",
+   "subtitle": "Nam Cố Lau Sạch Bàn Tay Nhưng Màu Đỏ Vẫn L",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s03",
+   "env": "supermarket",
+   "narration": "Ông Tư đọc thông báo của Roloc: luật mới cấm mọi người chạm vào bất kỳ đồ vật màu đỏ nào, dù chỉ chạm nhẹ một chút.",
+   "subtitle": "Ông Tư Đọc Thông Báo Của Roloc",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s04",
+   "env": "supermarket",
+   "narration": "Mẹ phát hiện những món đồ màu đỏ đang tự di chuyển về phía Nam, bà hoảng hốt cảnh báo chúng đang săn đuổi con trai mình.",
+   "subtitle": "Mẹ Phát Hiện Những Món Đồ Màu Đỏ Đang Tự D",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s05",
+   "env": "supermarket",
+   "narration": "Linh nhanh nhẹn né một chiếc xe đẩy đỏ đang lao tới rất nhanh, cô bé hét lên đừng để nó chạm vào chúng ta nhé.",
+   "subtitle": "Linh Nhanh Nhẹn Né Một Chiếc Xe Đẩy Đỏ Đan",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s06",
+   "env": "supermarket",
+   "narration": "Nam nhảy qua những quả cà chua đỏ rơi đầy dưới đất, cậu bực bội than rằng cả siêu thị này toàn là màu đỏ nguy hiểm.",
+   "subtitle": "Nam Nhảy Qua Những Quả Cà Chua Đỏ Rơi Đầy",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s07",
+   "env": "supermarket",
+   "narration": "Mẹ phát hiện các vật màu đỏ đang chặn kín lối ra của siêu thị, bà lo lắng nói cánh cửa ra vào đã bị khóa rồi.",
+   "subtitle": "Mẹ Phát Hiện Các Vật Màu Đỏ Đang Chặn Kín",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "supermarket",
+   "narration": "Ông Tư lấy chiếc khăn màu xanh phủ kín lên chiếc hộp đỏ, ông đắc ý nói chúng ta có thể che giấu màu sắc của chúng.",
+   "subtitle": "Ông Tư Lấy Chiếc Khăn Màu Xanh Phủ Kín Lên",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "supermarket",
+   "narration": "Linh dùng khăn phủ từng món đồ đỏ nằm trên lối đi, cô bé vui mừng thông báo chúng ta đã có đường an toàn rồi đây.",
+   "subtitle": "Linh Dùng Khăn Phủ Từng Món Đồ Đỏ Nằm Trên",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "supermarket",
+   "narration": "Một quả bóng đỏ bất ngờ lăn xuống và suýt chạm vào chân Nam, cậu hoảng sợ kêu cứu và nhảy lùi lại thật nhanh.",
+   "subtitle": "Một Quả Bóng Đỏ Bất Ngờ Lăn Xuống Và Suýt",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "supermarket",
+   "narration": "Mẹ kéo mạnh Nam tránh khỏi quả bóng đỏ đang lăn tới, bà nghiêm giọng nhắc con đừng chủ quan nữa kẻo gặp nguy hiểm lớn.",
+   "subtitle": "Mẹ Kéo Mạnh Nam Tránh Khỏi Quả Bóng Đỏ Đan",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "supermarket",
+   "narration": "Ông Tư phát hiện một chiếc nút đỏ nằm giấu dưới quầy hàng, ông nói đó chính là công tắc điều khiển luật kỳ lạ này.",
+   "subtitle": "Ông Tư Phát Hiện Một Chiếc Nút Đỏ Nằm Giấu",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "supermarket",
+   "narration": "Linh nhìn nút đỏ nằm giữa đống đồ đỏ đang chuyển động không ngừng, cô bé buồn bã nói không ai có thể đến gần được.",
+   "subtitle": "Linh Nhìn Nút Đỏ Nằm Giữa Đống Đồ Đỏ Đang",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "supermarket",
+   "narration": "Nam dùng cây chổi dài đẩy một chiếc hộp xanh về phía công tắc, cậu cười nói mình sẽ không chạm trực tiếp vào nó đâu.",
+   "subtitle": "Nam Dùng Cây Chổi Dài Đẩy Một Chiếc Hộp Xa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "supermarket",
+   "narration": "Những món đồ đỏ đồng loạt lao về phía chiếc hộp xanh của Nam, Mẹ hoảng hốt kêu lên chúng đã phát hiện ra kế hoạch rồi.",
+   "subtitle": "Những Món Đồ Đỏ Đồng Loạt Lao Về Phía Chiế",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "supermarket",
+   "narration": "Ông Tư dùng cây gậy giữ đám đồ vật đỏ khỏi tràn tới gần, ông giục Nam đẩy mạnh lên trước khi mọi thứ quá muộn.",
+   "subtitle": "Ông Tư Dùng Cây Gậy Giữ Đám Đồ Vật Đỏ Khỏi",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "supermarket",
+   "narration": "Chiếc hộp xanh bất ngờ đổ xuống để lộ công tắc đỏ đang nhấp nháy, Linh hoảng hốt kêu nó sắp bị vùi mất rồi Nam ơi.",
+   "subtitle": "Chiếc Hộp Xanh Bất Ngờ Đổ Xuống Để Lộ Công",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "supermarket",
+   "narration": "Nam dùng cán chổi đẩy công tắc trong khi quả bóng đỏ lao thẳng tới, cậu nghiến răng nói mình không được chạm vào nó.",
+   "subtitle": "Nam Dùng Cán Chổi Đẩy Công Tắc Trong Khi Q",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s19",
+   "env": "supermarket",
+   "narration": "Công tắc tắt hẳn, mọi vật đỏ đứng im và cửa siêu thị mở ra, Mẹ mỉm cười nhẹ nhõm nói chúng ta thoát rồi các con.",
+   "subtitle": "Công Tắc Tắt Hẳn",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Linh hỏi khán giả nếu cả thế giới đều có đồ vật màu đỏ nguy hiểm rình rập khắp nơi, bạn sẽ làm gì, hãy comment nhé.",
+   "subtitle": "Linh Hỏi Khán Giả Nếu Cả Thế Giới Đều Có Đ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

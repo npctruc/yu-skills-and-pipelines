@@ -1,0 +1,741 @@
+{
+ "id": "026",
+ "slug": "026_hua-la-khong-the-pha",
+ "title": "Hứa là không thể phá",
+ "hook": "NAM HỨA KHÔNG RỜI PHÒNG, CHÂN CẬU KHÔNG NHÚC NHÍCH NỔI.",
+ "rule": "LUẬT: LỜI HỨA KHÔNG THỂ PHÁ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "bedroom",
+   "narration": "Nam hứa không rời phòng cả tối, rồi chân cậu dính chặt xuống sàn, không nhúc nhích nổi một bước nào. Cứng đơ luôn rồi.",
+   "subtitle": "Nam hứa không rời phòng, chân dính chặt xuống sàn!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "freeze",
+     "at": 0.3,
+     "span": 0.4
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "shake": 0.02,
+   "shakeAt": 0.6,
+   "ruleCard": "LUẬT: LỜI HỨA KHÔNG THỂ PHÁ"
+  },
+  {
+   "id": "s02",
+   "env": "bedroom",
+   "narration": "Mẹ gọi xuống ăn cơm, Nam gào lên: Mẹ ơi con hứa không rời phòng, cứu con với mẹ ơi! Mẹ hoảng hốt lắm.",
+   "subtitle": "Mẹ ơi, con hứa không rời phòng, cứu con!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "knock",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư bảo lời hứa chỉ hết khi đúng thời gian đã nói, nên hứa gì cũng phải nói rõ hạn. Nam gật gù hiểu ra.",
+   "subtitle": "Lời hứa chỉ hết đúng thời gian đã nói!",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "classroom",
+   "narration": "Nam hứa học hết mười trang trước bữa tối, tay cậu tự lật sách, mắt không rời nổi một dòng chữ. Linh trố mắt nhìn.",
+   "subtitle": "Nam hứa học mười trang, tay tự lật sách!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "Sáng hôm sau, lời hứa dậy lúc năm giờ kéo Nam bật dậy, dù mắt cậu còn nhắm tịt vì buồn ngủ. Mắt vẫn nhắm tịt.",
+   "subtitle": "Hứa dậy năm giờ, Nam bật dậy luôn!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "freeze",
+     "at": 0.3,
+     "span": 0.4
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "supermarket",
+   "narration": "Vào siêu thị, Nam hứa không ăn vặt một tuần, tay vừa chạm gói kẹo đã tự rụt lại ngay. Linh cười lăn cười bò.",
+   "subtitle": "Hứa không ăn vặt, tay tự rụt lại!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "at": 0.3,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "KẸO 5.000đ",
+    "priceX": 2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     2.3,
+     1.75,
+     -2.2
+    ],
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "KẸO 5.000đ"
+     },
+     {
+      "at_frac": 0.5,
+      "text": "KHÔNG ĂN VẶT"
+     },
+     {
+      "at_frac": 0.85,
+      "text": "1 TUẦN!"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "env": "street_day",
+   "narration": "Ngoài phố, ai cũng dùng lời hứa để tập thể dục, bỏ thuốc, và giữ đúng giờ hẹn với nhau mỗi ngày. Thị trấn thật kỳ lạ.",
+   "subtitle": "Ai cũng dùng lời hứa để giữ kỷ luật!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": 2.9,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": 1.2,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": -0.3
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 8
+   }
+  },
+  {
+   "id": "s08",
+   "env": "school_hall",
+   "narration": "Chiều đó Nam lỡ hẹn, Linh giận tím mặt: Cậu hứa rồi mà, sao lúc nào cậu cũng quên tớ vậy? Nam cúi đầu im lặng.",
+   "subtitle": "Cậu hứa rồi mà, sao cứ quên tớ?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "school_hall",
+   "narration": "Linh hét lên: Tớ hứa không bao giờ cần cậu nữa, không bao giờ gọi cậu nữa, nhớ cho kỹ đấy! Không khí lạnh hẳn xuống.",
+   "subtitle": "Tớ hứa không bao giờ cần cậu nữa!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "back_away",
+     "at": 0.3,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "shake": 0.02,
+   "shakeAt": 0.5
+  },
+  {
+   "id": "s10",
+   "env": "street_night",
+   "narration": "Đêm đó Linh đi lạc trong mưa, điện thoại hết pin, cô muốn gọi Nam mà miệng không mở ra nổi. Mưa vẫn rơi không ngớt.",
+   "subtitle": "Linh lạc trong mưa, không gọi Nam được!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "tremble",
+     "at": 0.2,
+     "span": 0.6
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "rain"
+   }
+  },
+  {
+   "id": "s11",
+   "env": "forest",
+   "narration": "Linh chạy vào rừng tránh mưa, trượt chân ngã xuống hố sâu, hét mãi mà chẳng ai nghe thấy tiếng cô. Tiếng hét vọng rất xa.",
+   "subtitle": "Linh ngã xuống hố sâu trong rừng!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "tremble",
+     "at": 0.2,
+     "span": 0.6
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true,
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s12",
+   "env": "bedroom",
+   "narration": "Cùng lúc đó, Nam đang ngủ bỗng bật dậy, tim đập thình thịch như có ai đang gọi tên mình vậy. Nam chạy ra khỏi nhà.",
+   "subtitle": "Nam bật dậy, tim đập thình thịch!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "freeze",
+     "at": 0.3,
+     "span": 0.4
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "street_night",
+   "narration": "Chân Nam tự bước ra khỏi nhà, chạy xuyên màn mưa, như có sợi dây vô hình kéo cậu đi vậy. Mưa quất rát cả mặt.",
+   "subtitle": "Chân Nam tự chạy xuyên màn mưa!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "rain"
+   }
+  },
+  {
+   "id": "s14",
+   "env": "forest",
+   "narration": "Nam tìm thấy Linh dưới hố, Linh khóc: Sao cậu biết tớ ở đây, tớ đâu có gọi cậu đâu? Linh khóc to hơn nữa.",
+   "subtitle": "Sao cậu biết tớ ở đây?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true,
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s15",
+   "env": "forest",
+   "narration": "Nam gãi đầu: Tớ mơ thấy một Linh khác, và tớ đã hứa dù vũ trụ nào cũng tìm thấy cậu. Tim Nam đập thình thịch.",
+   "subtitle": "Dù vũ trụ nào tớ cũng tìm thấy cậu!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s16",
+   "env": "clock_tower",
+   "narration": "Ông Tư bảo lời hứa đó từ vũ trụ khác vẫn còn hiệu lực, nên hai đứa luôn gặp lại nhau mãi. Hai đứa nhìn nhau sững sờ.",
+   "subtitle": "Lời hứa từ vũ trụ khác vẫn còn hiệu lực!",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "sunset": true,
+    "time": "18:00",
+    "crowd": 5,
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "18:00"
+     },
+     {
+      "at_frac": 0.6,
+      "text": "MÃI MÃI"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s17",
+   "env": "street_sunset",
+   "narration": "Linh cúi đầu: Tớ xin lỗi, tớ không nên hứa lúc đang giận, suýt nữa thì tớ gặp nguy hiểm rồi. Nam nắm tay Linh chặt.",
+   "subtitle": "Tớ xin lỗi, không nên hứa lúc giận!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 4
+   }
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Nam cười: Vậy hứa lại đi, hứa là lúc giận cũng phải nói thật lòng mình muốn gì, được không? Linh gật đầu lia lịa.",
+   "subtitle": "Hứa lúc giận cũng nói thật lòng nhé?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "noNumber": true
+   }
+  },
+  {
+   "id": "s19",
+   "env": "street_dawn",
+   "narration": "Sáng hôm sau Linh vừa cầm điện thoại lên, Nam đã đứng trước cổng nhà cô, tay cầm hai ổ bánh mì. Linh sững người tại chỗ.",
+   "subtitle": "Nam đến trước cả khi Linh kịp gọi!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "phone"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "appear",
+     "at": 0.45
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Linh cười: Cậu đến trước cả khi tớ kịp gọi luôn. Còn bạn, bạn dám hứa điều gì nhất nào? Hai đứa cười thật tươi.",
+   "subtitle": "Còn bạn, bạn dám hứa điều gì nhất?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "noNumber": true
+   }
+  }
+ ]
+}

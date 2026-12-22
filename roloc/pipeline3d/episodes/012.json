@@ -1,0 +1,472 @@
+{
+ "id": "012",
+ "slug": "012_cham-la-nghe",
+ "title": "Chạm là nghe",
+ "hook": "NAM VỪA CHẠM VÀO LINH, CẢ THỊ TRẤN NGHE THẤY TIẾNG TIM CẬU ĐẬP.",
+ "rule": "LUẬT: CHẠM VÀO AI LÀ CẢ PHỐ NGHE CẢM XÚC THẬT",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "street_day",
+   "narration": "Ở thế giới này, cứ chạm vào ai là cả phố nghe rõ cảm xúc thật trong đầu người đó nè.",
+   "subtitle": "Ở thế giới này, cứ chạm vào ai là cả phố nghe rõ cảm xúc thật.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "ruleCard": "LUẬT: CHẠM VÀO AI LÀ CẢ PHỐ NGHE CẢM XÚC THẬT"
+  },
+  {
+   "id": "s02",
+   "env": "street_day",
+   "narration": "Nam chạm vai Linh, lập tức ai cũng nghe cậu nghĩ tóc hồng hôm nay xinh ghê.",
+   "subtitle": "Tóc hồng hôm nay xinh ghê!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s03",
+   "env": "street_day",
+   "narration": "Linh cười tít mắt, còn Nam đỏ mặt chạy vòng quanh vì không giấu nổi nữa nha.",
+   "subtitle": "Không giấu nổi nữa rồi!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "back_away",
+     "dist": 1.4,
+     "at": 0.15,
+     "span": 0.6
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "tremble",
+     "at": 0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s04",
+   "env": "supermarket",
+   "narration": "Hai đứa nảy ý hay, chạm tay nhau để khỏi nói mà vẫn hiểu bài kiểm tra mai.",
+   "subtitle": "Chạm tay là hiểu nhau!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "phone",
+     "phone": true
+    },
+    {
+     "who": "linh",
+     "x": -0.40000000000000013,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": 1.2,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": -0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.7,
+     8.0
+    ],
+    "to": [
+     0,
+     2.45,
+     6.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.4
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s05",
+   "env": "supermarket",
+   "narration": "Nhưng ông Tư chạm vào Nam, cả siêu thị nghe ông đang giấu bánh cho cháu gái.",
+   "subtitle": "Ông Tư giấu bánh cho ai?",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.7,
+     8.0
+    ],
+    "to": [
+     0,
+     2.45,
+     6.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.4
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s06",
+   "env": "supermarket",
+   "narration": "Rồi Linh vô tình chạm Nam, nghe rõ cậu sợ mình học dở nên giả vờ vui.",
+   "subtitle": "Cậu ấy đang giả vờ vui.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "back_away",
+     "dist": 1.4,
+     "at": 0.15,
+     "span": 0.6
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": 0,
+     "expr": "sad",
+     "action": "turn",
+     "toRy": 2.6,
+     "at": 0.35,
+     "span": 0.45
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.7,
+     8.0
+    ],
+    "to": [
+     0,
+     2.45,
+     6.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.4
+    ]
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s07",
+   "env": "house_front",
+   "narration": "Về nhà, Mẹ chạm nhẹ tay Nam, ai cũng nghe Mẹ thương con mà chẳng nói.",
+   "subtitle": "Mẹ thương con lắm.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.0
+    ],
+    "to": [
+     0,
+     2.35,
+     7.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.6
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "props": {
+    "noNumber": true
+   }
+  },
+  {
+   "id": "s08",
+   "env": "house_front",
+   "narration": "Nam chủ động nắm tay Mẹ, để cả phố nghe cậu cảm ơn và hứa cố gắng hơn.",
+   "subtitle": "Con cảm ơn mẹ!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.0
+    ],
+    "to": [
+     0,
+     2.35,
+     7.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.6
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "props": {
+    "noNumber": true
+   }
+  },
+  {
+   "id": "s09",
+   "env": "street_dawn",
+   "narration": "Hóa ra cảm xúc thật không đáng sợ, đáng sợ là giấu mãi, bạn dám chạm thử ai chưa?",
+   "subtitle": "Bạn dám chạm thử ai chưa?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": -0.40000000000000013,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": 1.2,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": -0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.2
+    ],
+    "to": [
+     0,
+     2.4,
+     8.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  }
+ ]
+}

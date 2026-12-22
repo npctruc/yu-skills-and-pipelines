@@ -1,0 +1,749 @@
+{
+ "id": "142",
+ "slug": "142_tieng-vo-tay-doi-cho",
+ "title": "Tiếng Vỗ Tay Đổi Chỗ",
+ "hook": "NAM ĐANG NGỒI TRÊN GHẾ BỖNG XUẤT HIỆN NGAY",
+ "rule": "LUẬT: Vỗ tay sẽ đổi chỗ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam đang ngồi trên ghế bỗng xuất hiện ngay giữa phòng khách sau tiếng vỗ tay của Linh, còn Linh lại ngồi đúng vị trí của Nam.",
+   "subtitle": "Nam Đang Ngồi Trên Ghế Bỗng Xuất Hiện Ngay",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Vỗ tay sẽ đổi chỗ"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Mẹ vừa vỗ tay gọi cả nhà ăn cơm thì lập tức đổi chỗ với Ông Tư, khiến bát cơm trên tay bà rơi xuống bàn.",
+   "subtitle": "Mẹ Vừa Vỗ Tay Gọi Cả Nhà Ăn Cơm Thì Lập Tứ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư giải thích luật mới: mỗi lần ai đó vỗ tay, người vỗ sẽ đổi vị trí với người ở gần mình nhất trong khoảnh khắc đó.",
+   "subtitle": "Ông Tư Giải Thích Luật Mới",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "hallway",
+   "narration": "Linh đứng ở hành lang vỗ tay liên tục, liên tục đổi chỗ với Nam khiến Nam chóng mặt, va vào tường và không biết mình đang ở đâu.",
+   "subtitle": "Linh Đứng Ở Hành Lang Vỗ Tay Liên Tục, Liê",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "Mẹ vào phòng ngủ dọn giường, Linh đứng ngoài cửa vỗ tay khiến Mẹ xuất hiện ngoài hành lang, còn Linh nằm ngay trên giường cười lớn.",
+   "subtitle": "Mẹ Vào Phòng Ngủ Dọn Giường, Linh Đứng Ngo",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Nam đứng trước cửa nhà, cố gắng không vỗ tay dù muỗi bay quanh mặt, Ông Tư dặn chỉ cần một tiếng vỗ cũng đủ gây rắc rối.",
+   "subtitle": "Nam Đứng Trước Cửa Nhà, Cố Gắng Không Vỗ T",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "classroom",
+   "narration": "Linh vào lớp học, vỗ tay một cái rồi đổi chỗ với Nam đang đứng trên bục giảng, khiến cả lớp tưởng Linh sắp thuyết trình thay Nam.",
+   "subtitle": "Linh Vào Lớp Học, Vỗ Tay Một Cái Rồi Đổi C",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "supermarket",
+   "narration": "Mẹ đi siêu thị mua đồ, Linh vỗ tay từ xa khiến Mẹ đổi chỗ với một người đang đứng cạnh quầy cá, làm bà giật mình hét lên.",
+   "subtitle": "Mẹ Đi Siêu Thị Mua Đồ, Linh Vỗ Tay Từ Xa K",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "market",
+   "narration": "Nam theo Mẹ ra chợ, vô tình vỗ tay đuổi ruồi rồi lập tức đổi chỗ với Mẹ, đứng giữa sạp rau còn Mẹ bị đẩy ra giữa đường.",
+   "subtitle": "Nam Theo Mẹ Ra Chợ, Vô Tình Vỗ Tay Đuổi Ru",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "bus_stop",
+   "narration": "Linh đứng ở bến xe vỗ tay trêu Nam, đổi chỗ với Nam đang ngồi trên ghế chờ, khiến Nam xuất hiện ngay sát mép đường.",
+   "subtitle": "Linh Đứng Ở Bến Xe Vỗ Tay Trêu Nam, Đổi Ch",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "street_day",
+   "narration": "Ông Tư đi trên phố, nghe tiếng vỗ tay từ phía sau liền đổi chỗ với Linh, suýt nữa va vào chiếc xe đạp đang lao tới.",
+   "subtitle": "Ông Tư Đi Trên Phố, Nghe Tiếng Vỗ Tay Từ P",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "clock_tower",
+   "narration": "Nam leo lên tháp đồng hồ ngắm cảnh, Linh ở dưới vỗ tay khiến hai anh em đổi chỗ, Nam rơi xuống bãi cỏ còn Linh đứng trên tháp.",
+   "subtitle": "Nam Leo Lên Tháp Đồng Hồ Ngắm Cảnh, Linh Ở",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Linh vào rừng chơi, vỗ tay gọi Nam nhưng lại đổi chỗ với Nam đang đứng bên kia con suối, khiến cả hai đều ướt sũng.",
+   "subtitle": "Linh Vào Rừng Chơi, Vỗ Tay Gọi Nam Nhưng L",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true
+   }
+  },
+  {
+   "id": "s14",
+   "env": "living_room",
+   "narration": "Mẹ nghiêm khắc cấm Linh vỗ tay trong nhà, nhưng Linh chỉ gõ nhẹ hai bàn tay vào nhau cũng đủ đổi chỗ với Mẹ.",
+   "subtitle": "Mẹ Nghiêm Khắc Cấm Linh Vỗ Tay Trong Nhà,",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "hallway",
+   "narration": "Ông Tư bảo mọi người đeo găng tay dày để không tạo tiếng vỗ, Nam gật đầu rồi phát cho Mẹ và Linh mỗi người một đôi.",
+   "subtitle": "Ông Tư Bảo Mọi Người Đeo Găng Tay Dày Để K",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "bedroom",
+   "narration": "Linh đeo găng tay vẫn cố vỗ thật mạnh, đổi chỗ với Nam đang nằm trên giường, khiến Nam xuất hiện ngay trước cửa phòng ngủ.",
+   "subtitle": "Linh Đeo Găng Tay Vẫn Cố Vỗ Thật Mạnh, Đổi",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "street_day",
+   "narration": "Nam đứng giữa phố, một tiếng vỗ tay bất ngờ khiến Nam đổi chỗ với Linh đang ở bên kia đường, ngay lúc một chiếc xe lao tới.",
+   "subtitle": "Nam Đứng Giữa Phố, Một Tiếng Vỗ Tay Bất Ng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "street_day",
+   "narration": "Ông Tư nhanh chóng vỗ tay, đổi chỗ với Linh để kéo cô bé khỏi nguy hiểm, còn Nam lao tới ôm chặt em gái.",
+   "subtitle": "Ông Tư Nhanh Chóng Vỗ Tay, Đổi Chỗ Với Lin",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Mẹ, Ông Tư, Nam và Linh cùng ngồi yên trong phòng khách, không ai vỗ tay nữa, mọi thứ cuối cùng trở lại bình thường như trước.",
+   "subtitle": "Mẹ, Ông Tư, Nam Và Linh Cùng Ngồi Yên Tron",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Linh hỏi khán giả: nếu vỗ tay một cái là đổi chỗ với người gần nhất, bạn sẽ vỗ tay để trêu ai đầu tiên? Comment tên người đó nhé!",
+   "subtitle": "Linh Hỏi Khán Giả",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

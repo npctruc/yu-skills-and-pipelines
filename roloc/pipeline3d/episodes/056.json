@@ -1,0 +1,690 @@
+{
+ "id": "056",
+ "slug": "056_chiec-ghe-trong-lop-hoc",
+ "title": "Chiếc Ghế Trong Lớp Học",
+ "hook": "GHẾ TRỐNG TỰ DI CHUYỂN.",
+ "rule": "LUẬT: Trong lớp học Roloc, chiếc ghế trống sẽ giữ lại chỗ cho học sinh từng ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "classroom",
+   "narration": "Cô giáo: “Lớp mình thiếu một bạn… nhưng sổ chỉ có 29 tên. Một chiếc ghế trống tự kéo ra giữa lớp.",
+   "subtitle": "Ghế Trống Tự Di Chuyển.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Trong lớp học Roloc, chiếc ghế trống sẽ giữ lại chỗ cho học sinh từng "
+  },
+  {
+   "id": "s02",
+   "env": "classroom",
+   "narration": "Hà: “Ghế đó từ đầu năm đã không ai ngồi mà. Trên mặt bàn trống có vết khắc tên mờ. Zoom vào vết khắc.",
+   "subtitle": "Tên Bị Xóa.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "classroom",
+   "narration": "Cô giáo: “Ghế trống giữ chỗ cho người bị quên. Không nhớ tên trước giờ ra chơi, lớp sẽ mất thêm một bạn. Chuông lớp vang lên.",
+   "subtitle": "Luật: Nhớ Tên Trước Giờ Ra Chơi.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "classroom",
+   "narration": "Nam: “Mình từng ngồi cạnh ai ở bàn cuối nhỉ? Nam nhìn chiếc bút chì gãy trong hộp bút. Hình ảnh bạn học mờ hiện lên.",
+   "subtitle": "Ký Ức Bàn Cuối.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "classroom",
+   "narration": "Hà: “Bạn ấy hay bị trêu vì nói lắp… Cả lớp im lặng, vài bạn cúi đầu. Âm thanh lớp học tắt dần. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Người Bị Bỏ Quên.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle",
+     "job": "student"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "classroom",
+   "narration": "Cô giáo: “Ai còn giữ ảnh lớp đầu năm? Một học sinh mở điện thoại, ảnh lớp có khoảng trống hình người.",
+   "subtitle": "Ảnh Lớp Thiếu Một Người.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "hallway",
+   "narration": "Nam: “Bạn ấy từng cho mình mượn tẩy. Nam tìm thấy cục tẩy có chữ cái đầu tiên của tên bạn. Cục tẩy phát sáng nhẹ.",
+   "subtitle": "Chữ Cái Đầu Tiên: T.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "classroom",
+   "narration": "Học sinh: “Tên bạn ấy là Tuấn? Tú? Tâm? Mỗi lần đoán sai, một cái tên trong sổ mờ đi. Chữ trong sổ tan dần.",
+   "subtitle": "Đoán Sai Làm Mờ Sổ Điểm Danh.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "classroom",
+   "narration": "Hà: “Bạn ấy vẽ rất đẹp, hay vẽ tháp đồng hồ. Hà mở vở cũ, thấy bức vẽ tháp đồng hồ ký tên tắt. Nét vẽ chuyển động nhẹ.",
+   "subtitle": "Bức Vẽ Tháp Đồng Hồ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "classroom",
+   "narration": "Nam: “Giờ ra chơi bạn ấy luôn ngồi một mình. Hai bạn nhìn ra sân trường trống. Tiếng cười sân trường xa dần.",
+   "subtitle": "Sự Cô Đơn Bị Bỏ Qua.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "classroom",
+   "narration": "Cô giáo: “Cô cũng đã không để ý đủ. Cô giáo đặt tay lên chiếc ghế trống. Ghế ngừng rung. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Lời Thừa Nhận Của Cô.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "classroom",
+   "narration": "Học sinh: “Bạn ấy chuyển trường sau khi bị cả lớp cười. Một bạn đứng lên thú nhận. Ánh sáng lớp dịu lại.",
+   "subtitle": "Sự Thật Được Nói Ra.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle",
+     "job": "student"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "classroom",
+   "narration": "Nam: “Tên bạn ấy là Thiện! Nguyễn Văn Thiện! Vết khắc trên bàn hiện rõ cái tên. Chữ khắc phát sáng.",
+   "subtitle": "Đã Nhớ Tên: Thiện.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "classroom",
+   "narration": "Cô giáo: “Thiện ơi, lớp xin lỗi em. Cả lớp đứng dậy hướng về ghế trống. Chuông gió vang nhẹ. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Lời Xin Lỗi Của Cả Lớp.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "classroom",
+   "narration": "Thiện: “Mình chỉ muốn có một người ngồi cạnh. Hình bóng Thiện xuất hiện ngồi vào ghế trống. Hình bóng trong suốt.",
+   "subtitle": "Thiện Trở Lại Trong Ký Ức.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "classroom",
+   "narration": "Hà: “Từ nay ghế này là chỗ của Thiện, không ai được quên. Hà đặt bức vẽ tháp đồng hồ lên bàn. Bức vẽ sáng ấm.",
+   "subtitle": "Chỗ Ngồi Được Giữ Lại.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "classroom",
+   "narration": "Cô giáo: “Sổ điểm danh có lại tên Thiện rồi! Tên Thiện hiện rõ trong sổ, các tên khác trở lại. Chữ hiện lên như được viết lại.",
+   "subtitle": "Sổ Điểm Danh Đầy Đủ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "classroom",
+   "narration": "Nam: “Thiện ơi, ra chơi đá bóng với mình nhé. Thiện gật đầu rồi tan biến, để lại cục tẩy trên bàn.",
+   "subtitle": "Lời Mời Muộn.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "classroom",
+   "narration": "Cô giáo: “Từ hôm nay, lớp mình không để ai ngồi một mình. Cả lớp đổi chỗ, ngồi thành vòng tròn.",
+   "subtitle": "Không Ai Bị Bỏ Lại.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "classroom",
+   "narration": "Nam: “Bạn còn nhớ tên người bạn từng bị cả lớp bỏ quên không? Nam nhìn vào camera, phía sau là chiếc ghế trống có bức vẽ.",
+   "subtitle": "Hãy Nhắc Tên Bạn Ấy. Comment Nhé.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

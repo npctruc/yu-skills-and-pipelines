@@ -1,0 +1,21 @@
+import { chromium } from 'playwright-core';
+import http from 'http'; import fs from 'fs'; import path from 'path';
+const root = process.cwd();
+const mime = {'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.json':'application/json'};
+const srv = http.createServer((req,res)=>{
+  const p = path.join(root, decodeURIComponent(req.url.split('?')[0]));
+  fs.readFile(p,(e,d)=>{ if(e){res.writeHead(404);res.end();} else {res.writeHead(200,{'Content-Type':mime[path.extname(p)]||'application/octet-stream'});res.end(d);} });
+});
+await new Promise(r=>srv.listen(0,r));
+const port = srv.address().port;
+const exe = process.env.HOME + '/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell';
+const browser = await chromium.launch({ executablePath: exe, args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'] });
+const page = await browser.newPage({ viewport:{width:720,height:1280} });
+page.on('console', m=>console.log('PAGE', m.type(), m.text()));
+page.on('pageerror', e=>console.log('PAGEERROR', e.message));
+await page.goto(`http://127.0.0.1:${port}/preview.html`);
+await page.waitForFunction(()=>window.ready, null, {timeout:30000});
+await page.evaluate(()=>window.setTime(1.2));
+await page.screenshot({ path:'/tmp/cast3d.png' });
+console.log('shot ok');
+await browser.close(); srv.close();

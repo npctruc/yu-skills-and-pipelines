@@ -1,0 +1,3054 @@
+{
+ "id": "119",
+ "slug": "119_sinh-nhat-bi-ban",
+ "title": "Sinh Nhật Bị Bán",
+ "hook": "SINH NHẬT GIÁ 13 TRIỆU",
+ "rule": "LUẬT: Sinh nhật đem bán được, nhưng người nhớ ngày đó sẽ quên",
+ "philosophy": "Một ngày vui bán được giá cao vì thứ thật sự bị bán là người nhớ đến mình; tiền sửa được đồ vật, không mua lại được một lời chúc thật",
+ "philosophyScore": 8.4,
+ "pinnedComment": "Nếu sinh nhật bán được 13 triệu, bạn bán một ngày vui hay giữ lại người nhớ ngày đó? Vì sao?",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "market",
+   "narration": "Ở thị trấn Mười Ba, sinh nhật đem bán được giá rất cao. Sáng nay bảng giá treo sinh nhật tuổi mười bảy của Nam lên năm trăm nghìn.",
+   "subtitle": "Ở thị trấn Mười Ba, sinh nhật đem bán được giá rất cao.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "npc",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "vendor"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "TUỔI 17",
+    "after": "500 NGHÌN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 11900,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở thị trấn Mười Ba, sinh nhật đem bán được giá rất cao."
+    },
+    {
+     "at": 0.52,
+     "text": "Sáng nay bảng giá treo sinh nhật tuổi mười bảy của Nam lên năm trăm nghìn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1190,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 13,
+    "from": 13,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s02",
+   "env": "market",
+   "narration": "Bán một sinh nhật, bạn nhận tiền ngay, nhưng mất ký ức ngày hôm đó. Mất cả những người đã nhớ và chúc mừng bạn trong ngày ấy.",
+   "subtitle": "Bán một sinh nhật, bạn nhận tiền ngay, nhưng mất ký ức ngày hôm đó.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "blank",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "confused",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "balloon",
+    "label": "",
+    "before": "NHẬN TIỀN NGAY",
+    "after": "MẤT NGƯỜI NHỚ",
+    "effect": "vanish",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 11901,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bán một sinh nhật, bạn nhận tiền ngay, nhưng mất ký ức ngày hôm đó."
+    },
+    {
+     "at": 0.52,
+     "text": "Mất cả những người đã nhớ và chúc mừng bạn trong ngày ấy."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1191,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 13,
+    "from": 13,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s03",
+   "env": "market",
+   "narration": "Bác bán rau bán sinh nhật tuổi năm mươi, sửa được mái nhà dột lâu năm. Bác cười bảo một ngày vui đổi lấy mười năm khô ráo. Cả chợ gật gù khen bác khôn.",
+   "subtitle": "Bác bán rau bán sinh nhật tuổi năm mươi, sửa được mái nhà dột lâu năm.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "teacher"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "stall",
+    "label": "",
+    "before": "TUỔI 50",
+    "after": "10 NĂM KHÔ RÁO",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 11902,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bác bán rau bán sinh nhật tuổi năm mươi, sửa được mái nhà dột lâu năm."
+    },
+    {
+     "at": 0.52,
+     "text": "Bác cười bảo một ngày vui đổi lấy mười năm khô ráo. Cả chợ gật gù khen bác khôn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1192,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 13,
+    "from": 13,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s04",
+   "env": "street_day",
+   "narration": "Còn tôi thì cần hai triệu sửa chiếc xe máy cũ của mẹ. Xe hỏng ba lần một tuần, mẹ đi chợ phải dắt bộ hai cây số.",
+   "subtitle": "Còn tôi thì cần hai triệu sửa chiếc xe máy cũ của mẹ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "worried",
+     "action": "kneel_look",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "kneel_look",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "sad",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -1.75,
+       "endRy": 0.7
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "bike",
+    "label": "",
+    "before": "CẦN 2 TRIỆU",
+    "after": "DẮT BỘ 2 CÂY SỐ",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 11903,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Còn tôi thì cần hai triệu sửa chiếc xe máy cũ của mẹ."
+    },
+    {
+     "at": 0.52,
+     "text": "Xe hỏng ba lần một tuần, mẹ đi chợ phải dắt bộ hai cây số."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1193,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 13,
+    "from": 13,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s05",
+   "env": "market",
+   "narration": "Người mua trả tôi bảy trăm nghìn, rồi một triệu, rồi đúng hai triệu. Tôi ký tên, điện thoại báo tiền về, tim đập nhanh hơn trống trường.",
+   "subtitle": "Người mua trả tôi bảy trăm nghìn, rồi một triệu, rồi đúng hai triệu.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "hesitant",
+     "action": "phone",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "phone",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "farmer"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "wallet",
+    "label": "",
+    "before": "700 NGHÌN",
+    "after": "2 TRIỆU",
+    "effect": "count",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 11904,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Người mua trả tôi bảy trăm nghìn, rồi một triệu, rồi đúng hai triệu."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi ký tên, điện thoại báo tiền về, tim đập nhanh hơn trống trường."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1194,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 8,
+    "from": 13,
+    "delta": -5,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Tối đó mẹ hỏi tôi sinh ngày mấy, rồi cười xòa vì quên mất hẳn. Tôi cũng cười theo, nhưng miếng cơm trong miệng bỗng nhạt hẳn đi.",
+   "subtitle": "Tối đó mẹ hỏi tôi sinh ngày mấy, rồi cười xòa vì quên mất hẳn.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "confused",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "nam",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "sad",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "SINH NGÀY MẤY?",
+    "after": "MẸ QUÊN MẤT",
+    "effect": "vanish",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11905,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tối đó mẹ hỏi tôi sinh ngày mấy, rồi cười xòa vì quên mất hẳn."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi cũng cười theo, nhưng miếng cơm trong miệng bỗng nhạt hẳn đi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 5,
+    "from": 8,
+    "delta": -3,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s07",
+   "env": "classroom",
+   "narration": "Linh mở sổ tay, trang ghi sinh nhật của tôi trắng xóa một dòng dài. Bạn nhìn tôi rất lâu, hỏi chúng ta quen nhau từ khi nào.",
+   "subtitle": "Linh mở sổ tay, trang ghi sinh nhật của tôi trắng xóa một dòng dài.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "TRANG TRẮNG XÓA",
+    "after": "QUEN TỪ KHI NÀO?",
+    "effect": "vanish",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11906,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh mở sổ tay, trang ghi sinh nhật của tôi trắng xóa một dòng dài."
+    },
+    {
+     "at": 0.52,
+     "text": "Bạn nhìn tôi rất lâu, hỏi chúng ta quen nhau từ khi nào."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1196,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 4,
+    "from": 5,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s08",
+   "env": "market",
+   "narration": "Ngoài chợ, sinh nhật tuổi mười tám vừa bán được năm triệu đồng tròn. Người ta xếp hàng bán tuổi trẻ, như bán rau buổi sáng sớm. Ai cũng nghĩ mình lời to.",
+   "subtitle": "Ngoài chợ, sinh nhật tuổi mười tám vừa bán được năm triệu đồng tròn.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "grin",
+     "action": "raise_hand",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "raise_hand",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "teacher"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "worried",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "worried",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "TUỔI 18",
+    "after": "5 TRIỆU",
+    "effect": "count",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 11907,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ngoài chợ, sinh nhật tuổi mười tám vừa bán được năm triệu đồng tròn."
+    },
+    {
+     "at": 0.52,
+     "text": "Người ta xếp hàng bán tuổi trẻ, như bán rau buổi sáng sớm. Ai cũng nghĩ mình lời to."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1197,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 4,
+    "from": 4,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s09",
+   "env": "living_room",
+   "narration": "Mẹ nấu món tôi thích nhất, nhưng không nhớ vì sao mẹ nấu món đó. Trên tủ lạnh, tờ lịch khoanh tròn ngày sinh tôi đã phai mực.",
+   "subtitle": "Mẹ nấu món tôi thích nhất, nhưng không nhớ vì sao mẹ nấu món đó.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "confused",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.1,
+       "toZ": -1.85,
+       "endRy": 0.45
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "cry",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "MÓN TÔI THÍCH",
+    "after": "LỊCH PHAI MỰC",
+    "effect": "vanish",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11908,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ nấu món tôi thích nhất, nhưng không nhớ vì sao mẹ nấu món đó."
+    },
+    {
+     "at": 0.52,
+     "text": "Trên tủ lạnh, tờ lịch khoanh tròn ngày sinh tôi đã phai mực."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 3,
+    "from": 4,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s10",
+   "env": "market",
+   "narration": "Tôi chạy ra chợ mua lại sinh nhật của mình, giá đã lên mười ba triệu. Hai triệu trong túi tôi bỗng nhỏ như mấy đồng tiền lẻ.",
+   "subtitle": "Tôi chạy ra chợ mua lại sinh nhật của mình, giá đã lên mười ba triệu.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "determined",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -2.2,
+       "toZ": -1.2,
+       "endRy": 0.35
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "npc",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "blank",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "farmer"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "MUA LẠI",
+    "after": "13 TRIỆU",
+    "effect": "count",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 11909,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi chạy ra chợ mua lại sinh nhật của mình, giá đã lên mười ba triệu."
+    },
+    {
+     "at": 0.52,
+     "text": "Hai triệu trong túi tôi bỗng nhỏ như mấy đồng tiền lẻ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1199,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 2,
+    "from": 3,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s11",
+   "env": "market",
+   "narration": "Ông Tư nói ông bán sinh nhật tuổi hai mươi từ bốn mươi năm trước. Đến giờ ông vẫn không nhớ ai đã ôm ông hôm đó. Ông cười mà mắt buồn rười rượi.",
+   "subtitle": "Ông Tư nói ông bán sinh nhật tuổi hai mươi từ bốn mươi năm trước.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "bittersweet",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "balloon",
+    "label": "",
+    "before": "TUỔI 20",
+    "after": "40 NĂM KHÔNG NHỚ",
+    "effect": "vanish",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 11910,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư nói ông bán sinh nhật tuổi hai mươi từ bốn mươi năm trước."
+    },
+    {
+     "at": 0.52,
+     "text": "Đến giờ ông vẫn không nhớ ai đã ôm ông hôm đó. Ông cười mà mắt buồn rười rượi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1200,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 2,
+    "from": 2,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s12",
+   "env": "street_day",
+   "narration": "Người mua sinh nhật của tôi là bà cụ bán vé số đầu ngõ. Bà bảo tám mươi năm rồi, chưa ai nhớ sinh nhật của bà.",
+   "subtitle": "Người mua sinh nhật của tôi là bà cụ bán vé số đầu ngõ.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "guard"
+    },
+    {
+     "who": "nam",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "shock",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "letter",
+    "label": "",
+    "before": "BÀ CỤ ĐẦU NGÕ",
+    "after": "80 NĂM KHÔNG AI NHỚ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 11911,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Người mua sinh nhật của tôi là bà cụ bán vé số đầu ngõ."
+    },
+    {
+     "at": 0.52,
+     "text": "Bà bảo tám mươi năm rồi, chưa ai nhớ sinh nhật của bà."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 3,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1201,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 2,
+    "from": 2,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s13",
+   "env": "house_front",
+   "narration": "Bà mở chiếc hộp thiếc, bên trong có mười ba cây nến chưa thắp. Mỗi cây là một sinh nhật bà mua, mà chưa dám dùng lần nào.",
+   "subtitle": "Bà mở chiếc hộp thiếc, bên trong có mười ba cây nến chưa thắp.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "tender",
+     "action": "kneel_look",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "kneel_look",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "teacher"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "sad",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "box",
+    "label": "",
+    "before": "13 CÂY NẾN",
+    "after": "CHƯA DÁM THẮP",
+    "effect": "open",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 11912,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bà mở chiếc hộp thiếc, bên trong có mười ba cây nến chưa thắp."
+    },
+    {
+     "at": 0.52,
+     "text": "Mỗi cây là một sinh nhật bà mua, mà chưa dám dùng lần nào."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 2,
+    "from": 2,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s14",
+   "env": "house_front",
+   "narration": "Bà nói tôi muốn lấy lại ngày sinh, cứ trả bà một ngày khác. Ngày mẹ tôi khỏe nhất, hay ngày Linh cười tươi nhất đời tôi.",
+   "subtitle": "Bà nói tôi muốn lấy lại ngày sinh, cứ trả bà một ngày khác.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "blank",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "student"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "hesitant",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "TRẢ 1 NGÀY KHÁC",
+    "after": "NGÀY NÀO?",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 11913,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bà nói tôi muốn lấy lại ngày sinh, cứ trả bà một ngày khác."
+    },
+    {
+     "at": 0.52,
+     "text": "Ngày mẹ tôi khỏe nhất, hay ngày Linh cười tươi nhất đời tôi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 1,
+    "from": 2,
+    "delta": -1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s15",
+   "env": "market",
+   "narration": "Tôi nhìn mẹ dắt xe qua chợ, bỗng hiểu mình đã bán nhầm thứ rồi. Tôi không bán một ngày, tôi bán người nhớ ngày đó.",
+   "subtitle": "Tôi nhìn mẹ dắt xe qua chợ, bỗng hiểu mình đã bán nhầm thứ rồi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "sad",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.3,
+       "toZ": -1.2,
+       "endRy": -0.65
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "bike",
+    "label": "",
+    "before": "BÁN NHẦM THỨ",
+    "after": "BÁN NGƯỜI NHỚ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags"
+   ],
+   "detailSeed": 11914,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi nhìn mẹ dắt xe qua chợ, bỗng hiểu mình đã bán nhầm thứ rồi."
+    },
+    {
+     "at": 0.52,
+     "text": "Tôi không bán một ngày, tôi bán người nhớ ngày đó."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1204,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 1,
+    "from": 1,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s16",
+   "env": "house_front",
+   "narration": "Bà cụ khóc, bảo bà mua sinh nhật chỉ để có người gọi tên bà. Tiền nhiều đến mấy cũng không mua được một lời chúc thật lòng. Bà nắm tay tôi thật chặt.",
+   "subtitle": "Bà cụ khóc, bảo bà mua sinh nhật chỉ để có người gọi tên bà.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "cry",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "job": "vendor"
+    },
+    {
+     "who": "nam",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "sad",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "letter",
+    "label": "",
+    "before": "GỌI TÊN BÀ",
+    "after": "KHÔNG MUA ĐƯỢC",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 11915,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bà cụ khóc, bảo bà mua sinh nhật chỉ để có người gọi tên bà."
+    },
+    {
+     "at": 0.52,
+     "text": "Tiền nhiều đến mấy cũng không mua được một lời chúc thật lòng. Bà nắm tay tôi thật chặt."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 1,
+    "from": 1,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Tôi không trả ngày nào cả, tôi mời bà về nhà ăn cơm tối nay. Mẹ nấu thêm một bát, Linh mang theo chiếc bánh nhỏ xíu.",
+   "subtitle": "Tôi không trả ngày nào cả, tôi mời bà về nhà ăn cơm tối nay.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "me",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": 0.3,
+     "z": -2.1,
+     "ry": -0.35,
+     "expr": "smile",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -0.4,
+       "toZ": -1.85,
+       "endRy": -0.35
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "MỜI BÀ ĂN CƠM",
+    "after": "THÊM 1 BÁT",
+    "effect": "appear",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11916,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Tôi không trả ngày nào cả, tôi mời bà về nhà ăn cơm tối nay."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ nấu thêm một bát, Linh mang theo chiếc bánh nhỏ xíu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 3,
+    "from": 1,
+    "delta": 2,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Bà thắp cây nến đầu tiên sau tám mươi năm, cả nhà hát chúc mừng bà. Mẹ nhìn tôi, chợt gọi đúng ngày sinh của tôi thật rõ.",
+   "subtitle": "Bà thắp cây nến đầu tiên sau tám mươi năm, cả nhà hát chúc mừng bà.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "job": "teacher"
+    },
+    {
+     "who": "me",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "nam",
+     "x": 0.2,
+     "z": -1.7,
+     "ry": -0.6,
+     "expr": "bittersweet",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "balloon",
+    "label": "",
+    "before": "NẾN ĐẦU TIÊN",
+    "after": "MẸ NHỚ LẠI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11917,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bà thắp cây nến đầu tiên sau tám mươi năm, cả nhà hát chúc mừng bà."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ nhìn tôi, chợt gọi đúng ngày sinh của tôi thật rõ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 6,
+    "from": 3,
+    "delta": 3,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Nhưng mẹ vẫn không nhớ món quà năm ngoái mẹ đã tặng cho tôi. Có ký ức mua lại được, có ký ức mất là mất hẳn. Tôi chỉ biết cười trừ với mẹ.",
+   "subtitle": "Nhưng mẹ vẫn không nhớ món quà năm ngoái mẹ đã tặng cho tôi.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "sad",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "sad",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "box",
+    "label": "",
+    "before": "QUÀ NĂM NGOÁI",
+    "after": "MẤT LÀ MẤT HẲN",
+    "effect": "vanish",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 11918,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nhưng mẹ vẫn không nhớ món quà năm ngoái mẹ đã tặng cho tôi."
+    },
+    {
+     "at": 0.52,
+     "text": "Có ký ức mua lại được, có ký ức mất là mất hẳn. Tôi chỉ biết cười trừ với mẹ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 6,
+    "from": 6,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Năm nay sinh nhật tôi không treo bảng giá nữa, chỉ treo đèn trước cửa nhà. Ngày này, không bán nữa.",
+   "subtitle": "Năm nay sinh nhật tôi không treo bảng giá nữa, chỉ treo đèn trước cửa nhà.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "me",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "clap",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "clap",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.35,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "KHÔNG BẢNG GIÁ",
+    "after": "CHỈ TREO ĐÈN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 11919,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Năm nay sinh nhật tôi không treo bảng giá nữa, chỉ treo đèn trước cửa nhà."
+    },
+    {
+     "at": 0.52,
+     "text": "Ngày này, không bán nữa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.28
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.28,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "close_face",
+     "target": 1,
+     "at_frac": 0.52,
+     "dur_frac": 0.24
+    },
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0.76,
+     "dur_frac": 0.24
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🎂 NGƯỜI NHỚ SINH NHẬT NAM",
+    "max": 13,
+    "total": 6,
+    "from": 6,
+    "delta": 0,
+    "at": 0.52
+   }
+  }
+ ]
+}

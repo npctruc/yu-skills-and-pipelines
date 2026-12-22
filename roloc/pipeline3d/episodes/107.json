@@ -1,0 +1,3104 @@
+{
+ "id": "107",
+ "slug": "107_goi-ten",
+ "title": "Được Gọi Tên Càng Nhiều, Sống Càng Lâu",
+ "hook": "BÀ CỤ KHÔNG CÓ TÊN!",
+ "rule": "LUẬT: Mỗi lần được gọi tên, thêm một ngày sống",
+ "philosophy": "Được nhớ tên là được công nhận tồn tại; người vô hình trong xã hội thường là người giữ xã hội vận hành",
+ "philosophyScore": 8.7,
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "street_dawn",
+   "narration": "Bà cụ quét chợ từ bốn giờ sáng, ai đi qua cũng gọi bà là bà quét rác. Bảng gọi tên của bà hiện số không, vì chưa ai gọi đúng tên bà.",
+   "subtitle": "Bà cụ quét chợ từ bốn giờ sáng, ai đi qua cũng gọi bà là bà quét rác.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "sad",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.4,
+       "toZ": -1.3,
+       "endRy": 0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "vendor"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "worried",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "0 LẦN",
+    "after": "BÀ QUÉT RÁC",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 10700,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bà cụ quét chợ từ bốn giờ sáng, ai đi qua cũng gọi bà là bà quét rác."
+    },
+    {
+     "at": 0.52,
+     "text": "Bảng gọi tên của bà hiện số không, vì chưa ai gọi đúng tên bà."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 2,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1070,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 0,
+    "from": 0,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Mẹ gọi Nam ăn cơm, gọi Linh vào nhà, gọi bà cụ đầu ngõ bằng tên thật của bà. Mẹ bảo gọi tên người ta là cách nhớ họ còn tồn tại.",
+   "subtitle": "Mẹ gọi Nam ăn cơm, gọi Linh vào nhà, gọi bà cụ đầu ngõ bằng tên thật của bà.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "tender",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "GỌI ĐÚNG TÊN",
+    "after": "NHỚ HỌ TỒN TẠI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants",
+    "dust"
+   ],
+   "detailSeed": 10701,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ gọi Nam ăn cơm, gọi Linh vào nhà, gọi bà cụ đầu ngõ bằng tên thật của bà."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ bảo gọi tên người ta là cách nhớ họ còn tồn tại."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 100,
+    "from": 100,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s03",
+   "env": "market",
+   "narration": "Ông Tư giảng luật: ở thị trấn Mười Ba, mỗi lần được gọi đúng tên là thêm một ngày sống, đủ một trăm lần sẽ được một điều ước. Người không ai gọi tên sẽ mờ dần.",
+   "subtitle": "Ông Tư giảng luật: ở thị trấn Mười Ba, mỗi lần được gọi đúng tên là thêm một ngày sống, đủ một trăm lần sẽ được một điều ước.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "blank",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "confused",
+     "action": "think",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "think",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": 0.7,
+     "z": -2.2,
+     "ry": -0.4,
+     "expr": "worried",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "100 LẦN = ƯỚC",
+    "after": "MỜ DẦN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10702,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư giảng luật: ở thị trấn Mười Ba, mỗi lần được gọi đúng tên là thêm một ngày sống, đủ một trăm lần sẽ được một điều ước."
+    },
+    {
+     "at": 0.52,
+     "text": "Người không ai gọi tên sẽ mờ dần."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1072,
+    "crowdEdge": true
+   },
+   "ruleCard": "LUẬT: Mỗi lần được gọi tên, thêm một ngày sống",
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 10,
+    "from": 10,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s04",
+   "env": "market",
+   "narration": "Nam được gọi tên cả ngày, ở chợ, ở trường, trên bảng thông báo, bảng của cậu đầy nhanh chóng. Cậu chưa từng nghĩ có người không được gọi tên lần nào.",
+   "subtitle": "Nam được gọi tên cả ngày, ở chợ, ở trường, trên bảng thông báo, bảng của cậu đầy nhanh chóng.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "proud",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "npc",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "smile",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "student"
+    },
+    {
+     "who": "linh",
+     "x": -0.2,
+     "z": -2.45,
+     "ry": -0.45,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "stall",
+    "label": "",
+    "before": "NAM ĐẦY BẢNG",
+    "after": "AI KHÔNG ĐƯỢC GỌI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10703,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam được gọi tên cả ngày, ở chợ, ở trường, trên bảng thông báo, bảng của cậu đầy nhanh chóng."
+    },
+    {
+     "at": 0.52,
+     "text": "Cậu chưa từng nghĩ có người không được gọi tên lần nào."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1073,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "turn",
+    "at": 0.3
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 10,
+    "from": 10,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s05",
+   "env": "classroom",
+   "narration": "Trong lớp, cô giáo gọi tên từng bạn, trừ bạn ngồi cuối lớp hay nghỉ học vì đi làm thêm. Bạn ấy cúi đầu, bảng gọi tên gần như trống.",
+   "subtitle": "Trong lớp, cô giáo gọi tên từng bạn, trừ bạn ngồi cuối lớp hay nghỉ học vì đi làm thêm.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "sad",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "farmer"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "worried",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": 0.3,
+     "z": -2.1,
+     "ry": -0.35,
+     "expr": "sad",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "BẠN CUỐI LỚP",
+    "after": "BẢNG TRỐNG",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 10704,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Trong lớp, cô giáo gọi tên từng bạn, trừ bạn ngồi cuối lớp hay nghỉ học vì đi làm thêm."
+    },
+    {
+     "at": 0.52,
+     "text": "Bạn ấy cúi đầu, bảng gọi tên gần như trống."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 5,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1074,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 10,
+    "from": 10,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s06",
+   "env": "supermarket",
+   "narration": "Bác bảo vệ siêu thị đứng cả ngày, ai cũng gọi bác là anh bảo vệ, không ai hỏi tên. Nam đi qua, gật đầu chào, rồi lại quên mất.",
+   "subtitle": "Bác bảo vệ siêu thị đứng cả ngày, ai cũng gọi bác là anh bảo vệ, không ai hỏi tên.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "vendor"
+    },
+    {
+     "who": "nam",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "hesitant",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "ANH BẢO VỆ",
+    "after": "KHÔNG AI HỎI TÊN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "carts",
+    "priceTags",
+    "plants"
+   ],
+   "detailSeed": 10705,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bác bảo vệ siêu thị đứng cả ngày, ai cũng gọi bác là anh bảo vệ, không ai hỏi tên."
+    },
+    {
+     "at": 0.52,
+     "text": "Nam đi qua, gật đầu chào, rồi lại quên mất."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1075,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 10,
+    "from": 10,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s07",
+   "env": "street_day",
+   "narration": "Linh hỏi Nam tên bà cụ quét chợ là gì, cậu lắc đầu, chỉ biết bà quét chợ mười năm nay. Linh nói mười năm mà không ai biết tên, buồn thật.",
+   "subtitle": "Linh hỏi Nam tên bà cụ quét chợ là gì, cậu lắc đầu, chỉ biết bà quét chợ mười năm nay.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "worried",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "embarrassed",
+     "action": "shrug",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "shrug",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "10 NĂM QUÉT CHỢ",
+    "after": "KHÔNG BIẾT TÊN",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10706,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh hỏi Nam tên bà cụ quét chợ là gì, cậu lắc đầu, chỉ biết bà quét chợ mười năm nay."
+    },
+    {
+     "at": 0.52,
+     "text": "Linh nói mười năm mà không ai biết tên, buồn thật."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1076,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 10,
+    "from": 10,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s08",
+   "env": "street_dawn",
+   "narration": "Sáng hôm sau Nam dậy sớm, chạy ra chợ hỏi bà cụ tên gì, bà cười bảo lâu rồi không ai hỏi. Bà tên là Sáu, bà Sáu, bảng của bà hiện số một.",
+   "subtitle": "Sáng hôm sau Nam dậy sớm, chạy ra chợ hỏi bà cụ tên gì, bà cười bảo lâu rồi không ai hỏi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "determined",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.65,
+       "endRy": -0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "npc",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "shock",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "teacher"
+    },
+    {
+     "who": "linh",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "BÀ SÁU",
+    "after": "1 LẦN",
+    "effect": "appear",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants"
+   ],
+   "detailSeed": 10707,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Sáng hôm sau Nam dậy sớm, chạy ra chợ hỏi bà cụ tên gì, bà cười bảo lâu rồi không ai hỏi."
+    },
+    {
+     "at": 0.52,
+     "text": "Bà tên là Sáu, bà Sáu, bảng của bà hiện số một."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 2,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1077,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 11,
+    "from": 10,
+    "delta": 1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s09",
+   "env": "market",
+   "narration": "Nam gọi bà Sáu thật to giữa chợ, người bán hàng quay lại nhìn, có người gọi theo. Bảng của bà lên hai, bà cười đến run tay cầm chổi.",
+   "subtitle": "Nam gọi bà Sáu thật to giữa chợ, người bán hàng quay lại nhìn, có người gọi theo.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "npc",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "student"
+    },
+    {
+     "who": "linh",
+     "x": 0.7,
+     "z": -2.2,
+     "ry": -0.4,
+     "expr": "smile",
+     "action": "clap",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "clap",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "stall",
+    "label": "",
+    "before": "2 LẦN",
+    "after": "RUN TAY CẦM CHỔI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10708,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam gọi bà Sáu thật to giữa chợ, người bán hàng quay lại nhìn, có người gọi theo."
+    },
+    {
+     "at": 0.52,
+     "text": "Bảng của bà lên hai, bà cười đến run tay cầm chổi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1078,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 12,
+    "from": 11,
+    "delta": 1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s10",
+   "env": "living_room",
+   "narration": "Mẹ nấu thêm bát cháo, bảo Nam mang cho bà Sáu, nhớ gọi tên bà khi trao. Bà Sáu nhận cháo, gọi tên Nam và tên mẹ, bảng của cả nhà cùng sáng.",
+   "subtitle": "Mẹ nấu thêm bát cháo, bảo Nam mang cho bà Sáu, nhớ gọi tên bà khi trao.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "tender",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "npc",
+     "x": -0.2,
+     "z": -2.45,
+     "ry": -0.45,
+     "expr": "tender",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "farmer"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "food",
+    "label": "",
+    "before": "3 LẦN",
+    "after": "GỌI TÊN NHAU",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants",
+    "dust"
+   ],
+   "detailSeed": 10709,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ nấu thêm bát cháo, bảo Nam mang cho bà Sáu, nhớ gọi tên bà khi trao."
+    },
+    {
+     "at": 0.52,
+     "text": "Bà Sáu nhận cháo, gọi tên Nam và tên mẹ, bảng của cả nhà cùng sáng."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 13,
+    "from": 12,
+    "delta": 1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s11",
+   "env": "house_front",
+   "narration": "Ông Tư nói tên ông là Tư, nhưng vợ ông ngày xưa gọi ông là anh Tư Còm, nghe thương hơn. Từ ngày bà mất, không ai gọi ông như vậy nữa.",
+   "subtitle": "Ông Tư nói tên ông là Tư, nhưng vợ ông ngày xưa gọi ông là anh Tư Còm, nghe thương hơn.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "bittersweet",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "photo",
+    "label": "",
+    "before": "ANH TƯ CÒM",
+    "after": "KHÔNG AI GỌI NỮA",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "plants",
+    "frames"
+   ],
+   "detailSeed": 10710,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư nói tên ông là Tư, nhưng vợ ông ngày xưa gọi ông là anh Tư Còm, nghe thương hơn."
+    },
+    {
+     "at": 0.52,
+     "text": "Từ ngày bà mất, không ai gọi ông như vậy nữa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 13,
+    "from": 13,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s12",
+   "env": "classroom",
+   "narration": "Nam bắt đầu gọi tên bạn cuối lớp mỗi sáng, hỏi bạn hôm nay có đi làm thêm không. Bạn ấy ngẩng lên, cười lần đầu tiên trong lớp.",
+   "subtitle": "Nam bắt đầu gọi tên bạn cuối lớp mỗi sáng, hỏi bạn hôm nay có đi làm thêm không.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "npc",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "shock",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "guard"
+    },
+    {
+     "who": "linh",
+     "x": 0.2,
+     "z": -1.7,
+     "ry": -0.6,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "20 LẦN",
+    "after": "CƯỜI LẦN ĐẦU",
+    "effect": "appear",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 10711,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam bắt đầu gọi tên bạn cuối lớp mỗi sáng, hỏi bạn hôm nay có đi làm thêm không."
+    },
+    {
+     "at": 0.52,
+     "text": "Bạn ấy ngẩng lên, cười lần đầu tiên trong lớp."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 5,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1081,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 20,
+    "from": 13,
+    "delta": 7,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s13",
+   "env": "supermarket",
+   "narration": "Cậu hỏi tên bác bảo vệ siêu thị, bác tên là Hùng, bác Hùng. Từ hôm đó ai vào siêu thị cũng chào bác Hùng, bảng của bác sáng dần.",
+   "subtitle": "Cậu hỏi tên bác bảo vệ siêu thị, bác tên là Hùng, bác Hùng.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "smile",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "npc",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "35 LẦN",
+    "after": "BÁC HÙNG",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "carts",
+    "priceTags",
+    "plants"
+   ],
+   "detailSeed": 10712,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cậu hỏi tên bác bảo vệ siêu thị, bác tên là Hùng, bác Hùng."
+    },
+    {
+     "at": 0.52,
+     "text": "Từ hôm đó ai vào siêu thị cũng chào bác Hùng, bảng của bác sáng dần."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1082,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 35,
+    "from": 20,
+    "delta": 15,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s14",
+   "env": "market",
+   "narration": "Cả chợ học gọi tên nhau: bà Sáu, bác Hùng, chị bán rau tên Mận, anh sửa xe tên Đức. Bảng gọi tên của mọi người cùng tăng, chợ nghe ấm hơn hẳn.",
+   "subtitle": "Cả chợ học gọi tên nhau: bà Sáu, bác Hùng, chị bán rau tên Mận, anh sửa xe tên Đức.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "student"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "grin",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "linh",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "clap",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "clap",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "stall",
+    "label": "",
+    "before": "50 LẦN",
+    "after": "CHỢ ẤM HƠN",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10713,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cả chợ học gọi tên nhau: bà Sáu, bác Hùng, chị bán rau tên Mận, anh sửa xe tên Đức."
+    },
+    {
+     "at": 0.52,
+     "text": "Bảng gọi tên của mọi người cùng tăng, chợ nghe ấm hơn hẳn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1083,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 50,
+    "from": 35,
+    "delta": 15,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s15",
+   "env": "street_day",
+   "narration": "Bà Sáu bắt đầu khỏe hơn, quét chợ nhanh hơn, còn dạy Nam cách buộc chổi cho chặt. Bà nói được gọi tên, người ta thấy mình còn cần cho đời.",
+   "subtitle": "Bà Sáu bắt đầu khỏe hơn, quét chợ nhanh hơn, còn dạy Nam cách buộc chổi cho chặt.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "smile",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "farmer"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "65 LẦN",
+    "after": "CÒN CẦN CHO ĐỜI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10714,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bà Sáu bắt đầu khỏe hơn, quét chợ nhanh hơn, còn dạy Nam cách buộc chổi cho chặt."
+    },
+    {
+     "at": 0.52,
+     "text": "Bà nói được gọi tên, người ta thấy mình còn cần cho đời."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1084,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 65,
+    "from": 50,
+    "delta": 15,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s16",
+   "env": "school_hall",
+   "narration": "Ở trường, bảng gọi tên bạn cuối lớp đầy dần, bạn ấy được mời vào đội bóng của lớp. Nam nhận ra gọi tên một người tốn chưa đến ba giây.",
+   "subtitle": "Ở trường, bảng gọi tên bạn cuối lớp đầy dần, bạn ấy được mời vào đội bóng của lớp.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "grin",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "vendor"
+    },
+    {
+     "who": "nam",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": -0.2,
+     "z": -2.45,
+     "ry": -0.45,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "80 LẦN",
+    "after": "CHƯA ĐẾN 3 GIÂY",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 10715,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở trường, bảng gọi tên bạn cuối lớp đầy dần, bạn ấy được mời vào đội bóng của lớp."
+    },
+    {
+     "at": 0.52,
+     "text": "Nam nhận ra gọi tên một người tốn chưa đến ba giây."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1085,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "turn",
+    "at": 0.3
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 80,
+    "from": 65,
+    "delta": 15,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s17",
+   "env": "market",
+   "narration": "Bảng của bà Sáu lên chín mươi hai, cả chợ chờ ngày bà đủ một trăm để ước một điều. Bà bảo bà chẳng ước gì lớn, chỉ ước chợ sạch và mọi người nhớ tên nhau.",
+   "subtitle": "Bảng của bà Sáu lên chín mươi hai, cả chợ chờ ngày bà đủ một trăm để ước một điều.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "tender",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "guard"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.3,
+     "z": -2.1,
+     "ry": -0.35,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "92 LẦN",
+    "after": "ƯỚC CHỢ SẠCH",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10716,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Bảng của bà Sáu lên chín mươi hai, cả chợ chờ ngày bà đủ một trăm để ước một điều."
+    },
+    {
+     "at": 0.52,
+     "text": "Bà bảo bà chẳng ước gì lớn, chỉ ước chợ sạch và mọi người nhớ tên nhau."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1086,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 92,
+    "from": 80,
+    "delta": 12,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s18",
+   "env": "market",
+   "narration": "Sáng hôm ấy, một em bé chạy đến gọi bà Sáu thật to, bảng chạm một trăm. Bà Sáu khóc, ước rằng không ai trong thị trấn phải vô hình nữa.",
+   "subtitle": "Sáng hôm ấy, một em bé chạy đến gọi bà Sáu thật to, bảng chạm một trăm.",
+   "chars": [
+    {
+     "who": "emBe",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "run",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "run",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.8,
+       "toZ": -2.05,
+       "endRy": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "scale": 0.62
+    },
+    {
+     "who": "npc",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "cry",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "hug",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "emBe",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "job": "teacher"
+    },
+    {
+     "who": "nam",
+     "x": 0.2,
+     "z": -1.7,
+     "ry": -0.6,
+     "expr": "smile",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "100 LẦN",
+    "after": "KHÔNG AI VÔ HÌNH",
+    "effect": "appear",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10717,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Sáng hôm ấy, một em bé chạy đến gọi bà Sáu thật to, bảng chạm một trăm."
+    },
+    {
+     "at": 0.52,
+     "text": "Bà Sáu khóc, ước rằng không ai trong thị trấn phải vô hình nữa."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1087,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 100,
+    "from": 92,
+    "delta": 8,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s19",
+   "env": "street_sunset",
+   "narration": "Chiều xuống, ông Tư đi ngang, Linh gọi ông là anh Tư Còm như bà ngày xưa. Ông Tư đứng sững, rồi cười, mắt đỏ hoe.",
+   "subtitle": "Chiều xuống, ông Tư đi ngang, Linh gọi ông là anh Tư Còm như bà ngày xưa.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "ongTu",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "bittersweet",
+     "action": "smile",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "smile",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "ANH TƯ CÒM",
+    "after": "ÔNG CƯỜI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10718,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Chiều xuống, ông Tư đi ngang, Linh gọi ông là anh Tư Còm như bà ngày xưa."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông Tư đứng sững, rồi cười, mắt đỏ hoe."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1088,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 100,
+    "from": 100,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s20",
+   "env": "market",
+   "narration": "Nam hỏi bạn: có người nào quanh bạn mà bạn chưa từng gọi đúng tên họ không? Comment nhé.",
+   "subtitle": "Nam hỏi bạn: có người nào quanh bạn mà bạn chưa từng gọi đúng tên họ không? Comment nhé.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "npc",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet",
+     "job": "farmer"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "CHƯA GỌI TÊN AI",
+    "after": "COMMENT!",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10719,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam hỏi bạn: có người nào quanh bạn mà bạn chưa từng gọi đúng tên họ không? Comment nhé."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1089,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "📣 LẦN BÀ ĐƯỢC GỌI TÊN",
+    "max": 100,
+    "total": 100,
+    "from": 100,
+    "delta": 0,
+    "at": 0.52
+   }
+  }
+ ]
+}

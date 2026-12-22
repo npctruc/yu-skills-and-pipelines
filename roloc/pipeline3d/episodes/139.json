@@ -1,0 +1,700 @@
+{
+ "id": "139",
+ "slug": "139_dung-nham-mat",
+ "title": "Đừng Nhắm Mắt",
+ "hook": "NAM TỈNH DẬY VÀ THẤY ĐÔI MẮT MÌNH KHÔNG TH",
+ "rule": "LUẬT: Không ai được nhắm mắt, dù chỉ một giây",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "bedroom",
+   "narration": "Nam tỉnh dậy và thấy đôi mắt mình không thể nhắm lại được nữa, cậu giật mình hỏi sao mắt mình không chịu chớp vậy thế này.",
+   "subtitle": "Nam Tỉnh Dậy Và Thấy Đôi Mắt Mình Không Th",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Không ai được nhắm mắt, dù chỉ một giây"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Linh nhìn thấy những hình ảnh kỳ lạ xuất hiện trên tường phòng khách, cô bé sợ hãi nói mình nhìn thấy thứ không nên thấy rồi.",
+   "subtitle": "Linh Nhìn Thấy Những Hình Ảnh Kỳ Lạ Xuất H",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư đọc luật mới của Roloc: không ai được nhắm mắt dù chỉ một giây, nếu nhắm mắt sẽ bị hình ảnh giả thay thế.",
+   "subtitle": "Ông Tư Đọc Luật Mới Của Roloc",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "hallway",
+   "narration": "Mẹ cố dụi mắt cho đỡ mỏi nhưng nước mắt liên tục chảy ra không ngừng, bà đau đớn nói mắt mẹ đau quá rồi các con.",
+   "subtitle": "Mẹ Cố Dụi Mắt Cho Đỡ Mỏi Nhưng Nước Mắt Li",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "bedroom",
+   "narration": "Nam nhìn vào gương và thấy hình ảnh của mình trong gương đang nhắm mắt, cậu tức giận nói nó đang thay thế mình thật rồi.",
+   "subtitle": "Nam Nhìn Vào Gương Và Thấy Hình Ảnh Của Mì",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Linh phát hiện một luồng sáng mạnh khiến mắt mọi người ngày càng mỏi mệt, cô bé buồn bã nói chúng ta không thể chịu lâu được.",
+   "subtitle": "Linh Phát Hiện Một Luồng Sáng Mạnh Khiến M",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "hallway",
+   "narration": "Ông Tư dùng chiếc khăn dày che bớt ánh sáng chói chang xung quanh, ông bình tĩnh nói phải bảo vệ đôi mắt trước đã các cháu.",
+   "subtitle": "Ông Tư Dùng Chiếc Khăn Dày Che Bớt Ánh Sán",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "bedroom",
+   "narration": "Mẹ phát hiện chiếc đồng hồ trên tường đang phát ra ánh sáng chói lòa, bà giật mình nói nó đang điều khiển đôi mắt chúng ta.",
+   "subtitle": "Mẹ Phát Hiện Chiếc Đồng Hồ Trên Tường Đang",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "living_room",
+   "narration": "Nam nhìn thấy hình ảnh giả của Linh xuất hiện ngay trước mặt mình, cậu sợ hãi kêu lên Linh đang đứng ở hai nơi cùng lúc.",
+   "subtitle": "Nam Nhìn Thấy Hình Ảnh Giả Của Linh Xuất H",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "hallway",
+   "narration": "Linh nhận ra hình ảnh giả không hề tạo ra bất kỳ âm thanh nào, cô bé quyết tâm nói đừng tin những gì mắt nhìn thấy nhé.",
+   "subtitle": "Linh Nhận Ra Hình Ảnh Giả Không Hề Tạo Ra",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "Ông Tư tìm thấy chiếc công tắc ẩn giấu sau chiếc đồng hồ treo tường, ông đắc ý nói chỉ cần tắt nguồn sáng là xong hết.",
+   "subtitle": "Ông Tư Tìm Thấy Chiếc Công Tắc Ẩn Giấu Sau",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "bedroom",
+   "narration": "Mẹ dùng tấm vải dày che kín mặt đồng hồ đang phát sáng mạnh, bà nhẹ nhõm nói ánh sáng đã yếu đi nhiều rồi các con.",
+   "subtitle": "Mẹ Dùng Tấm Vải Dày Che Kín Mặt Đồng Hồ Đa",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "hallway",
+   "narration": "Nam nhìn thấy mắt Linh bắt đầu mờ dần vì mỏi mệt quá lâu, cậu lo lắng động viên cậu phải cố lên thêm chút nữa nhé.",
+   "subtitle": "Nam Nhìn Thấy Mắt Linh Bắt Đầu Mờ Dần Vì M",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "living_room",
+   "narration": "Linh phát hiện công tắc nằm sau một tấm kính phản chiếu ánh sáng, cô bé sợ hãi nói chúng ta phải nhìn thật chính xác mới được.",
+   "subtitle": "Linh Phát Hiện Công Tắc Nằm Sau Một Tấm Kí",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "bedroom",
+   "narration": "Ông Tư xoay chiếc gương để phản chiếu ánh sáng ra khỏi mọi người, ông nói bây giờ chúng ta có thể tiếp cận công tắc rồi.",
+   "subtitle": "Ông Tư Xoay Chiếc Gương Để Phản Chiếu Ánh",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Mẹ phát hiện chiếc đồng hồ bắt đầu tự đếm ngược một cách đáng sợ, bà giật mình kêu nó sắp phát sáng mạnh hơn nữa rồi đấy.",
+   "subtitle": "Mẹ Phát Hiện Chiếc Đồng Hồ Bắt Đầu Tự Đếm",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Nam nhìn thấy cả căn phòng biến thành một biển ánh sáng chói lòa, cậu khóc và kêu lên mình không nhìn nổi nữa rồi cứu với.",
+   "subtitle": "Nam Nhìn Thấy Cả Căn Phòng Biến Thành Một",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Linh nhắm mắt trong khoảnh khắc cuối cùng để tránh luồng sáng và đập vỡ nguồn phát, cô bé hét mình chấp nhận phá luật này.",
+   "subtitle": "Linh Nhắm Mắt Trong Khoảnh Khắc Cuối Cùng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Ánh sáng tắt hoàn toàn, mắt mọi người trở lại bình thường như trước, Ông Tư mỉm cười nói đôi mắt cuối cùng cũng được nghỉ rồi.",
+   "subtitle": "Ánh Sáng Tắt Hoàn Toàn",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Nam hỏi khán giả nếu không được nhắm mắt dù chỉ một giây ngắn ngủi, bạn chịu nổi bao lâu, hãy comment cho mình biết nhé.",
+   "subtitle": "Nam Hỏi Khán Giả Nếu Không Được Nhắm Mắt D",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,732 @@
+{
+ "id": "182",
+ "slug": "182_moi-cau-hoi-deu-co-tieng-vong",
+ "title": "Mọi Câu Hỏi Đều Có Tiếng Vọng",
+ "hook": "NAM VỪA HỎI LINH VỀ CHIẾC CẶP SÁCH THÌ CHÍ",
+ "rule": "LUẬT: Mỗi khi một người đặt câu hỏi, tiếng vọng của chính câu hỏi đó sẽ lặp lại đúng m",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam vừa hỏi Linh về chiếc cặp sách thì chính giọng của cậu bất ngờ vang lên lần nữa trong phòng. Cặp sách của anh đâu rồi?",
+   "subtitle": "Nam Vừa Hỏi Linh Về Chiếc Cặp Sách Thì Chí",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Mỗi khi một người đặt câu hỏi, tiếng vọng của chính câu hỏi đó sẽ lặp lại đúng m"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Linh nhìn quanh tìm người vừa lặp lại câu hỏi, nhưng căn phòng hoàn toàn không có ai khác ngoài hai anh em. Ai vừa nói giống hệt anh vậy?",
+   "subtitle": "Linh Nhìn Quanh Tìm Người Vừa Lặp Lại Câu",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư giải thích rằng từ hôm nay, mọi câu hỏi ở Roloc đều tạo ra một tiếng vọng sau đúng ba giây. Đây là luật mới của thành phố.",
+   "subtitle": "Ông Tư Giải Thích Rằng Từ Hôm Nay",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Mẹ yêu cầu mọi người hạn chế đặt câu hỏi trong bếp vì tiếng vọng khiến bà khó tập trung nấu ăn. Ai hỏi thì phải chịu trách nhiệm với tiếng vọng!",
+   "subtitle": "Mẹ Yêu Cầu Mọi Người Hạn Chế Đặt Câu Hỏi T",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "classroom",
+   "narration": "Linh cố tình hỏi một câu thật dài, rồi cả lớp im lặng chờ tiếng vọng lặp lại từng chữ một cách rõ ràng. Hôm nay chúng ta học bài gì vậy?",
+   "subtitle": "Linh Cố Tình Hỏi Một Câu Thật Dài",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "classroom",
+   "narration": "Nam hỏi liên tiếp hai câu ngắn, khiến hai tiếng vọng chồng lên nhau và tạo thành âm thanh rất buồn cười. Câu nào sẽ vang lên trước đây?",
+   "subtitle": "Nam Hỏi Liên Tiếp Hai Câu Ngắn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "supermarket",
+   "narration": "Mẹ hỏi về giá của một món đồ, nhưng tiếng vọng vang khắp gian hàng khiến bà cảm thấy hơi ngại. Món này giá bao nhiêu vậy?",
+   "subtitle": "Mẹ Hỏi Về Giá Của Một Món Đồ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "supermarket",
+   "narration": "Ông Tư cố tình hỏi thật nhỏ để kiểm tra, nhưng tiếng vọng vẫn lặp lại rõ ràng như giọng nói ban đầu. Nhỏ thế này mà vẫn nghe thấy sao?",
+   "subtitle": "Ông Tư Cố Tình Hỏi Thật Nhỏ Để Kiểm Tra",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "forest",
+   "narration": "Nam hỏi Linh có muốn chơi trò đoán tiếng vọng không, rồi cả hai cùng đếm ngược ba giây trong hào hứng. Em đoán tiếng vọng sẽ nói gì?",
+   "subtitle": "Nam Hỏi Linh Có Muốn Chơi Trò Đoán Tiếng V",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s10",
+   "env": "forest",
+   "narration": "Linh bật cười khi tiếng vọng lặp lại câu hỏi của Nam, còn Nam giả vờ không hiểu chuyện gì đang xảy ra. Anh nghe thấy rồi đúng không?",
+   "subtitle": "Linh Bật Cười Khi Tiếng Vọng Lặp Lại Câu H",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s11",
+   "env": "house_front",
+   "narration": "Mẹ hỏi về tiếng động lạ ngoài cửa, nhưng tiếng vọng khiến bà tưởng có người đang đứng ngay phía sau mình. Ngoài cửa có ai không vậy?",
+   "subtitle": "Mẹ Hỏi Về Tiếng Động Lạ Ngoài Cửa",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "house_front",
+   "narration": "Ông Tư trấn an Mẹ rằng đó chỉ là tiếng vọng của chính câu hỏi, không phải một người lạ nào khác. Đừng lo, đó là giọng của con thôi.",
+   "subtitle": "Ông Tư Trấn An Mẹ Rằng Đó Chỉ Là Tiếng Vọn",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "bedroom",
+   "narration": "Linh hỏi Nam có nghe thấy tiếng gì không, rồi tiếng vọng vang lên trong căn phòng tối khiến cả hai giật mình. Anh có nghe thấy gì không?",
+   "subtitle": "Linh Hỏi Nam Có Nghe Thấy Tiếng Gì Không",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "bedroom",
+   "narration": "Nam cố gắng giữ bình tĩnh, nhắc Linh rằng tiếng vọng sẽ biến mất nếu họ không đặt thêm câu hỏi nào nữa. Chúng ta cứ im lặng một lúc nhé.",
+   "subtitle": "Nam Cố Gắng Giữ Bình Tĩnh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "street_day",
+   "narration": "Ông Tư hỏi đường thật to, khiến tiếng vọng vang khắp con phố và thu hút sự chú ý của mọi người xung quanh. Đường đến công viên ở đâu vậy?",
+   "subtitle": "Ông Tư Hỏi Đường Thật To",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "street_day",
+   "narration": "Mẹ nhắc Ông Tư không nên hỏi quá to nơi công cộng vì tiếng vọng có thể làm phiền những người xung quanh. Ông phải nói nhỏ lại một chút!",
+   "subtitle": "Mẹ Nhắc Ông Tư Không Nên Hỏi Quá To Nơi Cô",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Linh thì thầm hỏi Nam bộ phim đã bắt đầu chưa, nhưng tiếng vọng bất ngờ vang lên giữa không gian yên tĩnh. Phim bắt đầu rồi phải không anh?",
+   "subtitle": "Linh Thì Thầm Hỏi Nam Bộ Phim Đã Bắt Đầu C",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Tiếng vọng của Linh vang lên đúng lúc cảnh phim trở nên căng thẳng, khiến cả hai hoảng hốt và vội vàng im lặng. Suỵt, đừng hỏi thêm câu nào nữa!",
+   "subtitle": "Tiếng Vọng Của Linh Vang Lên Đúng Lúc Cảnh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "house_front",
+   "narration": "Mẹ mỉm cười nhận ra tiếng vọng cũng có ích, vì nó giúp mọi người nghe lại câu hỏi nếu chưa kịp hiểu. Ít nhất chúng ta không bỏ lỡ câu hỏi nào.",
+   "subtitle": "Mẹ Mỉm Cười Nhận Ra Tiếng Vọng Cũng Có Ích",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Nam nhìn Linh rồi đặt câu hỏi cuối cùng, chờ tiếng vọng lặp lại để khép lại một ngày kỳ lạ ở Roloc. Nếu tiếng vọng hỏi lại bạn một câu, bạn sẽ trả lời thế nào?",
+   "subtitle": "Nam Nhìn Linh Rồi Đặt Câu Hỏi Cuối Cùng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.44,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

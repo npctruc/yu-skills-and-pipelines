@@ -1,0 +1,700 @@
+{
+ "id": "138",
+ "slug": "138_canh-cua-khong-lap-lai",
+ "title": "Cánh Cửa Không Lặp Lại",
+ "hook": "LINH MỞ CỬA PHÒNG KHÁCH LẦN THỨ HAI NHƯNG",
+ "rule": "LUẬT: Không ai được đi qua cùng một cánh cửa hai lần",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "hallway",
+   "narration": "Linh mở cửa phòng khách lần thứ hai nhưng cánh cửa bỗng biến mất hoàn toàn, cô bé giật mình hỏi cánh cửa đâu rồi thế này.",
+   "subtitle": "Linh Mở Cửa Phòng Khách Lần Thứ Hai Nhưng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Không ai được đi qua cùng một cánh cửa hai lần"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Nam quay lại tìm lối đi và thấy hành lang đã bị khóa kín mít, cậu sợ hãi kêu lên chúng ta bị nhốt trong nhà rồi.",
+   "subtitle": "Nam Quay Lại Tìm Lối Đi Và Thấy Hành Lang",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "hallway",
+   "narration": "Ông Tư đọc luật mới của Roloc: không ai được đi qua cùng một cánh cửa hai lần, nếu cố đi sẽ bị mất lối ra.",
+   "subtitle": "Ông Tư Đọc Luật Mới Của Roloc",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "bedroom",
+   "narration": "Mẹ phát hiện mỗi lần mở lại cửa cũ, căn phòng phía sau lại biến mất, bà hoảng hốt nhắc chúng ta không được quay lại nữa.",
+   "subtitle": "Mẹ Phát Hiện Mỗi Lần Mở Lại Cửa Cũ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "hallway",
+   "narration": "Nam thử bước qua cửa phòng ngủ đã đi qua trước đó một lần, cậu bực bội nói nó không cho mình trở lại nữa rồi.",
+   "subtitle": "Nam Thử Bước Qua Cửa Phòng Ngủ Đã Đi Qua T",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Linh cẩn thận đánh dấu các cánh cửa chưa từng sử dụng trong nhà, cô bé nói chúng ta phải nhớ từng cánh cửa một thật kỹ.",
+   "subtitle": "Linh Cẩn Thận Đánh Dấu Các Cánh Cửa Chưa T",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "hallway",
+   "narration": "Ông Tư phát hiện một cánh cửa nhỏ chưa từng được mở ra bao giờ, ông đắc ý nói cánh cửa này có thể cứu chúng ta đấy.",
+   "subtitle": "Ông Tư Phát Hiện Một Cánh Cửa Nhỏ Chưa Từn",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "bedroom",
+   "narration": "Nam mở cánh cửa nhỏ và thấy bên trong là hành lang hoàn toàn xa lạ, cậu ngạc nhiên hỏi nó dẫn tới đâu vậy mọi người ơi.",
+   "subtitle": "Nam Mở Cánh Cửa Nhỏ Và Thấy Bên Trong Là H",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "hallway",
+   "narration": "Mẹ nhìn thấy những cánh cửa phía sau lần lượt biến mất trong bóng tối, bà hoảng hốt nói không thể quay lại được nữa rồi các con.",
+   "subtitle": "Mẹ Nhìn Thấy Những Cánh Cửa Phía Sau Lần L",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "living_room",
+   "narration": "Linh phát hiện mình đã đánh dấu nhầm một cánh cửa quan trọng, cô bé buồn bã nói chúng ta sắp hết đường đi rồi Nam à.",
+   "subtitle": "Linh Phát Hiện Mình Đã Đánh Dấu Nhầm Một C",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "hallway",
+   "narration": "Ông Tư phát hiện các cánh cửa trong nhà tạo thành một đường vòng khép kín, ông nói phải tìm cửa chưa từng được sử dụng mới thoát.",
+   "subtitle": "Ông Tư Phát Hiện Các Cánh Cửa Trong Nhà Tạ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "bedroom",
+   "narration": "Nam dùng viên phấn trắng đánh dấu những cánh cửa còn lại trên tường, cậu cười vui mừng nói mình đã tìm được đường ra rồi.",
+   "subtitle": "Nam Dùng Viên Phấn Trắng Đánh Dấu Những Cá",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "hallway",
+   "narration": "Mẹ nghe tiếng cửa đóng liên tiếp vang lên phía sau lưng mình, bà hoảng hốt giục nhanh lên nó đang đuổi theo chúng ta đấy.",
+   "subtitle": "Mẹ Nghe Tiếng Cửa Đóng Liên Tiếp Vang Lên",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "living_room",
+   "narration": "Linh phát hiện cửa cuối cùng chỉ mở được từ phía bên kia mà thôi, cô bé bực bội nói chúng ta phải vòng qua hướng khác.",
+   "subtitle": "Linh Phát Hiện Cửa Cuối Cùng Chỉ Mở Được T",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "hallway",
+   "narration": "Ông Tư nhìn thấy một cánh cửa mới xuất hiện nhưng chỉ tồn tại vài giây ngắn ngủi, ông kêu đây là lối thoát cuối cùng rồi.",
+   "subtitle": "Ông Tư Nhìn Thấy Một Cánh Cửa Mới Xuất Hiệ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "bedroom",
+   "narration": "Nam nhận ra Linh vẫn đang ở phía sau một cánh cửa sắp biến mất, cậu hoảng sợ kêu lên Linh chưa qua được bên này đâu.",
+   "subtitle": "Nam Nhận Ra Linh Vẫn Đang Ở Phía Sau Một C",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "hallway",
+   "narration": "Linh bị kẹt giữa hai cánh cửa đang tan biến dần vào không khí, cô bé khóc và nói mình không còn lối nào nữa rồi.",
+   "subtitle": "Linh Bị Kẹt Giữa Hai Cánh Cửa Đang Tan Biế",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "hallway",
+   "narration": "Nam mở một cánh cửa chưa từng sử dụng và lao qua kéo Linh ra ngoài, cậu hét lớn nắm chặt tay mình đừng buông ra nhé.",
+   "subtitle": "Nam Mở Một Cánh Cửa Chưa Từng Sử Dụng Và L",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Cả bốn người bước qua cửa cuối cùng và thoát khỏi vòng lặp kỳ lạ, Ông Tư cười nói chỉ cần không lặp lại đường cũ thôi.",
+   "subtitle": "Cả Bốn Người Bước Qua Cửa Cuối Cùng Và Tho",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Linh hỏi khán giả nếu mỗi cánh cửa chỉ được đi qua đúng một lần duy nhất, bạn sẽ chọn đường nào, hãy comment nhé mọi người.",
+   "subtitle": "Linh Hỏi Khán Giả Nếu Mỗi Cánh Cửa Chỉ Đượ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

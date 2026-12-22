@@ -1,0 +1,711 @@
+{
+ "id": "111",
+ "slug": "111_tieng-noi-lac-cho",
+ "title": "Tiếng Nói Lạc Chỗ",
+ "hook": "NAM VỪA MỞ MIỆNG CHÀO THÌ TIẾNG CHÀO PHÁT",
+ "rule": "LUẬT MỚI Ở ROLOC: TIẾNG NÓI LẠC CHỖ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam vừa mở miệng chào thì tiếng chào phát ra từ chiếc đồng hồ, còn miệng cậu lại im bặt. Linh hoảng hốt nhìn quanh.",
+   "subtitle": "Nam Vừa Mở Miệng Chào Thì Tiếng Chào Phát",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT MỚI Ở ROLOC: TIẾNG NÓI LẠC CHỖ"
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Mẹ gọi Nam vào ăn cơm, nhưng tiếng gọi vang lên từ ngoài sân. Nam đứng ngơ ngác, không biết phải trả lời hướng nào.",
+   "subtitle": "Mẹ Gọi Nam Vào Ăn Cơm, Nhưng Tiếng Gọi Van",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư nói luật mới đã xuất hiện: mọi âm thanh sẽ phát ra ở một nơi khác trong vòng mười mét quanh người tạo ra nó.",
+   "subtitle": "Ông Tư Nói Luật Mới Đã Xuất Hiện",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "hallway",
+   "narration": "Nam bước nhanh qua hành lang, tiếng bước chân lại vang lên từ phòng ngủ. Linh nghe thấy tiếng động liền chạy theo.",
+   "subtitle": "Nam Bước Nhanh Qua Hành Lang, Tiếng Bước C",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "house_front",
+   "narration": "Linh đóng cửa thật mạnh, nhưng âm thanh đóng cửa lại phát ra từ phòng khách. Nam bắt đầu nghi ngờ căn nhà đang trêu.",
+   "subtitle": "Linh Đóng Cửa Thật Mạnh, Nhưng Âm Thanh Đó",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "bedroom",
+   "narration": "Mẹ hát ru trong phòng ngủ, tiếng hát bất ngờ vang lên dưới gầm giường. Linh sợ hãi nhảy phắt lên ghế.",
+   "subtitle": "Mẹ Hát Ru Trong Phòng Ngủ, Tiếng Hát Bất N",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "street_day",
+   "narration": "Nam bấm còi xe đạp, tiếng còi lại vang lên từ phía sau lưng Linh. Cả hai bật cười vì người đi đường quay đầu tìm kiếm.",
+   "subtitle": "Nam Bấm Còi Xe Đạp, Tiếng Còi Lại Vang Lên",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "market",
+   "narration": "Mẹ mặc cả với người bán rau, nhưng tiếng nói của Mẹ phát ra từ sạp cá bên cạnh. Nam vội kéo Mẹ đi nơi khác.",
+   "subtitle": "Mẹ Mặc Cả Với Người Bán Rau, Nhưng Tiếng N",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "supermarket",
+   "narration": "Mẹ gọi Nam lấy giỏ hàng, nhưng tiếng gọi vang lên từ quầy rau. Nam chạy nhầm hướng khiến Mẹ càng thêm bực mình.",
+   "subtitle": "Mẹ Gọi Nam Lấy Giỏ Hàng, Nhưng Tiếng Gọi V",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "classroom",
+   "narration": "Linh đọc bài trong lớp, tiếng đọc lại phát ra từ chiếc cặp của Nam. Nam cố nhịn cười trong lúc Linh đỏ mặt vì xấu hổ.",
+   "subtitle": "Linh Đọc Bài Trong Lớp, Tiếng Đọc Lại Phát",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "hallway",
+   "narration": "Ông Tư cảnh báo âm thanh càng lớn, khoảng cách lạc chỗ càng xa. Nam thử hét lên và tiếng hét vang vọng từ cuối hành.",
+   "subtitle": "Ông Tư Cảnh Báo Âm Thanh Càng Lớn, Khoảng",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "bus_stop",
+   "narration": "Tiếng loa thông báo ở bến xe phát ra ngay bên tai Linh, dù chiếc loa ở rất xa. Mẹ vội bịt tai cho cả hai.",
+   "subtitle": "Tiếng Loa Thông Báo Ở Bến Xe Phát Ra Ngay",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Nam gọi Linh giữa rừng, tiếng gọi lại vang lên từ phía sau một thân cây lớn. Linh quay lại nhưng không thấy ai đứng.",
+   "subtitle": "Nam Gọi Linh Giữa Rừng, Tiếng Gọi Lại Vang",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog",
+    "dusk": true
+   }
+  },
+  {
+   "id": "s14",
+   "env": "clock_tower",
+   "narration": "Tiếng chuông tháp đồng hồ bất ngờ vang lên từ mặt đất dưới chân Nam. Ông Tư nhận ra luật đang mạnh dần theo thời gian.",
+   "subtitle": "Tiếng Chuông Tháp Đồng Hồ Bất Ngờ Vang Lên",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "time": "19:00"
+   }
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Mẹ muốn kể chuyện nhưng tiếng nói cứ chạy quanh phòng, khiến câu chuyện trở nên khó hiểu. Linh đề nghị mọi người viết.",
+   "subtitle": "Mẹ Muốn Kể Chuyện Nhưng Tiếng Nói Cứ Chạy",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "bedroom",
+   "narration": "Nam dùng tiếng gõ cửa giả để dọa Linh, âm thanh phát ra ngay sau lưng cô. Linh tức giận đuổi Nam chạy quanh phòng ngủ.",
+   "subtitle": "Nam Dùng Tiếng Gõ Cửa Giả Để Dọa Linh, Âm",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "house_front",
+   "narration": "Một tiếng nổ lớn vang lên ngay trong nhà, dù nguồn âm thanh thật ở ngoài phố. Mọi người hoảng loạn tìm nơi trú ẩn an.",
+   "subtitle": "Một Tiếng Nổ Lớn Vang Lên Ngay Trong Nhà,",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Ông Tư yêu cầu mọi người giữ im lặng tuyệt đối, vì bất kỳ âm thanh nào cũng có thể gây nguy hiểm. Nam nín thở chờ.",
+   "subtitle": "Ông Tư Yêu Cầu Mọi Người Giữ Im Lặng Tuyệt",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Khi đồng hồ điểm giờ mới, âm thanh trở lại đúng vị trí ban đầu. Mẹ ôm Nam và Linh, nhẹ nhõm vì căn nhà đã yên tĩnh.",
+   "subtitle": "Khi Đồng Hồ Điểm Giờ Mới, Âm Thanh Trở Lại",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Nam hỏi khán giả: nếu tiếng nói của bạn phát ra ở nơi khác, bạn sẽ dùng nó để trêu ai đầu tiên? Hãy comment nhé!",
+   "subtitle": "Nam Hỏi Khán Giả",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

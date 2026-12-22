@@ -1,0 +1,726 @@
+{
+ "id": "181",
+ "slug": "181_ba-giay-bien-mat",
+ "title": "Ba Giây Biến Mất",
+ "hook": "NAM NÉM CHIẾC CHÌA KHÓA LÊN ĐỂ BẮT LẠI",
+ "rule": "LUẬT: Bất kỳ vật thể nào bị ném lên không trung sẽ biến mất đúng ba giây rồi xuất hiện",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Nam ném chiếc chìa khóa lên để bắt lại, nhưng nó biến mất ngay giữa không trung khiến cả hai hoảng hốt. Chìa khóa đâu rồi, Linh?",
+   "subtitle": "Nam Ném Chiếc Chìa Khóa Lên Để Bắt Lại",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Bất kỳ vật thể nào bị ném lên không trung sẽ biến mất đúng ba giây rồi xuất hiện"
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Linh nhìn chằm chằm khoảng không phía trên đầu Nam, chờ đợi trong im lặng cho đến khi chiếc chìa khóa bất ngờ rơi xuống. Nó vừa xuất hiện trở lại kìa!",
+   "subtitle": "Linh Nhìn Chằm Chằm Khoảng Không Phía Trên",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư bình tĩnh giải thích rằng mọi vật bị ném lên đều biến mất đúng ba giây rồi trở về điểm ban đầu. Đó là luật mới của Roloc.",
+   "subtitle": "Ông Tư Bình Tĩnh Giải Thích Rằng Mọi Vật B",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Mẹ nghiêm khắc cấm hai anh em ném đồ trong nhà vì sợ vật thể rơi trúng người hoặc làm vỡ đồ đạc. Từ giờ không ai được ném bất cứ thứ gì!",
+   "subtitle": "Mẹ Nghiêm Khắc Cấm Hai Anh Em Ném Đồ Trong",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Nam lén ném một quả cam nhỏ lên cao, rồi nhanh chóng đưa tay ra đúng vị trí để bắt lấy khi nó trở lại. Thấy chưa, em tính đúng ba giây rồi!",
+   "subtitle": "Nam Lén Ném Một Quả Cam Nhỏ Lên Cao",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Linh ném chiếc thìa nhựa lên, nhưng khi nó xuất hiện trở lại thì rơi thẳng vào nồi canh đang sôi. Ôi không, thìa rơi vào nồi rồi!",
+   "subtitle": "Linh Ném Chiếc Thìa Nhựa Lên",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "street_day",
+   "narration": "Ông Tư ném chiếc mũ của mình lên trời, đứng yên chờ đợi rồi đội lại chiếc mũ khi nó xuất hiện đúng vị trí cũ. Luật này cũng tiện đấy chứ!",
+   "subtitle": "Ông Tư Ném Chiếc Mũ Của Mình Lên Trời",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "street_day",
+   "narration": "Mẹ lo lắng cảnh báo rằng vật thể không thể được giữ lại khi đang trong khoảng thời gian biến mất. Ba giây ấy hoàn toàn không thể chạm tới!",
+   "subtitle": "Mẹ Lo Lắng Cảnh Báo Rằng Vật Thể Không Thể",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "forest",
+   "narration": "Linh thử ném một chiếc lá lên trời, rồi cả hai chăm chú chờ nó xuất hiện trở lại. Chúng ta thử tính thời gian nhé!",
+   "subtitle": "Linh Thử Ném Một Chiếc Lá Lên Trời",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s10",
+   "env": "forest",
+   "narration": "Mẹ quan sát chiếc lá trở lại đúng vị trí cũ, còn Ông Tư phát hiện thời gian biến mất không thay đổi. Dù vật lớn hay nhỏ đều giống nhau!",
+   "subtitle": "Mẹ Quan Sát Chiếc Lá Trở Lại Đúng Vị Trí C",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s11",
+   "env": "hallway",
+   "narration": "Nam vô tình ném chiếc khăn lên cao, nó biến mất ngay phía trên đầu rồi bất ngờ trở lại. Cẩn thận, nó sắp rơi xuống!",
+   "subtitle": "Nam Vô Tình Ném Chiếc Khăn Lên Cao",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "hallway",
+   "narration": "Mẹ nhắc Nam tuyệt đối không ném vật thể gần cầu thang vì chúng có thể rơi trúng người. Con phải suy nghĩ trước khi làm!",
+   "subtitle": "Mẹ Nhắc Nam Tuyệt Đối Không Ném Vật Thể Gầ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "living_room",
+   "narration": "Ông Tư nhận ra vật thể không đổi vị trí khi trở lại, dù trước đó đã bị đẩy lệch. Nó luôn quay về điểm ném ban đầu!",
+   "subtitle": "Ông Tư Nhận Ra Vật Thể Không Đổi Vị Trí Kh",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "living_room",
+   "narration": "Nam quyết định thử ném chiếc gối thật mạnh, muốn kiểm tra liệu khoảng cách có ảnh hưởng đến luật. Lần này chúng ta thử xa hơn!",
+   "subtitle": "Nam Quyết Định Thử Ném Chiếc Gối Thật Mạnh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Chiếc gối biến mất giữa không trung, nhưng Nam lại đứng đúng vị trí cũ để chờ nó trở lại. Nam, đừng đứng ngay bên dưới!",
+   "subtitle": "Chiếc Gối Biến Mất Giữa Không Trung",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Mẹ kéo Nam tránh sang bên cạnh, còn Ông Tư bắt đầu đếm ngược thời gian chiếc gối xuất hiện. Hai giây nữa, mọi người tránh ra!",
+   "subtitle": "Mẹ Kéo Nam Tránh Sang Bên Cạnh",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Chiếc gối bất ngờ xuất hiện trở lại ở vị trí cũ, nhưng lực rơi khiến chiếc bàn bên dưới rung mạnh. Tránh ra! Nó đang rơi xuống!",
+   "subtitle": "Chiếc Gối Bất Ngờ Xuất Hiện Trở Lại Ở Vị T",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Chiếc gối rơi xuống làm chiếc cốc trên bàn đổ nghiêng, khiến mọi người hoảng hốt nhưng may mắn không ai bị thương. Suýt nữa thì chiếc cốc vỡ rồi!",
+   "subtitle": "Chiếc Gối Rơi Xuống Làm Chiếc Cốc Trên Bàn",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "house_front",
+   "narration": "Nam xin lỗi vì đã thử nghiệm nguy hiểm, còn Linh nhẹ nhàng an ủi và nhắc anh phải cẩn thận hơn. Lần sau anh đừng mạo hiểm nữa nhé!",
+   "subtitle": "Nam Xin Lỗi Vì Đã Thử Nghiệm Nguy Hiểm",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Ông Tư nhìn chiếc gối rồi mỉm cười, đặt câu hỏi khiến mọi người suy nghĩ về luật kỳ lạ này. Nếu ném một vật thật nặng lên trời, bạn có dám đứng chờ nó trở lại không?",
+   "subtitle": "Ông Tư Nhìn Chiếc Gối Rồi Mỉm Cười",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

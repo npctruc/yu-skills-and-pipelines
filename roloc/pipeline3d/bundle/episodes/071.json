@@ -1,0 +1,1016 @@
+{
+ "id": "071",
+ "slug": "071_bong-cua-ai-di-truoc-nguoi-do",
+ "title": "Bóng Của Ai Đi Trước Người Đó",
+ "hook": "VỪA ĐỔI CHỖ?!",
+ "rule": "LUẬT: Ai để bóng của mình chạm vào bóng người khác trước 7 giờ sáng sẽ bị đổ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Nam: “Sao tớ lại đứng trong bếp?” Linh: “Còn tớ sao ở ngoài sân? Hai người chớp mắt, vị trí vừa hoán đổi.",
+   "subtitle": "Vừa Đổi Chỗ?!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Ai để bóng của mình chạm vào bóng người khác trước 7 giờ sáng sẽ bị đổ",
+   "event": {
+    "kind": "door",
+    "label": "CÁNH CỬA",
+    "before": "CỬA ĐÓNG",
+    "after": "CỬA MỞ!",
+    "effect": "open",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Mẹ: “Nam, con vừa ở đây mà?” Nam: “Con cũng không hiểu! Mẹ nhìn quanh, Nam ôm cặp. Zoom nhanh vào mặt Mẹ.",
+   "subtitle": "Chuyện Gì Vậy?",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "chair",
+    "label": "CHIẾC GHẾ",
+    "before": "GHẾ TRỐNG",
+    "after": "NGỒI XUỐNG!",
+    "effect": "shake",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "street_day",
+   "narration": "Ông Tư: “Luật Roloc hôm nay: bóng chạm bóng trước 7 giờ là đổi chỗ 10 phút! Ông Tư chỉ bóng hai đứa dưới nắng sớm.",
+   "subtitle": "Luật Bóng Chạm Bóng",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "shadow",
+    "label": "CÁI BÓNG",
+    "before": "LUẬT MỚI!",
+    "after": "BÓNG CHẠM NHAU!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "street_day",
+   "narration": "Linh: “Vậy tránh bóng nhau là xong!” Nam: “Dễ mà! Hai đứa đi cách xa nhau. Đường kẻ đỏ quanh bóng.",
+   "subtitle": "Tránh Bóng Nhau",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "shadow",
+    "label": "CÁI BÓNG",
+    "before": "BÓNG CHƯA CHẠM",
+    "after": "BÓNG CHẠM NHAU!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "market",
+   "narration": "Nam: “Chợ đông quá!” Linh: “Đừng để bóng ai chạm vào! Hai đứa len qua đám đông, né từng vệt nắng. Nhạc dồn dập.",
+   "subtitle": "Chợ Đông Nghẹt",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "shadow",
+    "label": "CÁI BÓNG",
+    "before": "BÓNG CHƯA CHẠM",
+    "after": "BÓNG CHẠM NHAU!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "market",
+   "narration": "Mẹ: “Linh, xách giúp mẹ túi này.” Linh: “Dạ, nhưng mẹ đứng xa bóng con nha! Mẹ đưa túi, Linh lùi lại. Bóng hai người suýt chạm, tim đập thình thịch.",
+   "subtitle": "Đứng Xa Ra!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "shadow",
+    "label": "CÁI BÓNG",
+    "before": "BÓNG CHƯA CHẠM",
+    "after": "BÓNG CHẠM NHAU!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "supermarket",
+   "narration": "Ông Tư: “Trong nhà không nắng, bóng yếu hơn.” Nam: “Vậy an toàn rồi! Nam thở phào, bước vào siêu thị. Ánh sáng dịu lại.",
+   "subtitle": "Vào Trong Cho An Toàn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "shadow",
+    "label": "CÁI BÓNG",
+    "before": "BÓNG CHƯA CHẠM",
+    "after": "BÓNG CHẠM NHAU!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "supermarket",
+   "narration": "Linh: “Nam, đèn siêu thị cũng tạo bóng kìa!” Nam: “Trời ơi, bốn cái bóng! Bóng hai đứa trải dài trên sàn.",
+   "subtitle": "Bốn Cái Bóng!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "shadow",
+    "label": "CÁI BÓNG",
+    "before": "BÓNG CHƯA CHẠM",
+    "after": "BÓNG CHẠM NHAU!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "hallway",
+   "narration": "Nam: “Đi sát tường đi!” Linh: “Tớ đang bò luôn nè! Hai đứa đi men tường như ninja. Tiếng bước chân lén lút.",
+   "subtitle": "Ninja Tránh Bóng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "classroom",
+   "narration": "Linh: “Ngồi cách nhau ba bàn nhé.” Nam: “Ừ, an toàn là trên hết. Hai đứa ngồi xa nhau. Đồng hồ lớp học chỉ 6:50.",
+   "subtitle": "Cách Nhau 3 Bàn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "clock",
+    "label": "ĐỒNG HỒ",
+    "before": "CHƯA TỚI GIỜ",
+    "after": "ĐÚNG GIỜ!",
+    "effect": "count",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "classroom",
+   "narration": "Mẹ: “Nam, mẹ mang hộp cơm cho con.” Nam: “Mẹ đừng bước vào vệt nắng! Mẹ dừng lại ngay mép nắng. Âm thanh phanh gấp.",
+   "subtitle": "Dừng Lại!",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "stall",
+    "label": "SẠP CHỢ",
+    "before": "CHƯA MUA",
+    "after": "ĐÃ MUA!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "hallway",
+   "narration": "Ông Tư: “Còn 5 phút nữa là 7 giờ.” Linh: “Ráng lên! Ông Tư xem đồng hồ bỏ túi. Đồng hồ đếm ngược.",
+   "subtitle": "Còn 5 Phút",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "clock",
+    "label": "ĐỒNG HỒ",
+    "before": "CHƯA TỚI GIỜ",
+    "after": "ĐÚNG GIỜ!",
+    "effect": "count",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "street_day",
+   "narration": "Nam: “Mây che nắng rồi!” Linh: “Bóng biến mất! Hai đứa nhảy lên vui mừng. Mây trôi qua mặt trời.",
+   "subtitle": "Mây Cứu Rồi!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "shadow",
+    "label": "CÁI BÓNG",
+    "before": "BÓNG CHƯA CHẠM",
+    "after": "BÓNG CHẠM NHAU!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "street_day",
+   "narration": "Mẹ: “Nam, về ăn sáng đi con.” Nam: “Dạ, con tới liền! Nam chạy về phía Mẹ. Nhạc vui.",
+   "subtitle": "Sắp Thoát Rồi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "house_front",
+   "narration": "Linh: “Nam, nắng lên lại kìa!” Nam: “Không kịp né rồi! Nắng ló ra, bóng hai đứa lao vào nhau. Tia nắng chói lòa.",
+   "subtitle": "Nắng Lên Lại!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "shadow",
+    "label": "CÁI BÓNG",
+    "before": "BÓNG CHƯA CHẠM",
+    "after": "BÓNG CHẠM NHAU!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "house_front",
+   "narration": "Ông Tư: “Nhảy lên! Bóng không chạm đất thì không tính! Ông Tư hét lớn, chỉ lên trời. Chữ rung mạnh.",
+   "subtitle": "Nhảy Lên!",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "shadow",
+    "label": "CÁI BÓNG",
+    "before": "BÓNG CHƯA CHẠM",
+    "after": "BÓNG CHẠM NHAU!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "house_front",
+   "narration": "Nam: “Nhảy!” Linh: “Tớ bay đây! Hai đứa nhảy vọt qua bóng nhau giữa không trung. Quay chậm, gió thổi.",
+   "subtitle": "Cao Trào: Bay Qua Bóng!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "shadow",
+    "label": "CÁI BÓNG",
+    "before": "BÓNG CHƯA CHẠM",
+    "after": "BÓNG CHẠM NHAU!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Mẹ: “Đúng 7 giờ rồi!” Nam: “Thoát rồi! Hai đứa tiếp đất, chuông đồng hồ reo. Chuông reo, pháo giấy.",
+   "subtitle": "7 Giờ! An Toàn!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "clock",
+    "label": "ĐỒNG HỒ",
+    "before": "CHƯA TỚI GIỜ",
+    "after": "ĐÚNG GIỜ!",
+    "effect": "count",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Ông Tư: “Luật Roloc không đáng sợ nếu hiểu nó.” Linh: “Và biết nhảy đúng lúc! Cả nhà cười, ăn sáng. Ánh nắng ấm.",
+   "subtitle": "Hiểu Luật Là Thắng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "footstep",
+    "label": "BƯỚC CHÂN",
+    "before": "BƯỚC THƯỜNG",
+    "after": "BƯỚC RA NHẠC!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Nam: “Nếu bóng bạn chạm bóng người khác và đổi chỗ 10 phút, bạn muốn đổi với ai? Comment nhé! Hai đứa chỉ vào camera.",
+   "subtitle": "Comment: Đổi Chỗ Với Ai?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "shadow",
+    "label": "CÁI BÓNG",
+    "before": "BÓNG CHƯA CHẠM",
+    "after": "BÓNG CHẠM NHAU!",
+    "effect": "move",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  }
+ ]
+}

@@ -1,0 +1,762 @@
+{
+ "id": "037",
+ "slug": "037_nguoi-giu-rung",
+ "title": "Người Giữ Rừng",
+ "hook": "RỪNG ĐANG CHẾT",
+ "rule": "LUẬT: TRỒNG BẰNG KỶ NIỆM",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "forest",
+   "narration": "lá cây rơi thành tro. Cây: Linh, rừng đang chết dần. Tro bay khắp rừng. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Rừng Đang Chết",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {},
+   "ruleCard": "LUẬT: TRỒNG BẰNG KỶ NIỆM"
+  },
+  {
+   "id": "s02",
+   "env": "forest",
+   "narration": "Linh chạm vào thân cây nứt. Linh: Ai làm rừng ra thế này? Nhựa cây đen chảy ra. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Ai Đã Làm?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s03",
+   "env": "forest",
+   "narration": "hạt giống phát sáng rơi vào tay Linh. Ông Tư: Luật 37: Ai nhận hạt giống cuối cùng phải trồng bằng một kỷ niệm đẹp; mỗi lần giữ lại kỷ niệm, một cây chết.",
+   "subtitle": "Luật 37: Trồng Bằng Kỷ Niệm",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s04",
+   "env": "forest",
+   "narration": "Linh tưới nước lên hạt giống. Linh: Mình trồng bằng nước thôi được không? Nước bốc hơi đen. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Lần Thử 1: Trồng Bằng Nước",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s05",
+   "env": "forest",
+   "narration": "một cây lớn ngã xuống. Linh: Cây kia vừa đổ! Mặt đất rung chuyển. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Đã Mất: Một Cây Cổ Thụ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s06",
+   "env": "forest",
+   "narration": "Linh đặt tay lên đất, ký ức picnic hiện ra. Linh: Mình cho kỷ niệm đi picnic vậy. Hình ảnh picnic mờ dần.",
+   "subtitle": "Lần Thử 2: Kỷ Niệm Nhỏ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s07",
+   "env": "forest",
+   "narration": "mầm cây nhú lên rồi héo. Linh: Sao mình không nhớ buổi picnic nữa? Mầm cây khô quắt. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Đã Mất: Kỷ Niệm Picnic",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s08",
+   "env": "forest",
+   "narration": "Ông Tư ngồi trên gốc cây chết. Ông Tư: Ở Ông Tư, không có gì miễn phí. Quạ bay qua. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Ở Mười Ba, Không Có Gì Miễn Phí",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s09",
+   "env": "forest",
+   "narration": "nai nhỏ nép vào Linh. Linh: Em cũng mất nhà rồi à? Tiếng rừng im lặng. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Muông Thú Mất Nhà",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s10",
+   "env": "forest",
+   "narration": "lá cây chạm nhẹ vào trán Linh. Cây: Kỷ niệm đẹp nhất của con là gì? Ký ức sáng rực hiện ra. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Kỷ Niệm Đẹp Nhất",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "gia đình thổi nến sinh nhật. Bố: Chúc mừng sinh nhật Linh! Ánh nến ấm áp. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Sinh Nhật Cùng Bố Mẹ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s12",
+   "env": "forest",
+   "narration": "Linh ôm hạt giống vào ngực. Linh: Đó là lần cuối bố ở nhà... Hạt giống sáng mạnh. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Kỷ Niệm Không Muốn Mất",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Linh đào đất bằng tay không. Linh: Mình sẽ giữ kỷ niệm và cứu rừng bằng cách khác! Đất nứt ra khói đen.",
+   "subtitle": "Lần Thử 3: Tự Cứu Rừng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s14",
+   "env": "forest",
+   "narration": "lửa đen bùng lên từ mặt đất. Linh: Nai ơi, chạy đi! Lửa đen lan nhanh. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Đã Mất: Một Góc Rừng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s15",
+   "env": "forest",
+   "narration": "cây cúi cành che Linh khỏi lửa. Cây: Rừng không cần kỷ niệm của con, rừng cần tình yêu trong đó.",
+   "subtitle": "Tình Yêu, Không Phải Ký Ức",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s16",
+   "env": "forest",
+   "narration": "Linh đặt hạt giống xuống, nghĩ về gia đình. Linh: Vậy mình trồng bằng tình yêu, và giữ ký ức. Ánh sáng vàng lan khắp đất.",
+   "subtitle": "Trồng Bằng Tình Yêu",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s17",
+   "env": "forest",
+   "narration": "bóng tối bao phủ rừng. Ông Tư: Luật là luật. Kỷ niệm hoặc rừng chết. Gió bão nổi lên. Nam tóc xanh đứng cạnh Linh, tim đập thình thịch.",
+   "subtitle": "Cao Trào: Kỷ Niệm Hay Rừng?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s18",
+   "env": "forest",
+   "narration": "Linh buông ký ức sinh nhật vào đất, cây khổng lồ mọc lên. Linh: Bố sẽ muốn mình cứu rừng. Mình cho đi kỷ niệm này.",
+   "subtitle": "Linh Đã Cho Đi",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s19",
+   "env": "forest",
+   "narration": "nai cọ đầu vào tay Linh, hoa nở khắp rừng. Linh: Mình không nhớ sinh nhật đó nữa, nhưng mình thấy ấm.",
+   "subtitle": "Tình Yêu Vẫn Ở Lại",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  },
+  {
+   "id": "s20",
+   "env": "forest",
+   "narration": "Linh đứng dưới cây cổ thụ mới. Linh: Bạn có cho đi kỷ niệm đẹp nhất để cứu rừng không? Lá xanh bay quanh.",
+   "subtitle": "Comment: Kỷ Niệm Hay Rừng?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {}
+  }
+ ]
+}

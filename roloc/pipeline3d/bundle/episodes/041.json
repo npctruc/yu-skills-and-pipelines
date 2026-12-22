@@ -1,0 +1,687 @@
+{
+ "id": "041",
+ "slug": "041_chiec-o-khong-bao-gio-kho",
+ "title": "Chiếc Ô Không Bao Giờ Khô",
+ "hook": "CƠN MƯA CHỈ RƠI TRONG NHÀ",
+ "rule": "LUẬT: CẦM Ô NGƯỜI KHÁC, HỨNG MƯA CỦA HỌ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Linh: “Sao ướt hết cả phòng?” Linh bước vào, nước nhỏ giọt từ chiếc ô trên tay dù ngoài trời nắng.",
+   "subtitle": "Cơn mưa chỉ rơi trong nhà",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "walk",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: CẦM Ô NGƯỜI KHÁC, HỨNG MƯA CỦA HỌ"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Nam: “Em mua ô ở đâu?” Nam chạm vào ô, tay ướt sũng. Ở Mười Ba, những chuyện kỳ lạ chưa bao giờ đến một mình, và.",
+   "subtitle": "Em mua ô ở đâu?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Bà Tám: “Ở Mười Ba, cầm ô của người khác thì phải hứng cơn mưa của họ.” Bà Tám chỉ vào tên “Minh” khắc trên cán ô.",
+   "subtitle": "Ở Mười Ba, cầm ô của người khác thì phải…",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "hallway",
+   "narration": "Linh: “Minh là ai?” Linh mở ô, bên trong hiện hình một cậu bé đang khóc.",
+   "subtitle": "Minh là ai?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s05",
+   "env": "street_day",
+   "narration": "Linh: “Đi tìm chủ của nó thôi.” Hai người đi dưới nắng, chỉ Linh bị mưa xối.",
+   "subtitle": "Đi tìm chủ của nó thôi.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7,
+    "weather": "rain"
+   }
+  },
+  {
+   "id": "s06",
+   "env": "market",
+   "narration": "Người bán hàng: “Cô bé, cháu đang che cho ai thế?” Người bán chỉ khoảng trống cạnh Linh.",
+   "subtitle": "Cô bé, cháu đang che cho ai thế?",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "job": "vendor",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s07",
+   "env": "market",
+   "narration": "Linh: “Minh, em ở đây à?” Dấu chân dừng lại, ô rung mạnh. Mọi ánh mắt xung quanh đều đổ dồn về phía họ, còn tiếng chuông.",
+   "subtitle": "Minh, em ở đây à?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "tremble"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s08",
+   "env": "bus_stop",
+   "narration": "Nam: “Cậu bé từng chờ xe ở đây.” Nam tìm thấy vé xe ướt dưới ghế.",
+   "subtitle": "Vé xe – 10 năm trước",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s09",
+   "env": "bus_stop",
+   "narration": "Linh: “Em chờ ai vậy?” Bóng Minh hiện mờ trên kính. Không khí ở thị trấn Mười Ba bỗng lặng đi, như thể cả con phố đều.",
+   "subtitle": "“Mẹ…”",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "supermarket",
+   "narration": "Linh: “Mẹ cậu ấy làm ở đây.” Họ xem bảng nhân viên cũ. Ở Mười Ba, những chuyện kỳ lạ chưa bao giờ đến một mình, và.",
+   "subtitle": "Mẹ cậu ấy làm ở đây.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s11",
+   "env": "supermarket",
+   "narration": "Cô Hà: “Các cháu tìm tôi?” Cô Hà nhìn chiếc ô, đánh rơi giỏ hàng.",
+   "subtitle": "Các cháu tìm tôi?",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "job": "vendor",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s12",
+   "env": "supermarket",
+   "narration": "Cô Hà: “Đó là ô của Minh…” Cô Hà chạm cán ô, mưa rơi trên vai cô.",
+   "subtitle": "Đó là ô của Minh…",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "job": "vendor",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s13",
+   "env": "living_room",
+   "narration": "Cô Hà: “Hôm ấy tôi không đến đón con.” Cô ôm ô, hình Minh hiện rõ hơn.",
+   "subtitle": "Hôm ấy tôi không đến đón con.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "job": "vendor",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "house_front",
+   "narration": "Minh: “Mẹ xin lỗi.” Minh đứng ngoài cửa, không bước vào. Ở Mười Ba, những chuyện kỳ lạ chưa bao giờ đến một mình, và lần này.",
+   "subtitle": "Mẹ xin lỗi.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "walk",
+     "job": "student",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle",
+     "job": "student"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s15",
+   "env": "hallway",
+   "narration": "Linh: “Cậu ấy không vào được vì ô chưa được trả.” Linh nhận ra tên trên ô đang mờ dần.",
+   "subtitle": "Cậu ấy không vào được vì ô chưa được trả.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "house_front",
+   "narration": "Cô Hà: “Mẹ trả ô cho con, về nhà đi.” Cô trao ô qua ngưỡng cửa.",
+   "subtitle": "Mẹ trả ô cho con, về nhà đi.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "job": "vendor",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle",
+     "job": "student"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s17",
+   "env": "house_front",
+   "narration": "Minh: “Nhưng con phải lấy một cơn mưa của mẹ.” Minh chìa tay, ký ức buồn của cô Hà hóa thành giọt nước đen.",
+   "subtitle": "Nhưng con phải lấy một cơn mưa của mẹ.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "job": "student",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "house_front",
+   "narration": "Cô Hà: “Mẹ đồng ý.” Cô nuốt giọt nước, tóc bạc thêm một lọn.",
+   "subtitle": "Ở MƯỜI BA, KHÔNG CÓ GÌ MIỄN PHÍ",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "job": "vendor",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Minh: “Con khô rồi.” Minh ôm mẹ rồi tan thành hơi ấm. Mọi ánh mắt xung quanh đều đổ dồn về phía họ, còn tiếng chuông tháp.",
+   "subtitle": "Con khô rồi.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "vanish",
+     "job": "student"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle",
+     "job": "student"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Linh: “Nếu nhặt được đồ của người đã mất, bạn có dám trả lại không?” Linh đặt chiếc ô khô trước cửa.",
+   "subtitle": "Nếu nhặt được đồ của người đã mất, bạn có…",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  }
+ ]
+}

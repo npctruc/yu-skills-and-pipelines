@@ -1,0 +1,716 @@
+{
+ "id": "058",
+ "slug": "058_tieng-chuong-thu-muoi-ba",
+ "title": "Tiếng Chuông Thứ Mười Ba",
+ "hook": "GẶP CHÍNH MÌNH MỘT NĂM TRƯỚC.",
+ "rule": "LUẬT: Tháp đồng hồ Roloc chỉ đổ mười hai tiếng; nếu nghe thấy tiếng chuông t",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "clock_tower",
+   "narration": "Phúc cũ: “Đừng ký hợp đồng đó! Hai phiên bản của Phúc đứng dưới tháp đồng hồ. Tiếng chuông thứ mười ba vang lên.",
+   "subtitle": "Gặp Chính Mình Một Năm Trước.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Tháp đồng hồ Roloc chỉ đổ mười hai tiếng; nếu nghe thấy tiếng chuông t"
+  },
+  {
+   "id": "s02",
+   "env": "clock_tower",
+   "narration": "Phúc: “Mình đang mơ sao? Kim đồng hồ quay ngược. Tiếng tích tắc đảo chiều. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Đồng Hồ Quay Ngược.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "clock_tower",
+   "narration": "Người giữ tháp: “Chuông mười ba gọi người của năm trước. Không ngăn được sai lầm, cậu sẽ lặp lại nó mãi. Bóng tháp đổ dài.",
+   "subtitle": "Luật: Ngăn Sai Lầm Cũ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "street_day",
+   "narration": "Đối tác: “Ký đi, cơ hội chỉ có một lần. Hồi ức ngày ký hợp đồng hiện lên. Hình ảnh tua nhanh. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Sai Lầm Một Năm Trước.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Bố: “Làm ăn phải đọc kỹ, con đừng vội. Phúc trẻ gạt lời khuyên của bố. Tiếng giấy bị vò. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Lời Khuyên Bị Bỏ Qua.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "clock_tower",
+   "narration": "Phúc: “Đừng ký! Nhà mình sẽ mất hết! Phúc cũ không nghe thấy lời cảnh báo. Giọng Phúc bị gió cuốn.",
+   "subtitle": "Quá Khứ Không Nghe Tương Lai.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "street_day",
+   "narration": "Mẹ: “Con ăn cơm rồi hãy đi ký. Phúc cũ bỏ đi, không ăn bữa cơm mẹ nấu. Hơi nóng mâm cơm tan. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Bữa Cơm Bị Bỏ Lỡ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "clock_tower",
+   "narration": "Người giữ tháp: “Cậu không sửa được chữ ký. Cậu chỉ sửa được cách mình đối xử với gia đình. Chuông tháp rung nhẹ.",
+   "subtitle": "Sai Lầm Thật Sự.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "living_room",
+   "narration": "Phúc: “Con xin lỗi vì đã không nghe bố mẹ. Phúc hiện tại quỳ trước bố mẹ già. Không gian lặng đi.",
+   "subtitle": "Lời Xin Lỗi Sau Một Năm.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "clock_tower",
+   "narration": "Phúc cũ: “Sao mình lại thấy buồn thế này? Phúc cũ dừng bước trước cửa văn phòng. Tim đập vang. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Quá Khứ Cảm Nhận Được.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "street_day",
+   "narration": "Phúc cũ: “Cho tôi một ngày đọc lại hợp đồng. Phúc cũ rút tay khỏi cây bút. Cây bút rơi xuống đất.",
+   "subtitle": "Phúc Cũ Dừng Lại.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "clock_tower",
+   "narration": "Người giữ tháp: “Một thay đổi nhỏ cũng đủ đổi cả năm. Kim đồng hồ bắt đầu quay đúng chiều. Chuông vang trong trẻo.",
+   "subtitle": "Thời Gian Được Sửa.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "living_room",
+   "narration": "Phúc cũ: “Bố mẹ ăn cơm với con, rồi mình cùng đọc hợp đồng. Cả nhà ngồi quanh bàn ăn. Ánh đèn ấm.",
+   "subtitle": "Bữa Cơm Được Giữ Lại.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "living_room",
+   "narration": "Bố: “Điều khoản này bất lợi cho con này. Bố chỉ ra dòng chữ nhỏ trong hợp đồng. Dòng chữ phóng to.",
+   "subtitle": "Bố Phát Hiện Bẫy.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "street_day",
+   "narration": "Phúc cũ: “Tôi không ký nữa. Phúc cũ xé bản hợp đồng. Giấy bay trong gió. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Sai Lầm Được Ngăn Chặn.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "clock_tower",
+   "narration": "Phúc cũ: “Cảm ơn vì đã quay lại nhắc mình. Hai phiên bản bắt tay nhau. Ánh sáng bao quanh. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Hai Phúc Gặp Nhau.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "clock_tower",
+   "narration": "Phúc: “Chuông sắp đổ lần thứ mười ba nữa! Tháp đồng hồ rung mạnh, mặt đất nứt sáng. Âm thanh chuông dồn dập.",
+   "subtitle": "Cao Trào: Chuông Thứ Mười Ba.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "clock_tower",
+   "narration": "Người giữ tháp: “Về nhà đi, thời gian của cậu ở hiện tại. Phúc bước qua vòng sáng dưới tháp. Màn hình trắng xóa.",
+   "subtitle": "Trở Về Hiện Tại.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Mẹ: “Con về đúng giờ cơm rồi. Cả nhà ăn cơm, ngôi nhà vẫn còn nguyên. Nhạc ấm áp. Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Gia Đình Vẫn Ở Đây.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "clock_tower",
+   "narration": "Phúc: “Nếu gặp lại mình của một năm trước, bạn sẽ nhắc điều gì? Phúc nhìn lên tháp đồng hồ, chuông đổ mười hai tiếng.",
+   "subtitle": "Bạn Sẽ Nhắc Mình Điều Gì? Comment Nhé.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

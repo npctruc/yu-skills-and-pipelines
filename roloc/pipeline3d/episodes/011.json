@@ -1,0 +1,453 @@
+{
+ "id": "011",
+ "slug": "011_im-lang-la-vang-that",
+ "title": "Im lặng là vàng thật",
+ "hook": "Ở CON PHỐ NÀY, IM LẶNG MƯỜI PHÚT LÀ ĐƯỢC MỘT ĐỒNG VÀNG!",
+ "rule": "LUẬT: IM LẶNG 10 PHÚT ĐƯỢC 1 ĐỒNG VÀNG",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "street_day",
+   "narration": "Ở thế giới này nè, im lặng mười phút là được một đồng vàng thật nha!",
+   "subtitle": "Ở thế giới này, im lặng mười phút được một đồng vàng!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "ruleCard": "LUẬT: IM LẶNG 10 PHÚT ĐƯỢC 1 ĐỒNG VÀNG"
+  },
+  {
+   "id": "s02",
+   "env": "street_day",
+   "narration": "Nam với Linh thi nhau im lặng, mười phút sau vàng rơi leng keng trước mặt.",
+   "subtitle": "Vàng rơi xuống thật!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Ông Tư cũng ra phố ngồi im, chẳng mấy chốc túi áo đầy vàng.",
+   "subtitle": "Ông Tư cũng kiếm được vàng.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.0
+    ],
+    "to": [
+     0,
+     2.35,
+     7.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.6
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "props": {
+    "noNumber": true
+   }
+  },
+  {
+   "id": "s04",
+   "env": "street_day",
+   "narration": "Cả phố im phăng phắc, ai cũng giàu lên mà không ai dám mở miệng chào nhau.",
+   "subtitle": "Cả phố giàu lên trong im lặng.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": -0.40000000000000013,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": 1.2,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": -0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s05",
+   "env": "street_day",
+   "narration": "Cơ mà luật gắt lắm, nói một chữ thôi là mất hết vàng kiếm được hôm đó.",
+   "subtitle": "Nói một chữ là mất hết vàng!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "dist": 1.4,
+     "at": 0.15,
+     "span": 0.6
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Mẹ đi ngang, trượt chân sắp ngã, mà xung quanh không ai dám hô lên.",
+   "subtitle": "Mẹ sắp ngã, không ai dám nói!",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.0
+    ],
+    "to": [
+     0,
+     2.35,
+     7.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.6
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "props": {
+    "noNumber": true
+   }
+  },
+  {
+   "id": "s07",
+   "env": "street_day",
+   "narration": "Nam nhìn đống vàng trong tay, rồi nhìn Mẹ, tim đập thình thịch.",
+   "subtitle": "Nam phải chọn: vàng hay Mẹ?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "tremble",
+     "at": 0.3
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s08",
+   "env": "street_day",
+   "narration": "Nam hét lớn, Mẹ cẩn thận! Vàng biến mất sạch, nhưng Mẹ được đỡ kịp.",
+   "subtitle": "Nam bỏ vàng để cứu Mẹ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s09",
+   "env": "house_front",
+   "narration": "Mẹ ôm Nam cười, con trai mẹ quý hơn vàng. Còn bạn, bạn im lặng được mấy phút nè?",
+   "subtitle": "Bạn im lặng được mấy phút?",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.0
+    ],
+    "to": [
+     0,
+     2.35,
+     7.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.6
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "props": {
+    "noNumber": true
+   }
+  }
+ ]
+}

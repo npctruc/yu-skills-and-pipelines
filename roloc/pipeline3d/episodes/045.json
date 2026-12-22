@@ -1,0 +1,694 @@
+{
+ "id": "045",
+ "slug": "045_cai-bong-di-truoc",
+ "title": "Cái Bóng Đi Trước",
+ "hook": "CÁI BÓNG BIẾT ĐƯỜNG TẮT",
+ "rule": "LUẬT: BÓNG ĐI TRƯỚC, DẪN CHỦ ĐẾN NƠI CẦN ĐẾN",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "street_day",
+   "narration": "Nam: “Bóng của tôi vừa rẽ trái trước tôi!” Bóng Nam tách khỏi chân, chạy đi.",
+   "subtitle": "Cái bóng biết đường tắt",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "walk",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   },
+   "ruleCard": "LUẬT: BÓNG ĐI TRƯỚC, DẪN CHỦ ĐẾN NƠI CẦN ĐẾN"
+  },
+  {
+   "id": "s02",
+   "env": "street_day",
+   "narration": "Linh: “Đuổi theo nó!” Hai người chạy theo bóng. Ở Mười Ba, những chuyện kỳ lạ chưa bao giờ đến một mình, và lần này cũng vậy.",
+   "subtitle": "Đuổi theo nó!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "walk",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s03",
+   "env": "hallway",
+   "narration": "Bà Tám: “Bóng đi trước là nó đang dẫn chủ tới nơi cần đến.” Bà Tám nhìn bóng của mình đứng yên.",
+   "subtitle": "Bóng đi trước là nó đang dẫn chủ tới nơi…",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "market",
+   "narration": "Nam: “Nó dừng ở sạp hoa.” Bóng chỉ vào bó hoa cúc. Không ai nói thêm lời nào, bởi ai cũng hiểu rằng ở thị trấn này.",
+   "subtitle": "Nó dừng ở sạp hoa.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s05",
+   "env": "market",
+   "narration": "Người bán hoa: “Hôm nay là ngày giỗ mẹ cháu phải không?” Bà bán hoa đưa bó cúc.",
+   "subtitle": "Hôm nay là ngày giỗ mẹ cháu phải không?",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "job": "vendor",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s06",
+   "env": "street_day",
+   "narration": "Nam: “Tôi đã quên.” Nam ôm hoa, bóng cúi đầu. Ở Mười Ba, những chuyện kỳ lạ chưa bao giờ đến một mình, và lần này cũng.",
+   "subtitle": "Tôi đã quên.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s07",
+   "env": "forest",
+   "narration": "Linh: “Bóng lại đi tiếp.” Bóng dẫn họ vào rừng. Mọi ánh mắt xung quanh đều đổ dồn về phía họ, còn tiếng chuông tháp đồng hồ.",
+   "subtitle": "Bóng lại đi tiếp.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s08",
+   "env": "forest",
+   "narration": "Nam: “Đây là nơi tôi từng lạc hồi nhỏ.” Nam chạm vào cây khắc dấu.",
+   "subtitle": "Đây là nơi tôi từng lạc hồi nhỏ.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s09",
+   "env": "forest",
+   "narration": "Linh: “Có người đang khóc.” Tiếng khóc trẻ con vang lên. Không khí ở thị trấn Mười Ba bỗng lặng đi, như thể cả con phố đều.",
+   "subtitle": "Có người đang khóc.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s10",
+   "env": "forest",
+   "narration": "Nam nhỏ: “Mẹ ơi!” Bóng Nam nhỏ ngồi dưới gốc cây. Ở Mười Ba, những chuyện kỳ lạ chưa bao giờ đến một mình, và lần này.",
+   "subtitle": "Mẹ ơi!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "sit",
+     "job": "student"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s11",
+   "env": "forest",
+   "narration": "Nam: “Hôm ấy mẹ tìm thấy tôi.” Nam quỳ xuống cạnh bóng nhỏ. Mọi ánh mắt xung quanh đều đổ dồn về phía họ, còn tiếng chuông.",
+   "subtitle": "Hôm ấy mẹ tìm thấy tôi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s12",
+   "env": "bus_stop",
+   "narration": "Linh: “Bóng muốn anh đi chuyến xe này.” Bóng đứng trước cửa xe. Không ai nói thêm lời nào, bởi ai cũng hiểu rằng ở thị trấn.",
+   "subtitle": "Bóng muốn anh đi chuyến xe này.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s13",
+   "env": "bus_stop",
+   "narration": "Tài xế: “Xe này về quê cậu.” Tài xế đưa vé cũ. Không khí ở thị trấn Mười Ba bỗng lặng đi, như thể cả con phố.",
+   "subtitle": "Xe này về quê cậu.",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "job": "guard",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "street_day",
+   "narration": "Nam: “Tôi sợ về nhà sẽ không còn ai.” Nam nắm chặt bó hoa.",
+   "subtitle": "Tôi sợ về nhà sẽ không còn ai.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s15",
+   "env": "house_front",
+   "narration": "Linh: “Bóng đang chờ anh quyết định.” Bóng đứng ở ngưỡng cửa. Mọi ánh mắt xung quanh đều đổ dồn về phía họ, còn tiếng chuông tháp.",
+   "subtitle": "Bóng đang chờ anh quyết định.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "house_front",
+   "narration": "Nam: “Nếu tôi không đi, bóng sẽ biến mất?” Chân Nam không còn bóng.",
+   "subtitle": "Nếu tôi không đi, bóng sẽ biến mất?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s17",
+   "env": "bus_stop",
+   "narration": "Nam: “Tôi đi.” Nam bước lên xe, bóng trở lại dưới chân. Không khí ở thị trấn Mười Ba bỗng lặng đi, như thể cả con phố.",
+   "subtitle": "Tôi đi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "walk",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "bus_stop",
+   "narration": "Linh: “Anh sẽ mất một ngày ở Mười Ba.” Đồng hồ bến xe nhảy thêm 24 giờ.",
+   "subtitle": "Ở MƯỜI BA, KHÔNG CÓ GÌ MIỄN PHÍ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s19",
+   "env": "street_sunset",
+   "narration": "Nam: “Cảm ơn vì đã dẫn tôi về.” Nam nhìn bóng của mình gật đầu.",
+   "subtitle": "Cảm ơn vì đã dẫn tôi về.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "street_dawn",
+   "narration": "Linh: “Nếu bóng của bạn tự đi trước, bạn có dám đi theo không?” Bóng Linh bước một bước về phía máy quay.",
+   "subtitle": "Nếu bóng của bạn tự đi trước, bạn có dám…",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "walk",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  }
+ ]
+}

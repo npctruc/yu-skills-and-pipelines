@@ -1,0 +1,785 @@
+{
+ "id": "027",
+ "slug": "027_muon-tuoi",
+ "title": "Mượn tuổi",
+ "hook": "LINH BỖNG MƯỜI TUỔI, NAM GIÀ NHƯ ÔNG CỤ BẢY MƯƠI.",
+ "rule": "LUẬT: CHẠM TAY, MƯỢN TUỔI MỘT NGÀY",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "market",
+   "narration": "Linh bỗng nhỏ lại thành mười tuổi, còn Nam già như ông cụ, râu dài chạm đất, lưng còng hẳn xuống. Cả chợ sững sờ nhìn.",
+   "subtitle": "Linh mười tuổi, Nam già như ông cụ!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "MƯỢN TUỔI",
+    "priceX": 2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     2.3,
+     1.75,
+     -2.2
+    ],
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "10 TUỔI"
+     },
+     {
+      "at_frac": 0.5,
+      "text": "70 TUỔI"
+     },
+     {
+      "at_frac": 0.85,
+      "text": "1 NGÀY"
+     }
+    ],
+    "crowd": 8
+   },
+   "ruleCard": "LUẬT: CHẠM TAY, MƯỢN TUỔI MỘT NGÀY"
+  },
+  {
+   "id": "s02",
+   "env": "market",
+   "narration": "Ông Tư bảo ở đây chạm tay nói số tuổi là đổi tuổi một ngày, hết ngày tự trả lại như cũ. Nam vuốt râu gật gù.",
+   "subtitle": "Chạm tay nói số tuổi là đổi tuổi một ngày!",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s03",
+   "env": "street_day",
+   "narration": "Nam cười khà khà: Tớ chỉ mượn có năm mươi năm thôi mà, sao cậu nhìn tớ ghê vậy Linh? Linh phồng má giận dỗi.",
+   "subtitle": "Tớ chỉ mượn có năm mươi năm thôi mà!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "supermarket",
+   "narration": "Nam già được vào khu trò chơi cấm trẻ em, còn Linh nhỏ xíu bị bảo vệ chặn ngay ở cửa. Nam đắc ý lắm luôn.",
+   "subtitle": "Nam già vào được, Linh nhỏ bị chặn!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "point",
+     "job": "guard",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "street_day",
+   "narration": "Nhưng Linh nhỏ lại chui vừa khe cổng, cứu được chú mèo mắc kẹt mà người lớn chẳng ai vào nổi. Chú mèo kêu meo meo.",
+   "subtitle": "Linh nhỏ chui khe cổng cứu mèo!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "classroom",
+   "narration": "Ở lớp, Nam bỗng nhớ chuyện năm bảy mươi tuổi: một căn nhà nhỏ, và ai đó tóc hồng chờ mình. Tim Nam nhói lên một chút.",
+   "subtitle": "Nam nhớ chuyện năm bảy mươi tuổi!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "classroom",
+   "narration": "Linh mười tuổi thì quên mất bài kiểm tra hôm qua, chỉ nhớ mình từng khóc ở sân trường lúc nhỏ. Linh ngơ ngác nhìn quanh.",
+   "subtitle": "Linh quên bài kiểm tra, chỉ nhớ lúc nhỏ!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "living_room",
+   "narration": "Mẹ nhìn ông cụ Nam, hỏi: Bác tìm ai ạ? Nam khóc: Mẹ ơi, con là Nam của mẹ đây! Mẹ sững người tại chỗ.",
+   "subtitle": "Bác tìm ai ạ? Mẹ ơi, con là Nam!",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "bus_stop",
+   "narration": "Ở trạm xe buýt, một cụ bà tóc bạc nhìn Nam rất lâu, rồi khẽ gọi đúng tên cậu thật dịu dàng. Nam đứng khựng lại luôn.",
+   "subtitle": "Cụ bà gọi đúng tên Nam!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle",
+     "job": "vendor"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "bus_stop",
+   "narration": "Cụ bảo: Cháu giống hệt người bà chờ cả đời, cậu ấy cũng hứa sẽ quay lại tìm bà một ngày. Giọng cụ run run buồn.",
+   "subtitle": "Cháu giống hệt người bà chờ cả đời!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "job": "vendor",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "street_sunset",
+   "narration": "Linh kéo tay Nam: Sao cụ biết tên cậu, lại còn biết cả kẹp tóc hồng của tớ nữa vậy? Linh nắm chặt tay Nam.",
+   "subtitle": "Sao cụ biết cả kẹp tóc của tớ?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 4
+   }
+  },
+  {
+   "id": "s12",
+   "env": "clock_tower",
+   "narration": "Cụ cười buồn: Bà là Linh, tám mươi tuổi, từ vũ trụ khác mượn tuổi từng ngày để chờ Nam thôi. Cả hai sững sờ lặng người.",
+   "subtitle": "Bà là Linh, tám mươi tuổi, chờ Nam!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle",
+     "job": "vendor"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "sunset": true,
+    "time": "18:30",
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "18:30"
+     },
+     {
+      "at_frac": 0.55,
+      "text": "80 TUỔI"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s13",
+   "env": "clock_tower",
+   "narration": "Ở vũ trụ của bà, Nam biến mất năm mười bảy tuổi, bà chờ mãi mà chẳng thấy cậu quay về nữa. Nước mắt cụ lăn dài.",
+   "subtitle": "Nam biến mất năm mười bảy tuổi!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle",
+     "job": "vendor"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "sunset": true,
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s14",
+   "env": "street_night",
+   "narration": "Mỗi ngày bà mượn tuổi người trẻ một chút, chỉ để còn đủ sức đứng chờ ở trạm xe này thôi. Mưa lạnh buốt cả vai.",
+   "subtitle": "Bà mượn tuổi chỉ để đủ sức chờ!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "tremble",
+     "job": "vendor",
+     "at": 0.2,
+     "span": 0.6
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "rain"
+   }
+  },
+  {
+   "id": "s15",
+   "env": "street_night",
+   "narration": "Linh nhỏ khóc: Vậy là tớ sẽ chờ cậu cả đời sao? Nam lắc đầu: Không, tớ ở đây mà. Nam ôm Linh thật chặt.",
+   "subtitle": "Tớ sẽ chờ cậu cả đời sao?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "tremble",
+     "at": 0.2,
+     "span": 0.6
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "rain"
+   }
+  },
+  {
+   "id": "s16",
+   "env": "bus_stop",
+   "narration": "Cụ tháo kẹp tóc hồng đã bạc màu, đặt vào tay Linh: Đừng chờ ai cả đời như bà, cháu nhé. Kẹp tóc vẫn còn ấm.",
+   "subtitle": "Đừng chờ ai cả đời như bà, cháu nhé!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "job": "vendor",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "street_dawn",
+   "narration": "Trời vừa sáng, tuổi được trả lại, Nam trẻ như cũ, Linh cũng lớn lên đúng tuổi của mình luôn rồi. Hai đứa cười phá lên.",
+   "subtitle": "Tuổi được trả lại, hai đứa như cũ!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "bus_stop",
+   "narration": "Cụ bà mỉm cười vẫy tay, rồi tan vào nắng sớm, như chưa từng đứng chờ ở trạm xe này vậy. Linh vẫy tay thật lâu.",
+   "subtitle": "Cụ bà tan vào nắng sớm!",
+   "chars": [
+    {
+     "who": "npc",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "vanish",
+     "job": "vendor",
+     "at": 0.6
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "house_front",
+   "narration": "Linh cài kẹp tóc lên, nói: Tớ không chờ đâu, tớ sẽ đi cùng cậu, đi đâu cũng đi cùng. Nam gật đầu cười tươi.",
+   "subtitle": "Tớ không chờ, tớ đi cùng cậu!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "noNumber": true
+   }
+  },
+  {
+   "id": "s20",
+   "env": "street_day",
+   "narration": "Nam cười: Vậy mượn tuổi nữa không? Linh lắc đầu. Còn bạn, bạn muốn mượn tuổi của ai nhất nào? Linh lắc đầu nguầy nguậy.",
+   "subtitle": "Còn bạn, muốn mượn tuổi của ai nhất?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  }
+ ]
+}

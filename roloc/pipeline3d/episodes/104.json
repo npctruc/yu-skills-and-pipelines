@@ -1,0 +1,2926 @@
+{
+ "id": "104",
+ "slug": "104_noi-that-tre-lai",
+ "title": "Nói Thật Thì Trẻ Lại, Nói Dối Thì Già Đi",
+ "hook": "NAM GIÀ ĐI 30 TUỔI!",
+ "rule": "LUẬT: Nói dối một câu, già thêm một tuổi",
+ "philosophy": "Sự thật thường làm người ta khó chịu trước mắt; nói dối mua được yên ổn ngắn hạn bằng cái giá dài hạn",
+ "philosophyScore": 8.2,
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "classroom",
+   "narration": "Nam vừa nói dối cô giáo xong, mặt cậu già đi thấy rõ, tóc bạc trắng một mảng. Cả lớp im phăng phắc, Linh nhìn cậu như nhìn ông cụ.",
+   "subtitle": "Nam vừa nói dối cô giáo xong, mặt cậu già đi thấy rõ, tóc bạc trắng một mảng.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "shock",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "recoil",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "scared",
+     "action": "back_away",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "back_away",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "npc",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "vendor"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "hair",
+    "label": "",
+    "before": "17 TUỔI",
+    "after": "47 TUỔI",
+    "effect": "grow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 10400,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam vừa nói dối cô giáo xong, mặt cậu già đi thấy rõ, tóc bạc trắng một mảng."
+    },
+    {
+     "at": 0.52,
+     "text": "Cả lớp im phăng phắc, Linh nhìn cậu như nhìn ông cụ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 5,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1040,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 47,
+    "from": 47,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Sáng ấy mẹ nói thật với bà bán rau là nhà mình hết tiền, xin mua chịu một bó. Mặt mẹ vẫn trẻ như mọi ngày, chẳng thêm nếp nhăn nào.",
+   "subtitle": "Sáng ấy mẹ nói thật với bà bán rau là nhà mình hết tiền, xin mua chịu một bó.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "tender",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "blank",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "basket",
+    "label": "",
+    "before": "MẸ NÓI THẬT",
+    "after": "VẪN TRẺ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants",
+    "dust"
+   ],
+   "detailSeed": 10401,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Sáng ấy mẹ nói thật với bà bán rau là nhà mình hết tiền, xin mua chịu một bó."
+    },
+    {
+     "at": 0.52,
+     "text": "Mặt mẹ vẫn trẻ như mọi ngày, chẳng thêm nếp nhăn nào."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 17,
+    "from": 17,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s03",
+   "env": "market",
+   "narration": "Ông Tư giảng luật: ở thị trấn Mười Ba, nói dối một câu là già thêm một tuổi, nói thật một câu khó nghe thì trẻ lại một tuổi. Ai cũng cười, tưởng luật này dễ.",
+   "subtitle": "Ông Tư giảng luật: ở thị trấn Mười Ba, nói dối một câu là già thêm một tuổi, nói thật một câu khó nghe thì trẻ lại một tuổi.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "blank",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "grin",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "linh",
+     "x": 0.7,
+     "z": -2.2,
+     "ry": -0.4,
+     "expr": "worried",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "DỐI +1 TUỔI",
+    "after": "THẬT -1 TUỔI",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10402,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư giảng luật: ở thị trấn Mười Ba, nói dối một câu là già thêm một tuổi, nói thật một câu khó nghe thì trẻ lại một tuổi."
+    },
+    {
+     "at": 0.52,
+     "text": "Ai cũng cười, tưởng luật này dễ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1042,
+    "crowdEdge": true
+   },
+   "ruleCard": "LUẬT: Nói dối một câu, già thêm một tuổi",
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 17,
+    "from": 17,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s04",
+   "env": "classroom",
+   "narration": "Nam nói dối là đã làm bài tập, mặt già thêm một tuổi, mười tám. Cậu cười trừ, bảo một tuổi thì có sao đâu.",
+   "subtitle": "Nam nói dối là đã làm bài tập, mặt già thêm một tuổi, mười tám.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "embarrassed",
+     "action": "shrug",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "shrug",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "worried",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "book",
+    "label": "",
+    "before": "18 TUỔI",
+    "after": "CÓ SAO ĐÂU",
+    "effect": "grow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 10403,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam nói dối là đã làm bài tập, mặt già thêm một tuổi, mười tám."
+    },
+    {
+     "at": 0.52,
+     "text": "Cậu cười trừ, bảo một tuổi thì có sao đâu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 5,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1043,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "turn",
+    "at": 0.3
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 18,
+    "from": 17,
+    "delta": 1,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s05",
+   "env": "street_day",
+   "narration": "Cậu nói dối bạn là bận, nói dối bác bảo vệ là đi muộn vì xe hỏng, nói dối Linh là không sao. Ba câu, ba tuổi, mặt cậu thành hai mươi mốt.",
+   "subtitle": "Cậu nói dối bạn là bận, nói dối bác bảo vệ là đi muộn vì xe hỏng, nói dối Linh là không sao.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "hesitant",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "sad",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "npc",
+     "x": 0.3,
+     "z": -2.1,
+     "ry": -0.35,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "farmer"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "21 TUỔI",
+    "after": "3 CÂU DỐI",
+    "effect": "grow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10404,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Cậu nói dối bạn là bận, nói dối bác bảo vệ là đi muộn vì xe hỏng, nói dối Linh là không sao."
+    },
+    {
+     "at": 0.52,
+     "text": "Ba câu, ba tuổi, mặt cậu thành hai mươi mốt."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1044,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 21,
+    "from": 18,
+    "delta": 3,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s06",
+   "env": "supermarket",
+   "narration": "Trong siêu thị Nam nói dối mẹ là đã mua thuốc, thật ra cậu mải chơi quên mất. Mặt cậu già thành hai mươi sáu, lưng bắt đầu còng xuống.",
+   "subtitle": "Trong siêu thị Nam nói dối mẹ là đã mua thuốc, thật ra cậu mải chơi quên mất.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "back_away",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "me",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "worried",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "basket",
+    "label": "",
+    "before": "26 TUỔI",
+    "after": "QUÊN MUA THUỐC",
+    "effect": "grow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "carts",
+    "priceTags",
+    "plants"
+   ],
+   "detailSeed": 10405,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Trong siêu thị Nam nói dối mẹ là đã mua thuốc, thật ra cậu mải chơi quên mất."
+    },
+    {
+     "at": 0.52,
+     "text": "Mặt cậu già thành hai mươi sáu, lưng bắt đầu còng xuống."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1045,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 26,
+    "from": 21,
+    "delta": 5,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s07",
+   "env": "living_room",
+   "narration": "Nam thú thật với mẹ là mình quên, mẹ giận, nhưng mặt cậu trẻ lại hai tuổi. Cậu nhận ra nói thật đau một lúc, còn nói dối đau lâu hơn.",
+   "subtitle": "Nam thú thật với mẹ là mình quên, mẹ giận, nhưng mặt cậu trẻ lại hai tuổi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "sad",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "me",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "24 TUỔI",
+    "after": "THÚ THẬT",
+    "effect": "shrink",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants",
+    "dust"
+   ],
+   "detailSeed": 10406,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam thú thật với mẹ là mình quên, mẹ giận, nhưng mặt cậu trẻ lại hai tuổi."
+    },
+    {
+     "at": 0.52,
+     "text": "Cậu nhận ra nói thật đau một lúc, còn nói dối đau lâu hơn."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 24,
+    "from": 26,
+    "delta": -2,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s08",
+   "env": "school_hall",
+   "narration": "Ở trường, bạn bè rủ Nam nói dối cô để cả lớp được nghỉ, cậu gật đầu theo đám đông. Bảy câu dối trong một buổi, mặt cậu thành ba mươi mốt.",
+   "subtitle": "Ở trường, bạn bè rủ Nam nói dối cô để cả lớp được nghỉ, cậu gật đầu theo đám đông.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "hesitant",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "grin",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "teacher"
+    },
+    {
+     "who": "linh",
+     "x": 0.4,
+     "z": -2.4,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "31 TUỔI",
+    "after": "THEO ĐÁM ĐÔNG",
+    "effect": "grow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 10407,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ở trường, bạn bè rủ Nam nói dối cô để cả lớp được nghỉ, cậu gật đầu theo đám đông."
+    },
+    {
+     "at": 0.52,
+     "text": "Bảy câu dối trong một buổi, mặt cậu thành ba mươi mốt."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1047,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 31,
+    "from": 24,
+    "delta": 7,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s09",
+   "env": "market",
+   "narration": "Nam nói dối người bán hàng là mình không làm rơi thùng, dù ai cũng thấy. Mặt cậu già thành ba mươi tám, tóc bạc nửa đầu.",
+   "subtitle": "Nam nói dối người bán hàng là mình không làm rơi thùng, dù ai cũng thấy.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "embarrassed",
+     "action": "back_away",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "back_away",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "npc",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad",
+     "job": "student"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.7,
+     "z": -2.2,
+     "ry": -0.4,
+     "expr": "worried",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "box",
+    "label": "",
+    "before": "38 TUỔI",
+    "after": "KHÔNG PHẢI CON",
+    "effect": "grow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10408,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam nói dối người bán hàng là mình không làm rơi thùng, dù ai cũng thấy."
+    },
+    {
+     "at": 0.52,
+     "text": "Mặt cậu già thành ba mươi tám, tóc bạc nửa đầu."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1048,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 38,
+    "from": 31,
+    "delta": 7,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s10",
+   "env": "street_night",
+   "narration": "Đêm đó Nam nói dối Linh là mình ổn, thật ra cậu sợ đến không ngủ được. Mặt cậu thành bốn mươi lăm, Linh nhìn cậu rất lâu rồi bỏ đi.",
+   "subtitle": "Đêm đó Nam nói dối Linh là mình ổn, thật ra cậu sợ đến không ngủ được.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "sad",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "sad",
+     "action": "turn",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "turn",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "45 TUỔI",
+    "after": "CON ỔN",
+    "effect": "grow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "lampGlow"
+   ],
+   "detailSeed": 10409,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Đêm đó Nam nói dối Linh là mình ổn, thật ra cậu sợ đến không ngủ được."
+    },
+    {
+     "at": 0.52,
+     "text": "Mặt cậu thành bốn mươi lăm, Linh nhìn cậu rất lâu rồi bỏ đi."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 45,
+    "from": 38,
+    "delta": 7,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "Mẹ vẫn mười bảy tuổi trên mặt dù đã ngoài bốn mươi, vì mẹ chưa từng nói dối để được yên thân. Mẹ bảo trẻ hay già không nằm ở mặt, nằm ở gánh nặng mình mang.",
+   "subtitle": "Mẹ vẫn mười bảy tuổi trên mặt dù đã ngoài bốn mươi, vì mẹ chưa từng nói dối để được yên thân.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "tender",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "photo",
+    "label": "",
+    "before": "MẸ: 17",
+    "after": "KHÔNG GÁNH NẶNG",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants",
+    "dust"
+   ],
+   "detailSeed": 10410,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Mẹ vẫn mười bảy tuổi trên mặt dù đã ngoài bốn mươi, vì mẹ chưa từng nói dối để được yên thân."
+    },
+    {
+     "at": 0.52,
+     "text": "Mẹ bảo trẻ hay già không nằm ở mặt, nằm ở gánh nặng mình mang."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 17,
+    "from": 17,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s12",
+   "env": "classroom",
+   "narration": "Hôm sau Nam nói dối cô là Linh làm vỡ kính, để mình khỏi bị phạt. Mặt cậu vọt lên năm mươi hai, còn Linh bị gọi lên bảng.",
+   "subtitle": "Hôm sau Nam nói dối cô là Linh làm vỡ kính, để mình khỏi bị phạt.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "linh",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "cry",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "npc",
+     "x": 0.2,
+     "z": -1.7,
+     "ry": -0.6,
+     "expr": "shock",
+     "action": "idle",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.45
+      },
+      {
+       "action": "nod",
+       "at": 0.55,
+       "span": 0.4
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "guard"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "52 TUỔI",
+    "after": "LINH BỊ PHẠT",
+    "effect": "shake",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 10411,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Hôm sau Nam nói dối cô là Linh làm vỡ kính, để mình khỏi bị phạt."
+    },
+    {
+     "at": 0.52,
+     "text": "Mặt cậu vọt lên năm mươi hai, còn Linh bị gọi lên bảng."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 5,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1051,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 52,
+    "from": 45,
+    "delta": 7,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s13",
+   "env": "school_hall",
+   "narration": "Linh không nói gì, chỉ nhìn Nam già đi từng ngày vì những câu dối nhỏ. Mặt cậu thành năm mươi tám, bạn bè bắt đầu gọi cậu là ông.",
+   "subtitle": "Linh không nói gì, chỉ nhìn Nam già đi từng ngày vì những câu dối nhỏ.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "sad",
+     "action": "headshake",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "headshake",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "sad",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.7,
+       "endRy": -0.55
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "npc",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "smile",
+     "job": "teacher"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "58 TUỔI",
+    "after": "GỌI LÀ ÔNG",
+    "effect": "grow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "frames",
+    "plants"
+   ],
+   "detailSeed": 10412,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Linh không nói gì, chỉ nhìn Nam già đi từng ngày vì những câu dối nhỏ."
+    },
+    {
+     "at": 0.52,
+     "text": "Mặt cậu thành năm mươi tám, bạn bè bắt đầu gọi cậu là ông."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1052,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 58,
+    "from": 52,
+    "delta": 6,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s14",
+   "env": "street_day",
+   "narration": "Nam muốn thú thật nhưng sợ mất mặt, lại nói thêm một câu dối nữa để che câu trước. Sáu mươi ba tuổi, cậu đi chậm như người già thật.",
+   "subtitle": "Nam muốn thú thật nhưng sợ mất mặt, lại nói thêm một câu dối nữa để che câu trước.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "sleepy",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.55,
+       "toZ": -1.65,
+       "endRy": -0.55
+      },
+      {
+       "action": "talk",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": true
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "linh",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "worried",
+     "action": "walk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "walk",
+       "at": 0.02,
+       "span": 0.45,
+       "toX": -1.45,
+       "toZ": -1.25,
+       "endRy": 0.6
+      },
+      {
+       "action": "nod",
+       "at": 0.52,
+       "span": 0.42,
+       "talk": false
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "footstep",
+    "label": "",
+    "before": "63 TUỔI",
+    "after": "CHE CÂU TRƯỚC",
+    "effect": "move",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10413,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam muốn thú thật nhưng sợ mất mặt, lại nói thêm một câu dối nữa để che câu trước."
+    },
+    {
+     "at": 0.52,
+     "text": "Sáu mươi ba tuổi, cậu đi chậm như người già thật."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1053,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 63,
+    "from": 58,
+    "delta": 5,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s15",
+   "env": "market",
+   "narration": "Ông Tư tám mươi tuổi trên mặt, nhưng ông nói ông già vì sống lâu, không phải vì nói dối. Ông bảo mặt già mà lòng nhẹ thì vẫn ngủ ngon.",
+   "subtitle": "Ông Tư tám mươi tuổi trên mặt, nhưng ông nói ông già vì sống lâu, không phải vì nói dối.",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -2.0,
+     "z": -2.1,
+     "ry": 0.45,
+     "expr": "bittersweet",
+     "action": "talk",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "talk",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "nam",
+     "x": -0.6,
+     "z": -1.45,
+     "ry": -0.65,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "ongTu",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "ÔNG TƯ: 80",
+    "after": "LÒNG NHẸ",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10414,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Ông Tư tám mươi tuổi trên mặt, nhưng ông nói ông già vì sống lâu, không phải vì nói dối."
+    },
+    {
+     "at": 0.52,
+     "text": "Ông bảo mặt già mà lòng nhẹ thì vẫn ngủ ngon."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1054,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 80,
+    "from": 80,
+    "delta": 0,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s16",
+   "env": "classroom",
+   "narration": "Nam đứng lên giữa lớp, nói thật là mình làm vỡ kính, Linh không liên quan. Mặt cậu trẻ lại mười bốn tuổi trong một câu nói.",
+   "subtitle": "Nam đứng lên giữa lớp, nói thật là mình làm vỡ kính, Linh không liên quan.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.45,
+     "ry": 0.35,
+     "expr": "determined",
+     "action": "raise_hand",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "raise_hand",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    },
+    {
+     "who": "linh",
+     "x": -2.7,
+     "z": -2.0,
+     "ry": 0.7,
+     "expr": "shock",
+     "action": "recoil",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "recoil",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "worried"
+    },
+    {
+     "who": "npc",
+     "x": -0.2,
+     "z": -2.45,
+     "ry": -0.45,
+     "expr": "blank",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "worried",
+     "job": "vendor"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "mirror",
+    "label": "",
+    "before": "66 TUỔI",
+    "after": "CON LÀM VỠ",
+    "effect": "shrink",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 10415,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam đứng lên giữa lớp, nói thật là mình làm vỡ kính, Linh không liên quan."
+    },
+    {
+     "at": 0.52,
+     "text": "Mặt cậu trẻ lại mười bốn tuổi trong một câu nói."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 5,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1055,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "turn",
+    "at": 0.3
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 66,
+    "from": 80,
+    "delta": -14,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Về nhà Nam thú thật với mẹ mọi câu dối trong tuần, mẹ giận rồi lại ôm cậu. Mặt cậu còn năm mươi chín, nhẹ đi thấy rõ.",
+   "subtitle": "Về nhà Nam thú thật với mẹ mọi câu dối trong tuần, mẹ giận rồi lại ôm cậu.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.6,
+     "z": -1.8,
+     "ry": 0.65,
+     "expr": "cry",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "me",
+     "exprAt": 0.62,
+     "expr2": "sad"
+    },
+    {
+     "who": "me",
+     "x": -1.1,
+     "z": -1.4,
+     "ry": -0.5,
+     "expr": "tender",
+     "action": "hug",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "hug",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "59 TUỔI",
+    "after": "THÚ THẬT HẾT",
+    "effect": "shrink",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "rug",
+    "frames",
+    "lampGlow",
+    "books",
+    "plants",
+    "dust"
+   ],
+   "detailSeed": 10416,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Về nhà Nam thú thật với mẹ mọi câu dối trong tuần, mẹ giận rồi lại ôm cậu."
+    },
+    {
+     "at": 0.52,
+     "text": "Mặt cậu còn năm mươi chín, nhẹ đi thấy rõ."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 0
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 59,
+    "from": 66,
+    "delta": -7,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s18",
+   "env": "street_sunset",
+   "narration": "Nam xin lỗi Linh, nói thật là mình sợ, mình ích kỷ, mình không ổn chút nào. Mặt cậu trẻ lại còn bốn mươi bảy, đúng tuổi lúc đầu câu chuyện.",
+   "subtitle": "Nam xin lỗi Linh, nói thật là mình sợ, mình ích kỷ, mình không ổn chút nào.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.1,
+     "z": -2.3,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "bow",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "bow",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": -2.5,
+     "z": -1.6,
+     "ry": 0.6,
+     "expr": "bittersweet",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "smile"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "47 TUỔI",
+    "after": "MÌNH KHÔNG ỔN",
+    "effect": "shrink",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "streetExtras",
+    "plants",
+    "foreground"
+   ],
+   "detailSeed": 10417,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam xin lỗi Linh, nói thật là mình sợ, mình ích kỷ, mình không ổn chút nào."
+    },
+    {
+     "at": 0.52,
+     "text": "Mặt cậu trẻ lại còn bốn mươi bảy, đúng tuổi lúc đầu câu chuyện."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 4,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1057,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 47,
+    "from": 59,
+    "delta": -12,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s19",
+   "env": "market",
+   "narration": "Suốt tuần sau Nam nói thật từng câu khó nghe, mặt trẻ dần về ba mươi, rồi mười bảy. Tóc đen lại, lưng thẳng lại, cậu cười như chưa từng già.",
+   "subtitle": "Suốt tuần sau Nam nói thật từng câu khó nghe, mặt trẻ dần về ba mươi, rồi mười bảy.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.3,
+     "z": -1.55,
+     "ry": 0.55,
+     "expr": "smile",
+     "action": "cheer",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "cheer",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": -0.85,
+     "z": -1.95,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "clap",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "clap",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "me",
+     "x": 0.45,
+     "z": -2.35,
+     "ry": -0.35,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "wave",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "event",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "hair",
+    "label": "",
+    "before": "17 TUỔI",
+    "after": "TÓC ĐEN LẠI",
+    "effect": "shrink",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "marketExtras",
+    "priceTags",
+    "foreground"
+   ],
+   "detailSeed": 10418,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Suốt tuần sau Nam nói thật từng câu khó nghe, mặt trẻ dần về ba mươi, rồi mười bảy."
+    },
+    {
+     "at": 0.52,
+     "text": "Tóc đen lại, lưng thẳng lại, cậu cười như chưa từng già."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 6,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1058,
+    "crowdEdge": true
+   },
+   "crowdReact": {
+    "kind": "clap",
+    "at": 0.3
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 30,
+    "from": 47,
+    "delta": -17,
+    "at": 0.52
+   }
+  },
+  {
+   "id": "s20",
+   "env": "classroom",
+   "narration": "Nam hỏi bạn: nếu mỗi câu nói dối làm bạn già thêm một tuổi, hôm nay mặt bạn bao nhiêu tuổi? Comment nhé.",
+   "subtitle": "Nam hỏi bạn: nếu mỗi câu nói dối làm bạn già thêm một tuổi, hôm nay mặt bạn bao nhiêu tuổi? Comment nhé.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -0.85,
+     "z": -1.9,
+     "ry": -0.55,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "point",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "linh",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    },
+    {
+     "who": "linh",
+     "x": -2.35,
+     "z": -1.5,
+     "ry": 0.6,
+     "expr": "smile",
+     "action": "nod",
+     "at": 0.2,
+     "span": 0.55,
+     "actions": [
+      {
+       "action": "idle",
+       "at": 0.02,
+       "span": 0.3
+      },
+      {
+       "action": "nod",
+       "at": 0.34,
+       "span": 0.55
+      }
+     ],
+     "lookAtWho": "nam",
+     "exprAt": 0.62,
+     "expr2": "bittersweet"
+    }
+   ],
+   "autoShots": false,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "event": {
+    "kind": "sign",
+    "label": "",
+    "before": "BẠN BAO TUỔI?",
+    "after": "COMMENT!",
+    "effect": "glow",
+    "x": 0.85,
+    "z": -2.3,
+    "scale": 0.55,
+    "y": 0.75,
+    "signX": -2.7,
+    "signDy": -0.35,
+    "signAt": 0.52,
+    "signScale": 1.05
+   },
+   "handheld": false,
+   "detail": [
+    "classroomExtras",
+    "books",
+    "plants"
+   ],
+   "detailSeed": 10419,
+   "subtitles": [
+    {
+     "at": 0.0,
+     "text": "Nam hỏi bạn: nếu mỗi câu nói dối làm bạn già thêm một tuổi, hôm nay mặt bạn bao nhiêu tuổi? Comment nhé."
+    }
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "target": 0,
+     "at_frac": 0,
+     "dur_frac": 0.55
+    },
+    {
+     "preset": "close_prop",
+     "target": 0,
+     "at_frac": 0.55,
+     "dur_frac": 0.45
+    }
+   ],
+   "eventFocus": [
+    0.85,
+    2.2,
+    -2.3
+   ],
+   "props": {
+    "crowd": 5,
+    "crowdZ": [
+     -4.5,
+     -3.9
+    ],
+    "crowdY": 0.18,
+    "crowdX": [
+     -5.5,
+     5.5
+    ],
+    "crowdSeed": 1059,
+    "crowdEdge": true
+   },
+   "score": {
+    "label": "🎂 TUỔI TRÊN MẶT",
+    "max": 80,
+    "total": 17,
+    "from": 30,
+    "delta": -13,
+    "at": 0.52
+   }
+  }
+ ]
+}

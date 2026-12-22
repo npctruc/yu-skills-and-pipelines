@@ -1,0 +1,651 @@
+{
+ "id": "159",
+ "slug": "159_cai-bong-biet-nhay-mua",
+ "title": "Cái bóng biết nhảy múa",
+ "hook": "NAM ĐỨNG YÊN, CÁI BÓNG DƯỚI CHÂN BẮT ĐẦU X",
+ "rule": "LUẬT: Mọi cái bóng ở Roloc đều tự nhảy múa khi chủ nhân của nó đứng yên.",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Nam đứng yên, cái bóng dưới chân bắt đầu xoay vòng. Nam nói: Bóng của mình đang nhảy kìa! Cả nhà nhìn nhau đầy ngạc.",
+   "subtitle": "Nam Đứng Yên, Cái Bóng Dưới Chân Bắt Đầu X",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Mọi cái bóng ở Roloc đều tự nhảy múa khi chủ nhân của nó đứng yên."
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Linh đứng im, bóng của cô bé uốn lượn như đang múa. Linh nói: Bóng của mình múa đẹp hơn! Ai cũng tò mò muốn.",
+   "subtitle": "Linh Đứng Im, Bóng Của Cô Bé Uốn Lượn Như",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Nam cố đứng thật yên để bóng nhảy lâu hơn. Nam nói: Đừng động đậy, xem bóng biểu diễn nào! Nam và Linh liếc nhau.",
+   "subtitle": "Nam Cố Đứng Thật Yên Để Bóng Nhảy Lâu Hơn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Mẹ đứng khuấy canh, bóng trên tường đung đưa. Mẹ nói: Sao bóng của Mẹ cũng nhảy vậy? Cả góc phố xôn xao, người đi.",
+   "subtitle": "Mẹ Đứng Khuấy Canh, Bóng Trên Tường Đung Đ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Linh vỗ tay theo điệu nhảy của bóng Mẹ. Linh nói: Nhà bếp thành sân khấu rồi! Ở Mười Ba, không có gì miễn phí.",
+   "subtitle": "Linh Vỗ Tay Theo Điệu Nhảy Của Bóng Mẹ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Ông Tư đứng yên, bóng của ông nhún nhảy chậm rãi. Ông Tư nói: Luật mới của Roloc lại đến rồi. Tiếng cười vang lên.",
+   "subtitle": "Ông Tư Đứng Yên, Bóng Của Ông Nhún Nhảy Ch",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "house_front",
+   "narration": "Bóng Ông Tư làm động tác cúi chào. Nam nói: Bóng của Ông lịch sự ghê! Cả nhà ngắm nhìn thật kỹ, sợ bỏ lỡ.",
+   "subtitle": "Bóng Ông Tư Làm Động Tác Cúi Chào",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "street_day",
+   "narration": "Linh dừng lại giữa phố, bóng nhảy quanh chân. Linh nói: Cả con phố đầy bóng nhảy múa! Ông Tư mỉm cười, hai đứa trẻ.",
+   "subtitle": "Linh Dừng Lại Giữa Phố, Bóng Nhảy Quanh Ch",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "street_day",
+   "narration": "Mẹ kéo Linh vào lề đường an toàn. Mẹ nói: Xem bóng nhảy cũng phải đứng chỗ an toàn nhé con. Mẹ khẽ nhắc cẩn.",
+   "subtitle": "Mẹ Kéo Linh Vào Lề Đường An Toàn",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "market",
+   "narration": "Bóng của những giỏ hàng cũng rung rinh khi mọi người đứng yên. Nam nói: Giỏ hàng cũng có bóng nhảy luôn! Khoảnh khắc ấy.",
+   "subtitle": "Bóng Của Những Giỏ Hàng Cũng Rung Rinh Khi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "market",
+   "narration": "Ông Tư đứng yên ngắm bóng mình múa bên sạp rau. Ông Tư nói: Già rồi mà bóng vẫn còn dẻo dai. Cả nhà nhìn.",
+   "subtitle": "Ông Tư Đứng Yên Ngắm Bóng Mình Múa Bên Sạp",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "supermarket",
+   "narration": "Linh đứng trước tiệm, bóng phản chiếu trên kính nhảy múa. Linh nói: Bóng trong kính cũng nhảy theo! Ai cũng tò mò muốn xem.",
+   "subtitle": "Linh Đứng Trước Tiệm, Bóng Phản Chiếu Trên",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "supermarket",
+   "narration": "Mẹ đứng yên cạnh Linh, hai cái bóng múa cùng nhau. Mẹ nói: Hai mẹ con mình có đôi bóng thật đẹp. Nam và Linh.",
+   "subtitle": "Mẹ Đứng Yên Cạnh Linh, Hai Cái Bóng Múa Cù",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "bus_stop",
+   "narration": "Nam ngồi yên trên ghế, bóng dưới chân vẫn nhảy. Nam nói: Ngồi yên bóng cũng nhảy được! Cả góc phố xôn xao, người đi.",
+   "subtitle": "Nam Ngồi Yên Trên Ghế, Bóng Dưới Chân Vẫn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "bus_stop",
+   "narration": "Ông Tư gõ nhịp bằng gậy cho bóng nhảy theo. Ông Tư nói: Để Ông đệm nhạc cho bóng nào. Ở Mười Ba, không có.",
+   "subtitle": "Ông Tư Gõ Nhịp Bằng Gậy Cho Bóng Nhảy Theo",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "forest",
+   "narration": "Cả nhà đứng yên trên bãi cỏ, bốn cái bóng cùng múa. Linh nói: Đội múa bóng của nhà mình đẹp quá! Tiếng cười vang.",
+   "subtitle": "Cả Nhà Đứng Yên Trên Bãi Cỏ, Bốn Cái Bóng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s17",
+   "env": "forest",
+   "narration": "Mẹ nắm tay Nam và Linh, bóng cả nhà hòa vào nhau. Mẹ nói: Khoảnh khắc này thật đặc biệt. Cả nhà ngắm nhìn thật.",
+   "subtitle": "Mẹ Nắm Tay Nam Và Linh, Bóng Cả Nhà Hòa Và",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s18",
+   "env": "forest",
+   "narration": "Ông Tư nhìn những cái bóng dần chậm lại khi trời chiều xuống. Ông Tư nói: Đôi khi đứng yên cũng là cách tận hưởng niềm vui.",
+   "subtitle": "Ông Tư Nhìn Những Cái Bóng Dần Chậm Lại Kh",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Nam nhìn bóng mình trên tường đã trở lại bình thường. Nam nói: Bóng hết nhảy rồi, tiếc quá. Mẹ khẽ nhắc cẩn thận, nhưng.",
+   "subtitle": "Nam Nhìn Bóng Mình Trên Tường Đã Trở Lại B",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Linh nhìn vào máy quay, chỉ xuống cái bóng dưới chân. Linh nói: Nếu cái bóng biết nhảy múa, bạn muốn nó nhảy điệu gì? Comment nhé!",
+   "subtitle": "Linh Nhìn Vào Máy Quay, Chỉ Xuống Cái Bóng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

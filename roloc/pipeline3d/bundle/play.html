@@ -1,0 +1,161 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Roblox Shorts renderer</title>
+<style>html,body{margin:0;background:#0b0e22;color:#fff;font-family:system-ui}canvas{width:720px;height:1280px;display:block}
+#status{display:none;position:fixed;top:8px;left:8px;background:rgba(0,0,0,.7);padding:8px 12px;border-radius:10px;z-index:9}</style>
+<script>
+fetch('/log?m='+encodeURIComponent('BOOT '+location.href)).catch(()=>{});
+window.addEventListener('error',e=>{fetch('/log?m='+encodeURIComponent('EARLY_ERROR '+(e.message||e.type))).catch(()=>{})});
+window.addEventListener('unhandledrejection',e=>{fetch('/log?m='+encodeURIComponent('REJECT '+((e.reason&&e.reason.message)||e.reason))).catch(()=>{})});
+</script>
+<script type="importmap">{"imports":{"three":"./three/three.module.js","three/addons/":"./three/addons/"}}</script>
+</head><body>
+<div id="status">loading...</div>
+<canvas id="cv" width="720" height="1280"></canvas>
+<script type="module">
+import { EpisodePlayer } from './player.js';
+import { Muxer, ArrayBufferTarget } from './mp4-muxer.mjs';
+const st = document.getElementById('status');
+const log = m => { try { fetch('/log?m=' + encodeURIComponent(m)); } catch (e) {} };
+window.__log = log;
+const player = new EpisodePlayer(document.getElementById('cv'));
+window.player = player;
+
+async function fetchJson(url) { const r = await fetch(url); if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); }
+
+// Render one episode realtime and download webm. Durations from manifest.
+window.renderEpisode = async (epUrl, durations, filename) => {
+  log('FAST_LOAD '+epUrl);
+  const ep = await fetchJson(epUrl);
+  log('FAST_EP_OK scenes='+(ep.scenes||[]).length);
+  player.load(ep, durations);
+  log('FAST_PLAYER_OK total='+player.total);
+  const canvas = document.getElementById('cv');
+  const stream = canvas.captureStream(30);
+  const mime = MediaRecorder.isTypeSupported('video/webm;codecs=vp9') ? 'video/webm;codecs=vp9' : 'video/webm;codecs=vp8';
+  const rec = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 10_000_000 });
+  const chunks = []; rec.ondataavailable = e => chunks.push(e.data);
+  const done = new Promise(r => rec.onstop = r);
+  const total = player.total;
+  st.textContent = 'RENDERING ' + filename + ' ' + total.toFixed(1) + 's'; log('RENDERING ' + filename);
+  rec.start(1000);
+  const t0 = performance.now();
+  await new Promise(res => {
+    const iv = setInterval(() => {
+      const T = (performance.now() - t0) / 1000;
+      if (T >= total) { clearInterval(iv); player.setTime(total - 0.001); res(); return; }
+      player.setTime(T);
+    }, 33);
+  });
+  await new Promise(r => setTimeout(r, 350));
+  rec.stop(); await done;
+  const blob = new Blob(chunks, { type: 'video/webm' });
+  try {
+    const r = await fetch('/upload?name=' + encodeURIComponent(filename), { method: 'POST', body: blob });
+    if (!r.ok) throw new Error('upload ' + r.status);
+    st.textContent = 'DONE ' + filename + ' bytes=' + blob.size + ' uploaded';
+  } catch (e) {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = filename; a.click();
+    st.textContent = 'DONE ' + filename + ' bytes=' + blob.size + ' download-fallback ' + e.message;
+  }
+  return blob.size;
+};
+
+// Queue: manifest = [{ep:'episodes/001.json', durations:[...], out:'001.webm'}, ...]
+window.renderQueue = async (manifestUrl) => {
+  const manifest = await fetchJson(manifestUrl);
+  const results = [];
+  for (const item of manifest) {
+    const bytes = await window.renderEpisode(item.ep, item.durations, item.out);
+    results.push(item.out + ':' + bytes);
+    await new Promise(r => setTimeout(r, 1200));
+  }
+  st.textContent = 'QUEUE_DONE ' + results.join(' ');
+  document.title = 'QUEUE_DONE';
+  return results;
+};
+
+
+// FAST offline render: draw frames as fast as GPU allows, encode H.264 via WebCodecs
+// (hardware NVENC on RTX), synthetic 30fps timestamps, POST mp4 to server.
+window.renderEpisodeFast = async (epUrl, durations, filename) => {
+  log('FAST_LOAD '+epUrl);
+  const ep = await fetchJson(epUrl);
+  log('FAST_EP_OK scenes='+(ep.scenes||[]).length);
+  player.load(ep, durations);
+  log('FAST_PLAYER_OK total='+player.total);
+  const canvas = document.getElementById('cv');
+  const W = canvas.width, H = canvas.height, FPS = 30;
+  const total = player.total;
+  const frames = Math.round(total * FPS);
+  const muxer = new Muxer({
+    target: new ArrayBufferTarget(),
+    video: { codec: 'avc', width: W, height: H },
+    fastStart: 'in-memory',
+  });
+  let encErr = null;
+  const encoder = new VideoEncoder({
+    output: (chunk, meta) => muxer.addVideoChunk(chunk, meta),
+    error: e => { encErr = e; },
+  });
+  encoder.configure({
+    codec: 'avc1.640028', width: W, height: H,
+    bitrate: 10_000_000, framerate: FPS,
+    hardwareAcceleration: 'prefer-hardware',
+    latencyMode: 'quality',
+  });
+  st.textContent = 'FAST ' + filename + ' ' + frames + ' frames';
+  log('FAST_START ' + filename + ' frames=' + frames + ' ' + W + 'x' + H);
+  const t0 = performance.now();
+  for (let f = 0; f < frames; f++) {
+    if (encErr) throw encErr;
+    player.setTime(Math.min(total - 0.001, f / FPS));
+    const frame = new VideoFrame(canvas, { timestamp: Math.round(f * 1e6 / FPS), duration: Math.round(1e6 / FPS) });
+    encoder.encode(frame, { keyFrame: f % 60 === 0 });
+    frame.close();
+    if (encoder.encodeQueueSize > 8) {
+      await new Promise(r => { const iv = setInterval(() => { if (encoder.encodeQueueSize <= 4) { clearInterval(iv); r(); } }, 5); });
+    }
+    if (f % 300 === 0) { log('FAST_PROGRESS ' + filename + ' ' + f + '/' + frames); await new Promise(r => setTimeout(r, 0)); }
+  }
+  await encoder.flush();
+  encoder.close();
+  muxer.finalize();
+  const blob = new Blob([muxer.target.buffer], { type: 'video/mp4' });
+  const secs = ((performance.now() - t0) / 1000).toFixed(1);
+  const r = await fetch('/upload?name=' + encodeURIComponent(filename), { method: 'POST', body: blob });
+  if (!r.ok) throw new Error('upload ' + r.status);
+  st.textContent = 'FAST_DONE ' + filename + ' bytes=' + blob.size + ' in ' + secs + 's';
+  log('FAST_DONE ' + filename + ' bytes=' + blob.size + ' secs=' + secs);
+  return blob.size;
+};
+
+window.renderQueueFast = async (manifestUrl) => {
+  const manifest = await fetchJson(manifestUrl);
+  const results = [];
+  for (const item of manifest) {
+    const out = item.out.replace(/\.webm$/, '.mp4');
+    const bytes = await window.renderEpisodeFast(item.ep, item.durations, out);
+    results.push(out + ':' + bytes);
+  }
+  st.textContent = 'QUEUE_DONE ' + results.join(' ');
+  document.title = 'QUEUE_DONE';
+  log('QUEUE_DONE ' + results.join(' '));
+  return results;
+};
+
+window.loadStill = async (epUrl, durations, T) => {
+  const ep = await fetchJson(epUrl);
+  player.load(ep, durations);
+  player.setTime(T);
+  st.textContent = 'STILL_READY';
+  return true;
+};
+
+window.addEventListener('error', e => { st.textContent = 'PAGE_ERROR ' + e.message; document.title = 'PAGE_ERROR'; log('PAGE_ERROR ' + e.message); });
+st.textContent = 'READY';
+if (new URLSearchParams(location.search).get('queue') === '1') {
+  window.renderQueue('manifest.json').catch(e => { st.textContent = 'QUEUE_ERROR ' + e.message; document.title = 'QUEUE_ERROR'; });
+}
+window.ready = true;
+log('READY ' + location.search);
+</script></body></html>

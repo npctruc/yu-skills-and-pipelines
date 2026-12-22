@@ -1,0 +1,419 @@
+{
+ "id": "010",
+ "slug": "010_guong-soi-ngay-mai",
+ "title": "Gương soi ngày mai",
+ "hook": "CHIẾC GƯƠNG NÀY CHO BẠN THẤY MÌNH CỦA NGÀY MAI!",
+ "rule": "LUẬT: GƯƠNG SOI THẤY BẠN CỦA NGÀY MAI",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "bathroom",
+   "narration": "Ở thế giới này nè, gương phòng tắm cho bạn thấy mình của ngày mai nha!",
+   "subtitle": "Ở thế giới này, gương soi thấy ngày mai!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.5,
+     6.6
+    ],
+    "to": [
+     0,
+     2.3,
+     5.2
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.2
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55,
+   "ruleCard": "LUẬT: GƯƠNG SOI THẤY BẠN CỦA NGÀY MAI"
+  },
+  {
+   "id": "s02",
+   "env": "bathroom",
+   "narration": "Nam soi gương, thấy mình ngày mai mặc áo sọc, tóc dựng, đang cười toe.",
+   "subtitle": "Nam thấy mình ngày mai đang cười.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "banSao",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.5,
+     6.6
+    ],
+    "to": [
+     0,
+     2.3,
+     5.2
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.2
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Mẹ soi thử, thấy mai mình được tặng hoa, thế là cả ngày Mẹ vui như Tết.",
+   "subtitle": "Mẹ thấy mai được tặng hoa.",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.4,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0.1,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s04",
+   "env": "bathroom",
+   "narration": "Nam lợi dụng liền, soi gương để biết mai mặc gì, có bị kiểm tra miệng không.",
+   "subtitle": "Nam dùng gương để đoán ngày mai.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "phone",
+     "phone": true
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.5,
+     6.6
+    ],
+    "to": [
+     0,
+     2.3,
+     5.2
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s05",
+   "env": "bathroom",
+   "narration": "Rồi một sáng, Nam trong gương mặt tái mét, tóc rối, mắt đỏ hoe.",
+   "subtitle": "Nam ngày mai trông rất tệ!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "dist": 1.4,
+     "at": 0.15,
+     "span": 0.6
+    },
+    {
+     "who": "banSao",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.5,
+     6.6
+    ],
+    "to": [
+     0,
+     2.3,
+     5.2
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s06",
+   "env": "hallway",
+   "narration": "Nam hoảng, cả ngày không dám ra đường, sợ ngày mai có chuyện xấu.",
+   "subtitle": "Nam sợ hãi cả ngày.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "tremble",
+     "at": 0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.5,
+     7.0
+    ],
+    "to": [
+     0,
+     2.25,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -4.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s07",
+   "env": "bedroom",
+   "narration": "Đêm đó Nam thức trắng lo lắng, sáng dậy mắt đỏ, tóc rối y hệt trong gương.",
+   "subtitle": "Nam thành đúng hình trong gương.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "tremble",
+     "at": 0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0.3,
+     2.5,
+     6.8
+    ],
+    "to": [
+     0,
+     2.3,
+     5.4
+    ],
+    "look": [
+     0,
+     1.7,
+     -2.8
+    ]
+   },
+   "sfx": [
+    {
+     "name": "creak",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s08",
+   "env": "bathroom",
+   "narration": "Linh cười, gương không báo trước đâu, chính cậu lo quá nên mới thành ra vậy đó!",
+   "subtitle": "Lo lắng tự tạo ra ngày mai xấu.",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.5,
+     6.6
+    ],
+    "to": [
+     0,
+     2.3,
+     5.2
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.2
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s09",
+   "env": "bathroom",
+   "narration": "Hôm sau Nam soi gương, thấy mình ngày mai đang vẫy tay cười. Còn bạn, bạn dám soi chiếc gương này không?",
+   "subtitle": "Bạn dám soi gương ngày mai không?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "banSao",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.5,
+     6.6
+    ],
+    "to": [
+     0,
+     2.3,
+     5.2
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  }
+ ]
+}

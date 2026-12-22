@@ -1,0 +1,597 @@
+{
+ "id": "174",
+ "slug": "174_ngay-moi-canh-cua-chi-mo-khi-duoc-go-ba-lan",
+ "title": "Ngày mọi cánh cửa chỉ mở khi được gõ ba lần",
+ "hook": "NAM ĐẨY CỔNG MÃI KHÔNG MỞ, CỔNG HIỆN BA DẤ",
+ "rule": "LUẬT: Hôm nay ở Roloc, mọi cánh cửa chỉ mở khi có người gõ đúng ba lần và nói lời chào",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Nam đẩy cổng mãi không mở, cổng hiện ba dấu chấm sáng. Nam nói: Cổng nhà mình khóa kiểu gì mà đẩy hoài không ra vậy?",
+   "subtitle": "Nam Đẩy Cổng Mãi Không Mở, Cổng Hiện Ba Dấ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Hôm nay ở Roloc, mọi cánh cửa chỉ mở khi có người gõ đúng ba lần và nói lời chào"
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Linh gõ cổng ba lần, cổng tự mở ra kèm tiếng chuông. Linh nói: Gõ ba lần là mở, cổng nhà mình lịch sự ghê chưa!",
+   "subtitle": "Linh Gõ Cổng Ba Lần, Cổng Tự Mở Ra Kèm Tiế",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Mẹ đọc thông báo luật mới cho cả nhà nghe. Mẹ nói: Luật hôm nay: cửa chỉ mở khi gõ ba lần và chào hỏi.",
+   "subtitle": "Mẹ Đọc Thông Báo Luật Mới Cho Cả Nhà Nghe",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Ông Tư gõ cửa phòng, nói xin chào, cửa mở nhẹ nhàng. Ông Tư nói: Chào cửa một tiếng, cửa mở liền, lễ phép có khác!",
+   "subtitle": "Ông Tư Gõ Cửa Phòng, Nói Xin Chào, Cửa Mở",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Nam quên gõ cửa tủ lạnh, tủ lạnh đóng chặt không mở. Nam nói: Tủ lạnh cũng bắt gõ cửa, con đói mà phải chào trước.",
+   "subtitle": "Nam Quên Gõ Cửa Tủ Lạnh, Tủ Lạnh Đóng Chặt",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Linh gõ tủ lạnh ba lần, cửa mở, bánh hiện ra. Linh nói: Chào tủ lạnh, cho em xin cái bánh nha, mở rồi nè!",
+   "subtitle": "Linh Gõ Tủ Lạnh Ba Lần, Cửa Mở, Bánh Hiện",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "house_front",
+   "narration": "Mẹ thấy khách đứng ngoài cổng vì chưa biết luật gõ cửa. Mẹ nói: Khách chờ lâu quá, mình ra hướng dẫn gõ ba lần thôi.",
+   "subtitle": "Mẹ Thấy Khách Đứng Ngoài Cổng Vì Chưa Biết",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "house_front",
+   "narration": "Ông Tư treo bảng hướng dẫn gõ cửa trước cổng nhà. Ông Tư nói: Gõ ba lần, chào một câu, cửa mở đón khách liền!",
+   "subtitle": "Ông Tư Treo Bảng Hướng Dẫn Gõ Cửa Trước Cổ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "street_day",
+   "narration": "Mọi nhà trên phố đều vang tiếng gõ cửa ba lần. Nam nói: Cả phố gõ cửa cùng lúc, nghe như dàn trống vậy đó!",
+   "subtitle": "Mọi Nhà Trên Phố Đều Vang Tiếng Gõ Cửa Ba",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "market",
+   "narration": "Linh gõ cửa sạp hàng ba lần, màn che tự cuốn lên. Linh nói: Chào cô bán hàng, cửa sạp mở rồi, cho em mua xoài!",
+   "subtitle": "Linh Gõ Cửa Sạp Hàng Ba Lần, Màn Che Tự Cu",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "market",
+   "narration": "Mẹ dạy mọi người chào hỏi trước khi vào sạp. Mẹ nói: Lịch sự một chút, mua bán cũng vui vẻ hơn nhiều. Tiếng cười vang lên, vì Roloc hôm nay chẳng giống ngày thường.",
+   "subtitle": "Mẹ Dạy Mọi Người Chào Hỏi Trước Khi Vào Sạ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "forest",
+   "narration": "Ông Tư gõ cổng công viên ba lần, cổng mở kèm nhạc. Ông Tư nói: Cổng công viên mở có nhạc, ông vào tập thể dục thôi!",
+   "subtitle": "Ông Tư Gõ Cổng Công Viên Ba Lần, Cổng Mở K",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Nam gõ hai lần, cửa không mở; gõ lần ba mới mở. Nam nói: Thiếu một lần gõ là cửa giận, đúng ba lần mới chịu.",
+   "subtitle": "Nam Gõ Hai Lần, Cửa Không Mở; Gõ Lần Ba Mớ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s14",
+   "env": "supermarket",
+   "narration": "Linh quên chào, cửa tiệm đóng lại, Linh vội chào to. Linh nói: Chào bác chủ tiệm, con quên chào, cửa mở lại giùm con!",
+   "subtitle": "Linh Quên Chào, Cửa Tiệm Đóng Lại, Linh Vộ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "supermarket",
+   "narration": "Mẹ mua đồ, cảm ơn chủ tiệm, cửa tự mở tiễn khách. Mẹ nói: Cảm ơn một câu, cửa cũng vui vẻ mở ra tiễn mình.",
+   "subtitle": "Mẹ Mua Đồ, Cảm Ơn Chủ Tiệm, Cửa Tự Mở Tiễn",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "bus_stop",
+   "narration": "Cửa xe buýt chỉ mở khi hành khách gõ ba lần. Ông Tư nói: Lên xe cũng phải gõ cửa, tài xế cười tươi đón khách!",
+   "subtitle": "Cửa Xe Buýt Chỉ Mở Khi Hành Khách Gõ Ba Lầ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "bus_stop",
+   "narration": "Nam hướng dẫn mọi người gõ cửa xe lần lượt, không chen lấn. Nam nói: Gõ ba lần rồi lên xe, ai cũng có chỗ, khỏi chen nhau!",
+   "subtitle": "Nam Hướng Dẫn Mọi Người Gõ Cửa Xe Lần Lượt",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Cả nhà gõ cửa phòng nhau, chào hỏi trước khi vào. Mẹ nói: Trong nhà cũng lịch sự, ai cũng thấy được tôn trọng.",
+   "subtitle": "Cả Nhà Gõ Cửa Phòng Nhau, Chào Hỏi Trước K",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Ông Tư gõ cửa tủ, chào cái áo cũ, tủ mở ra. Ông Tư nói: Chào áo cũ một tiếng, tủ mở liền, vui thiệt chớ!",
+   "subtitle": "Ông Tư Gõ Cửa Tủ, Chào Cái Áo Cũ, Tủ Mở Ra",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Linh gõ cổng ba lần, vẫy tay chào khán giả. Linh nói: Nếu cửa nhà bạn chỉ mở khi gõ ba lần, bạn có nhớ chào không? Comment nha!",
+   "subtitle": "Linh Gõ Cổng Ba Lần, Vẫy Tay Chào Khán Giả",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

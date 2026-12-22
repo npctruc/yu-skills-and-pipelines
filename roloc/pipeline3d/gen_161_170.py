@@ -1,0 +1,263 @@
+#!/usr/bin/env python3
+# Convert 161-170 -> episodes/*.json + Scripts_Archive/*.md
+import json, os, re, unicodedata
+ROOT=os.path.dirname(os.path.abspath(__file__))
+POS=[(-1.5,-1.7,0.3),(0.0,-2.0,0.0),(1.5,-1.9,-0.3),(0.0,-3.8,0.0)]
+WHO={'Nam':'nam','Linh':'linh','Mẹ':'me','Ông Tư':'ongTu'}
+def slugify(s):
+ s=unicodedata.normalize('NFD',s.lower().replace('đ','d'))
+ s=''.join(c for c in s if unicodedata.category(c)!='Mn')
+ return re.sub(r'[^a-z0-9]+','-',s).strip('-')
+# env rotation + char/expr rotation per scene index
+ENVS=["street_day","living_room","living_room","hallway","bedroom","street_sunset","market","classroom","supermarket","bus_stop","forest","clock_tower","living_room","hallway","street_night","market","clock_tower","clock_tower","living_room","house_front"]
+CHARS=["Nam:shock Linh:scared","Linh:scared Nam:shock","Ông Tư:neutral Nam:shock Linh:scared","Mẹ:scared Nam:shock","Nam:angry Linh:scared","Linh:grin Nam:smile","Ông Tư:smug Linh:grin","Mẹ:neutral Linh:neutral","Nam:scared Linh:shock","Linh:sad Nam:neutral","Ông Tư:neutral Linh:neutral","Mẹ:grin Linh:smile","Nam:grin Linh:smile","Linh:scared Nam:shock","Ông Tư:angry Linh:scared","Mẹ:shock Nam:scared","Nam:cry Linh:scared","Linh:angry Nam:scared","Ông Tư:smile Nam:smile Linh:smile Mẹ:smile","Nam:grin Linh:smile"]
+EPS=[
+("161","Bóng Ngược","LUẬT: Mọi chiếc bóng hành động ngược lại mong muốn của chủ nhân",[
+"Nam đứng bất động giữa phố nhưng chiếc bóng của cậu đã chạy khỏi tháp đồng hồ, cậu hoảng hốt kêu bóng mình tự bỏ đi rồi.",
+"Linh kéo Nam lùi lại và phát hiện bóng của cô cũng cử động độc lập, nó liên tục chỉ tay về phía khu rừng xa xa.",
+"Ông Tư đọc luật mới của Roloc: mọi chiếc bóng sẽ hành động ngược lại mong muốn của chủ nhân và biến mất nếu bị bắt gặp.",
+"Mẹ đóng kín cửa nhà để giữ bóng của bà ở trong, nhưng chiếc bóng vẫn tự mở cửa bước ra ngoài rồi biến mất trong hoàng hôn.",
+"Nam thử giơ tay chào mọi người, chiếc bóng lập tức quay lưng bỏ chạy, cậu nhận ra mọi hành động đối lập đều đang diễn ra thật.",
+"Linh cố giữ bình tĩnh nhưng bóng của cô liên tục vẫy gọi Nam, rồi bất ngờ chạy thẳng về phía tháp đồng hồ cao vút kia.",
+"Ông Tư giải thích những chiếc bóng đang tìm đường thoát khỏi chủ nhân, nếu biến mất hoàn toàn thì người thật sẽ gặp nguy hiểm lớn.",
+"Cả nhóm chạy qua phố và nhìn thấy những chiếc bóng không chủ nhân đang tụ tập thành đám đông kỳ lạ trước tháp đồng hồ của thị trấn.",
+"Mẹ phát hiện bóng của mình đang cầm chiếc chìa khóa nhà, dù bà chưa từng mang nó ra khỏi phòng khách trong ngày hôm nay.",
+"Nam quyết định đi ngược hướng chiếc bóng của mình, hy vọng có thể khiến nó quay lại thay vì tiếp tục chạy trốn khỏi cậu nữa.",
+"Linh phát hiện chiếc bóng của cô đang cố viết một ký hiệu kỳ lạ lên mặt đất bằng chính đôi tay vô hình của nó.",
+"Ông Tư nhận ra ký hiệu ấy giống bản đồ dưới tháp đồng hồ, nơi từng xuất hiện những hiện tượng bất thường nhất của Roloc này.",
+"Mẹ cùng Linh tìm thấy một chiếc bóng nhỏ đang co rúm bên cạnh bức tường, nhưng nó lập tức biến mất khi cả hai nhìn thẳng vào.",
+"Nam phát hiện chiếc bóng của mình đang đứng trước cánh cửa bí mật dưới tháp, nó liên tục ra hiệu cho cậu tiến lại gần hơn.",
+"Ông Tư cảnh báo nếu chạm vào chiếc bóng, Nam có thể bị mắc kẹt trong thế giới đối lập phía sau cánh cửa bí mật kia.",
+"Nam vẫn quyết định tiến tới, còn Linh và Mẹ phối hợp giữ những chiếc bóng khác khỏi tiếp tục chạy trốn khỏi chủ nhân của chúng.",
+"Cánh cửa bật mở, hàng trăm chiếc bóng đồng loạt lao ra kéo Nam về phía bên kia trong sự kinh hoàng của mọi người xung quanh.",
+"Linh nắm chặt tay Nam, Mẹ giữ lấy Linh, còn Ông Tư dùng chiếc chìa khóa bí mật đóng sập cánh cửa đang rung chuyển dữ dội.",
+"Những chiếc bóng lập tức trở về đúng vị trí, nhưng từ đó tất cả đều xuất hiện thêm một vết nứt nhỏ hình tia sét kỳ lạ.",
+"Nam nhìn chiếc bóng vừa trở lại rồi thấy nó mỉm cười trước mình, theo bạn cả nhóm nên kiểm tra hay bỏ chạy, comment nhé.",
+]),
+("162","Không Nhìn Lên Trời","LUẬT: Ai ngẩng đầu nhìn trời sẽ khiến trần trời hạ thấp thêm một mét",[
+"Linh đứng chết lặng giữa phố khi phát hiện bầu trời đã biến mất, thay vào đó là trần nhà khổng lồ đang từ từ hạ xuống thấp.",
+"Nam kéo Mẹ chạy khỏi siêu thị, trong khi Ông Tư liên tục nhìn những vết nứt đang xuất hiện trên trần trời kỳ lạ phía trên.",
+"Ông Tư đọc luật mới của Roloc: bất cứ ai ngẩng đầu nhìn trời đều khiến khoảng không phía trên hạ thấp thêm đúng một mét nữa.",
+"Mẹ lập tức yêu cầu mọi người cúi đầu xuống, nhưng Nam nhận ra người xung quanh đã hoảng loạn vì không thể nhìn đường đi nữa.",
+"Linh dùng điện thoại soi mặt đất, phát hiện những vệt sáng kỳ lạ đang di chuyển ngược lại với chuyển động của cả nhóm lúc này.",
+"Nam vô tình ngẩng mặt khi nghe tiếng động lớn, khiến trần trời lập tức hạ xuống làm mái nhà gần đó rung chuyển dữ dội luôn.",
+"Ông Tư phát hiện vết nứt trên trần trời đang tạo thành hình tháp đồng hồ, giống hệt biểu tượng quen thuộc của thành phố Roloc này.",
+"Cả nhóm lần theo vệt sáng dưới mặt đất, di chuyển qua hành lang trường học để tránh khu phố đang ngày càng chật hẹp hơn.",
+"Mẹ phát hiện chiếc gương trong lớp học phản chiếu bầu trời bình thường, dù khi nhìn trực tiếp mọi thứ vẫn tối đen như mực vậy.",
+"Linh thử dùng chiếc gương quan sát phía trên, nhưng hình ảnh phản chiếu bất ngờ xuất hiện một khuôn mặt đang nhìn xuống cả nhóm mình.",
+"Nam nhận ra khuôn mặt ấy giống mình, nhưng phiên bản trong gương lại đang đứng trên một thành phố Roloc hoàn toàn khác biệt hẳn.",
+"Ông Tư giải thích chiếc gương có thể là lối liên kết giữa hai thế giới, nhưng không biết điều gì đang chờ phía sau nó.",
+"Mẹ muốn phá chiếc gương để bảo vệ mọi người, nhưng Linh phát hiện trần trời dừng lại mỗi khi gương được hướng xuống mặt đất.",
+"Nam đề nghị mang chiếc gương đến tháp đồng hồ, nơi có thể tìm ra nguyên nhân khiến bầu trời biến thành chiếc trần khổng lồ này.",
+"Ông Tư dẫn đường, nhưng mỗi bước tiến gần tháp đồng hồ lại khiến không gian phía trên rung chuyển như sắp sụp đổ hoàn toàn rồi.",
+"Linh phát hiện trong gương có dòng chữ cảnh báo rằng chỉ người không nhìn lên mới có thể mở khóa bầu trời của Roloc này.",
+"Nam buộc phải bước qua quảng trường tối om, trong khi trần trời hạ sát xuống và những bức tường bắt đầu nứt vỡ dữ dội khắp nơi.",
+"Ông Tư giữ chiếc gương hướng xuống đất, Mẹ kéo Nam tiến lên, còn Linh bất ngờ phát hiện ổ khóa ngay dưới tháp đồng hồ kia.",
+"Chiếc khóa mở ra, trần trời lập tức biến mất, nhưng trên bầu trời xuất hiện một con mắt khổng lồ đang quan sát Roloc từ trên cao.",
+"Nam nhìn con mắt vừa chớp một lần, theo bạn cả nhóm nên tìm cách đóng nó lại hay thử liên lạc, hãy comment nhé mọi người.",
+]),
+("163","Mọi Cửa Cùng Một Nơi","LUẬT: Mọi cánh cửa khi mở đều dẫn đến cùng một địa điểm",[
+"Nam mở cửa phòng ngủ và hoảng hốt phát hiện mình đang đứng giữa quảng trường Roloc, trong khi Linh vừa biến mất khỏi căn nhà.",
+"Mẹ chạy đến kiểm tra, nhưng mỗi cánh cửa trong nhà đều dẫn ra quảng trường, khiến cả gia đình không thể tìm được lối thoát nào.",
+"Ông Tư đọc luật mới của Roloc: mọi cánh cửa khi mở đều dẫn đến cùng một địa điểm, bất kể vị trí hay hướng mở ra sao.",
+"Linh xuất hiện từ cửa siêu thị mang theo túi thức ăn, nhưng phía sau cô lại là chính căn phòng khách của gia đình mình.",
+"Nam thử mở cửa nhà kho, phát hiện bên trong có bản sao quảng trường giống hệt thật, thậm chí xuất hiện cả những người quen nữa.",
+"Mẹ nhận ra những bản sao quảng trường thay đổi theo từng lần mở cửa, khiến mọi người không thể xác định đâu là địa điểm ban đầu.",
+"Ông Tư phát hiện chiếc cửa màu đỏ chưa từng xuất hiện trước đây, nằm giữa quảng trường và không có tay nắm ở phía bên ngoài.",
+"Nam tò mò tiến lại gần, nhưng Linh ngăn cậu vì phát hiện chiếc cửa đang phản chiếu hình ảnh cả nhóm đứng phía bên kia.",
+"Mẹ tìm thấy tấm bản đồ cũ trong túi Ông Tư, trên đó có ký hiệu chiếc cửa đỏ ngay giữa trung tâm thành phố Roloc này.",
+"Ông Tư giải thích cánh cửa đỏ từng xuất hiện trong những câu chuyện cổ, nhưng chưa ai biết nơi nó thực sự dẫn tới đâu cả.",
+"Linh phát hiện mỗi lần có người mở cửa thông thường, chiếc cửa đỏ lại lớn thêm một chút và bắt đầu phát sáng rực rỡ hơn.",
+"Nam quyết định ngừng mở mọi cánh cửa, nhưng một cánh cửa phía sau bất ngờ tự bật mở khiến quảng trường rung chuyển dữ dội luôn.",
+"Mẹ kéo Nam tránh khỏi luồng gió mạnh, còn Ông Tư nhận ra chiếc cửa đỏ đang hút toàn bộ những lối đi xung quanh nó.",
+"Linh phát hiện trên bản đồ có dấu chấm nhỏ dưới chân tháp đồng hồ, trùng khớp với vị trí cánh cửa đỏ đang đứng sừng sững.",
+"Cả nhóm chạy đến tháp đồng hồ, phát hiện bên dưới có chiếc chìa khóa nằm giữa vòng tròn khắc đầy ký hiệu cổ xưa kỳ lạ.",
+"Ông Tư nhận ra chiếc chìa khóa chỉ có thể sử dụng khi tất cả thành viên cùng đặt tay lên cánh cửa đỏ một lúc.",
+"Nam cắm chìa khóa vào ổ, khiến hàng trăm cánh cửa đồng loạt bật mở tạo thành luồng gió xoáy cuốn mọi người về phía quảng trường.",
+"Linh giữ chặt tay Nam, Mẹ kéo Ông Tư, cả nhóm cùng đẩy cánh cửa đỏ đóng lại trước khi toàn bộ thành phố bị hút vào.",
+"Những cánh cửa trở lại bình thường, nhưng chiếc chìa khóa biến mất và trên tường nhà Nam xuất hiện thêm cánh cửa nhỏ màu đỏ.",
+"Nam phát hiện cánh cửa mới đang phát ra tiếng gõ từ bên trong, theo bạn cả nhóm nên mở thử hay bịt kín, comment nhé.",
+]),
+("164","Âm Thanh Thành Vật Thể","LUẬT: Mọi âm thanh phát ra đều biến thành vật thể hữu hình",[
+"Mẹ hoảng hốt nhìn chiếc chuông rơi xuống sàn, bởi âm thanh của nó đã biến thành quả cầu kim loại đang lăn quanh khắp căn nhà.",
+"Nam thử gọi Linh, nhưng tiếng gọi lập tức hóa thành dải khói màu xanh quấn quanh chân khiến cả nhóm không thể di chuyển được nữa.",
+"Ông Tư đọc luật mới của Roloc: mọi âm thanh phát ra đều biến thành vật thể hữu hình, tồn tại cho đến khi được thu hồi lại.",
+"Linh thử bịt tai Nam, nhưng tiếng bước chân của cô vẫn hóa thành những viên đá nhỏ liên tục xuất hiện trên nền nhà lạnh lẽo.",
+"Mẹ phát hiện tiếng nước chảy trong bếp đã biến thành dòng sông thu nhỏ, đang tràn qua cửa và tiến thẳng ra đường phố ngoài kia.",
+"Nam nhận ra thành phố đang ngập trong vật thể âm thanh, từ tiếng còi xe, tiếng chim hót đến tiếng chuông đồng hồ vang vọng khắp nơi.",
+"Ông Tư cảnh báo nếu âm thanh tiếp tục tích tụ, Roloc sẽ không còn đủ không gian cho người dân sinh sống yên ổn nữa đâu các cháu.",
+"Linh phát hiện vật thể âm thanh đều có màu sắc khác nhau, trong đó tiếng nói thường tạo thành những dải sáng chuyển động rất đẹp mắt.",
+"Mẹ dùng khăn bịt miệng mọi người, nhưng một tiếng hắt hơi bất ngờ biến thành quả cầu khổng lồ làm vỡ cửa kính phòng khách luôn.",
+"Nam tìm thấy chiếc hộp gỗ cũ trong nhà Ông Tư, bên ngoài khắc dòng chữ có thể thu giữ mọi âm thanh trên thế giới này.",
+"Ông Tư nhận ra chiếc hộp từng thuộc về người sáng lập Roloc, nhưng cần một âm thanh đặc biệt mới có thể kích hoạt nó được.",
+"Linh phát hiện tiếng tích tắc của đồng hồ đang tạo thành những chiếc kim sắc nhọn, liên tục bay về phía chiếc hộp gỗ cổ xưa kia.",
+"Nam đề nghị dùng tiếng chuông tháp đồng hồ, nhưng Mẹ lo âm thanh quá lớn có thể phá hủy toàn bộ thành phố Roloc mất thôi.",
+"Ông Tư tìm thấy bản hướng dẫn cũ, cho biết chiếc hộp chỉ hoạt động khi hấp thụ âm thanh phát ra từ đủ bốn người cùng lúc.",
+"Cả nhóm tiến đến tháp đồng hồ, nơi hàng nghìn vật thể âm thanh đang va chạm tạo thành cơn bão khổng lồ giữa quảng trường rộng lớn.",
+"Linh phát hiện chiếc hộp bắt đầu rung lên khi bốn người cùng đặt tay lên, nhưng bên trong xuất hiện ánh sáng đỏ bất thường lắm.",
+"Nam mở nắp hộp, khiến toàn bộ âm thanh tích tụ đồng loạt lao tới tạo thành cơn sóng khổng lồ bao phủ quảng trường của thị trấn.",
+"Mẹ giữ chiếc hộp khỏi bị cuốn đi, Linh kéo Nam lại gần, còn Ông Tư cố đóng nắp khi ánh sáng đỏ bùng phát dữ dội.",
+"Thành phố bất ngờ trở lại yên tĩnh, mọi vật thể âm thanh biến mất, nhưng chiếc hộp vẫn phát ra tiếng cười rất nhỏ bên trong nó.",
+"Nam nhìn chiếc hộp đang tự rung chuyển, theo bạn cả nhóm nên mở ra kiểm tra hay chôn sâu dưới đất, hãy comment nhé mọi người.",
+]),
+("165","Mặt Đất Một Nhiệt Độ","LUẬT: Chỉ được bước trên mặt đất có cùng nhiệt độ với bàn chân lúc bình minh",[
+"Nam tỉnh dậy giữa sân trường phủ đầy tuyết dù Roloc đang mùa hè, còn dấu chân của cả nhóm bất ngờ biến mất ngay lập tức luôn.",
+"Linh chạy đến gọi mọi người, nhưng Mẹ và Ông Tư đang đứng trên mái nhà, không thể tìm thấy cầu thang dẫn xuống sân phía bên kia.",
+"Ông Tư đọc luật mới của Roloc: mọi người chỉ được bước trên mặt đất có cùng nhiệt độ với bàn chân mình lúc bình minh hôm nay.",
+"Nam thử đặt chân xuống nền gạch lạnh, lập tức mặt đất biến thành băng trơn khiến cậu trượt dài về phía đài phun nước trước mắt.",
+"Mẹ nhận ra nhiệt độ bàn chân thay đổi theo từng phút, nên con đường an toàn liên tục dịch chuyển quanh quảng trường trung tâm của thị trấn.",
+"Linh dùng nhiệt kế kiểm tra, phát hiện vệt đất ấm kéo dài đến nhà kính, nơi có thể tìm được nguồn nhiệt ổn định từ sáng nay.",
+"Ông Tư cảnh báo nếu bàn chân chạm sai nhiệt độ, mặt đất sẽ biến mất vài giây khiến người bước lên rơi xuống khoảng tối sâu thẳm.",
+"Cả nhóm men theo vệt đất ấm, nhưng những viên gạch phía sau lần lượt đóng băng và nứt vỡ như đang bị thứ gì truy đuổi.",
+"Nam phát hiện dấu chân của mình phát sáng mỗi khi đặt xuống nền đất phù hợp, tạo thành con đường dẫn thẳng đến nhà kính trước mắt.",
+"Mẹ tìm được đôi ủng cũ trong kho, nhưng khi mang vào bà nhận ra nhiệt độ bàn chân lập tức thay đổi bất thường ngay lúc này.",
+"Linh tháo đôi ủng, phát hiện bên trong có mảnh kim loại khắc biểu tượng mặt trời cùng mũi tên hướng xuống lòng đất từ lâu rồi.",
+"Ông Tư nhận ra biểu tượng ấy chỉ vị trí lò sưởi cổ, nguồn nhiệt duy nhất còn hoạt động dưới nền thành phố Roloc từ rất lâu.",
+"Nam đề nghị đến lò sưởi, nhưng con đường phía trước đang lạnh dần buộc cả nhóm phải di chuyển thật nhanh qua nhà kính ngay lúc này.",
+"Mẹ phát hiện những chậu cây trong nhà kính đang héo úa, dù đất dưới chúng nóng rực như vừa được nung trong lò trước mắt họ.",
+"Linh tìm thấy nắp hầm giữa các luống cây, nhưng quanh đó không còn nền đất nào có nhiệt độ phù hợp để đặt chân lên nữa.",
+"Ông Tư dùng mảnh kim loại chỉ đúng vị trí, rồi yêu cầu mọi người bước đồng thời lên những viên gạch đang phát sáng màu cam.",
+"Ngay khi cả nhóm đặt chân xuống, mặt đất tách đôi, luồng khí lạnh khổng lồ phun lên khiến Nam và Linh trượt khỏi mép hầm.",
+"Mẹ giữ được Linh, còn Ông Tư kéo Nam khỏi khe nứt, rồi cùng nhau xoay van lò sưởi đang rung chuyển dữ dội trước mắt họ.",
+"Lò sưởi hoạt động trở lại, mặt đất ấm đều khắp Roloc, nhưng dấu chân phát sáng của Nam vẫn tiếp tục kéo dài về phía rừng.",
+"Nam nhìn con đường phát sáng chưa từng xuất hiện, theo bạn cả nhóm nên lần theo nó hay ở lại bảo vệ lò sưởi, comment nhé.",
+]),
+("166","Thành Phố Nghiêng Về Lời Nói Dối","LUẬT: Mọi vật thể sẽ nghiêng về phía người nói dối gần nhất",[
+"Linh nhìn thấy mọi ngôi nhà trong Roloc đang nghiêng về cùng một hướng, còn tháp đồng hồ đứng thẳng duy nhất giữa thành phố tại đó.",
+"Nam cố giữ chiếc bàn khỏi trượt, trong khi Mẹ và Ông Tư phát hiện cả con đường đang cong lên như một chiếc máng khổng lồ.",
+"Ông Tư đọc luật mới của Roloc: mọi vật thể sẽ nghiêng về phía người nói dối gần nhất, bất kể kích thước hay trọng lượng của chúng.",
+"Mẹ khẳng định mình không nói dối, nhưng căn nhà lập tức nghiêng mạnh về phía bà khiến cả nhóm bắt đầu nghi ngờ nhau ngay lập tức.",
+"Linh phát hiện chiếc thìa trên bàn nghiêng về Nam, dù cậu khẳng định chưa hề chạm vào chiếc hộp bí mật trong phòng khách hôm nay.",
+"Nam mở chiếc hộp, bên trong chỉ có viên đá trắng, nhưng ngay lập tức mọi đồ vật quanh cậu nghiêng dữ dội trước mắt mọi người.",
+"Ông Tư giải thích luật không phân biệt lời nói dối lớn nhỏ, và một bí mật bị che giấu cũng có thể khiến vật thể đổi hướng.",
+"Mẹ thú nhận bà từng giấu tấm bản đồ Roloc trong tủ, khiến căn nhà đột ngột nghiêng về phía chiếc tủ gỗ cũ ngay lúc này.",
+"Linh mở tủ tìm bản đồ, nhưng chiếc tủ trượt ngang căn phòng va vào tường rồi để lộ ngăn bí mật phía sau ngay trước mắt.",
+"Nam lấy tấm bản đồ ra, phát hiện có dấu mực mới xuất hiện ngay vị trí tháp đồng hồ ở trung tâm thành phố Roloc này.",
+"Ông Tư nhận ra dấu mực chỉ nơi cất giữ chiếc cân cổ, vật được cho là có thể phát hiện mọi lời nói dối từ lâu.",
+"Cả nhóm đi đến tháp đồng hồ, nhưng con đường liên tục đổi độ nghiêng mỗi khi một người né tránh câu hỏi của người khác.",
+"Mẹ hỏi Nam về chiếc hộp, cậu im lặng vài giây khiến cả nhóm bất ngờ trượt về phía bậc thềm đá trước mặt mọi người.",
+"Nam thừa nhận đã lấy viên đá trắng từ căn phòng bí mật, nhưng không biết nó thuộc về ai hoặc có tác dụng gì cả.",
+"Linh đặt viên đá lên bản đồ, khiến đường sáng xuất hiện dẫn xuống căn hầm nằm ngay dưới chân tháp đồng hồ trước mắt họ.",
+"Ông Tư mở cửa hầm, phát hiện chiếc cân cổ bị khóa bằng bốn sợi xích, mỗi sợi mang biểu tượng của một người trong nhóm.",
+"Nam tháo sợi xích cuối cùng, chiếc cân lập tức rung chuyển kéo toàn bộ quảng trường nghiêng về phía căn hầm tối đen ngay trước mắt họ.",
+"Mẹ nắm tay Linh, Ông Tư giữ lấy Nam, cả nhóm cùng đặt viên đá trắng lên đĩa cân đang chao đảo dữ dội trước mắt họ.",
+"Chiếc cân trở về trạng thái cân bằng, thành phố đứng thẳng trở lại, nhưng viên đá trắng biến thành con mắt nhỏ đang chớp liên tục.",
+"Nam nhìn con mắt trên lòng bàn tay, theo bạn cả nhóm nên giữ nó để tìm hiểu hay khám phá năng lực mới, comment nhé.",
+]),
+("167","Cây Mọc Ngược","LUẬT: Mọi vật thể hữu cơ phải mọc theo hướng ngón tay người gần nhất",[
+"Nam phát hiện cây cối trong Roloc đang mọc ngược xuống lòng đất, còn những chiếc lá rơi lại bay lên trời khiến quảng trường hỗn loạn ngay.",
+"Linh kéo Nam tránh khỏi thân cây vừa bật khỏi mặt đường, trong khi Mẹ nhìn thấy rễ cây đang quấn quanh mái nhà của gia đình.",
+"Ông Tư đọc luật mới của Roloc: mọi vật thể hữu cơ phải mọc theo hướng ngón tay người gần nhất, dù hướng đó trái tự nhiên.",
+"Nam thử chỉ lên trời, khiến bụi cỏ dưới chân lập tức mọc dựng đứng, còn cây cổ thụ bên cạnh nghiêng rễ về phía đám mây.",
+"Mẹ yêu cầu mọi người không chỉ tay nữa, nhưng cơn gió mạnh khiến cánh tay Linh vô tình hướng về khu vườn sau căn nhà của họ.",
+"Cả nhóm chạy đến khu vườn, phát hiện những củ cà rốt đang mọc thành cột, còn dây leo quấn chặt cổng sắt như sợi dây thừng.",
+"Ông Tư nhận ra hiện tượng bắt đầu từ hạt giống phát sáng nằm dưới gốc cây đa, nơi từng bị sét đánh vào đêm hôm trước.",
+"Linh dùng chiếc xẻng nhỏ đào quanh gốc cây, nhưng mỗi nhát cuốc khiến những rễ cây gần đó lập tức đổi hướng và trồi lên mặt đất.",
+"Nam phát hiện hạt giống đang phản chiếu hình ảnh khu rừng lộn ngược, nơi những thân cây mọc từ bầu trời xuống mặt đất Roloc ấy.",
+"Mẹ tìm thấy trong nhà kho chiếc bình đất cũ, bên ngoài khắc biểu tượng bàn tay chỉ hướng giống hệt dấu hiệu trên hạt giống ấy.",
+"Ông Tư giải thích chiếc bình có thể giữ hạt giống lại, nhưng cần đặt nó đúng nơi đầu tiên hạt giống được gieo xuống Roloc.",
+"Cả nhóm lần theo những rễ cây phát sáng, đi qua quảng trường đang bị dây leo phủ kín và tiến đến khu đất trống cạnh trường.",
+"Linh phát hiện chiếc hố tròn dưới nền đất, bên trong có dấu chân trẻ nhỏ cùng những chiếc lá bạc đang phát sáng yếu ớt đấy.",
+"Nam đặt hạt giống vào chiếc bình, nhưng nó lập tức rung lên khiến những thân cây quanh quảng trường đồng loạt quay về phía cả nhóm.",
+"Mẹ giữ chặt chiếc bình, còn Ông Tư phát hiện biểu tượng trên thân bình đang dần biến mất như thể có thứ gì hút cạn năng lượng.",
+"Ông Tư yêu cầu Nam chỉ tay xuống hố, nhưng cậu ngập ngừng vì những rễ cây bên dưới đang chuyển động như sinh vật khổng lồ vậy.",
+"Nam quyết định làm theo, khiến mặt đất nứt toác, hàng trăm rễ cây bật lên cuốn lấy chiếc bình và kéo cả nhóm sát miệng hố.",
+"Linh cùng Mẹ giữ Nam lại, còn Ông Tư xoay chiếc bình ngược chiều kim đồng hồ khiến hạt giống phát sáng rồi rơi xuống đáy hố.",
+"Những thân cây lập tức mọc đúng chiều, khu vườn trở lại bình thường, nhưng chiếc lá bạc vẫn bay lơ lửng phía trên đầu Nam mãi.",
+"Nam nhìn chiếc lá không chịu rơi xuống đất, theo bạn cả nhóm nên bắt lấy nó hay để mặc nó bay đi, hãy comment nhé.",
+]),
+("168","Hộp Thay Đổi Bên Trong","LUẬT: Mọi vật chứa kín sẽ đổi trạng thái bên trong mỗi khi có người gọi tên vật đó",[
+"Mẹ mở tủ lạnh và chết lặng khi thấy mọi món ăn bên trong đã biến thành khối băng trong suốt, dù căn bếp vẫn nóng bức.",
+"Nam chạm vào chiếc cốc trên bàn, phát hiện nước bên trong đông cứng lập tức, còn Linh thấy hơi thở mình biến thành viên pha lê.",
+"Ông Tư đọc luật mới của Roloc: mọi vật chứa kín sẽ đổi trạng thái bên trong mỗi khi có người gọi tên vật đó thành tiếng.",
+"Linh thử gọi tên chiếc bình, khiến nước trong bình hóa thành cát, còn Nam gọi chiếc hộp và thấy bên trong xuất hiện đàn bướm.",
+"Mẹ yêu cầu mọi người ngừng gọi tên đồ vật, nhưng tiếng chuông cửa vang lên khiến chiếc tủ lạnh tự biến thành bể cá nhỏ ngay.",
+"Ông Tư nhận ra hiện tượng đang lan rộng, bởi những căn nhà quanh phố liên tục thay đổi vật chứa sau mỗi tiếng gọi bất kỳ nào.",
+"Nam phát hiện chiếc lọ thủy tinh ngoài sân vẫn giữ nguyên bên trong, vì trên thân lọ không có nhãn và chưa ai từng đặt tên.",
+"Linh đề nghị dùng chiếc lọ để thử nghiệm, nhưng Mẹ lo một cái tên sai có thể biến mọi thứ bên trong thành thứ nguy hiểm.",
+"Ông Tư tìm thấy cuốn sổ cũ ghi danh sách vật chứa của Roloc, trong đó có chiếc bình không tên dưới tháp đồng hồ ấy.",
+"Cả nhóm mang chiếc lọ đến tháp, phát hiện cánh cửa hầm biến thành chiếc hộp không có ổ khóa nằm sâu dưới đất bên dưới.",
+"Nam gọi tên chiếc hộp, nhưng bên trong lập tức xuất hiện nước biển khiến căn hầm ngập nhanh và đẩy mọi người về phía cầu thang.",
+"Mẹ tìm được chiếc phao cũ, còn Linh phát hiện dòng nước chỉ dâng lên mỗi khi có người vô tình gọi tên vật chứa khác.",
+"Ông Tư suy luận chiếc bình không tên có thể đảo ngược hiện tượng, nhưng cần đặt nó vào chiếc hộp gỗ trước khi nước tràn kín hầm.",
+"Nam buộc sợi dây quanh bình, rồi lặn xuống gần chiếc hộp, trong khi Linh và Mẹ giữ chặt đầu dây trên bậc thang trong nước.",
+"Chiếc bình vừa chạm nắp hộp, những bọt khí màu đen lập tức trào ra kéo theo hàng loạt đồ vật lạ nổi lên giữa dòng nước.",
+"Ông Tư nhận ra trong số đó có chiếc chìa khóa mang biểu tượng Roloc, nhưng nó đang chìm dần xuống khe đá dưới đáy hầm.",
+"Nam lặn theo chiếc chìa khóa, còn chiếc hộp bất ngờ khép lại khiến dòng nước xoáy và kéo cả Linh khỏi bậc thang vào dòng xoáy.",
+"Mẹ nắm được tay Linh, Ông Tư kéo sợi dây, còn Nam đẩy chiếc bình vào khe khóa khiến chiếc hộp bật mở giữa tiếng nước gầm.",
+"Nước rút khỏi căn hầm, mọi vật chứa trở lại bình thường, nhưng chiếc lọ không tên bên ngoài đã xuất hiện nhãn trắng kỳ lạ ngay.",
+"Nam cầm chiếc lọ có nhãn mới, theo bạn cả nhóm nên viết tên lên đó hay giữ nó trống để tránh biến cố, comment nhé.",
+]),
+("169","Đường Thành Cầu Thang","LUẬT: Mọi con đường sẽ biến thành cầu thang, mỗi bước chỉ được đi lên một bậc",[
+"Nam vừa bước khỏi nhà đã rơi xuống bậc thang khổng lồ, còn toàn bộ đường phố Roloc biến thành những cầu thang dựng đứng kỳ lạ khắp nơi.",
+"Linh bám chặt lan can, nhìn Mẹ và Ông Tư đang mắc kẹt trên mái nhà, trong khi quảng trường phía dưới liên tục xoay chuyển bất thường.",
+"Ông Tư đọc luật mới của Roloc: mọi con đường sẽ biến thành cầu thang, và mỗi bước chân chỉ được phép di chuyển lên cao một bậc.",
+"Nam thử bước xuống một bậc, lập tức bị đẩy ngược lên trên khiến cậu nhận ra quy luật đang ngăn mọi người trở về mặt đất.",
+"Mẹ tìm thấy chiếc thang gỗ cũ trong kho, nhưng khi đặt xuống đường nó lập tức biến thành cầu thang đá dựng đứng cao chót vót.",
+"Linh phát hiện những bậc thang đang nối các mái nhà với nhau, tạo thành mê cung khổng lồ bao phủ toàn bộ thành phố Roloc này.",
+"Ông Tư nhận ra tháp đồng hồ vẫn giữ nguyên vị trí, nhưng những bậc thang xung quanh đang dần xoắn lại thành vòng tròn khổng lồ kia.",
+"Nam đề nghị leo lên tháp đồng hồ hy vọng tìm được công tắc điều khiển, trong khi Mẹ phát hiện cầu thang bí mật phía sau nhà.",
+"Cả nhóm bước vào cầu thang bí mật, phát hiện mỗi bậc đều khắc một con số giảm dần về phía căn phòng trên cùng của tháp.",
+"Linh đếm được những con số từ một trăm xuống không, nhưng mỗi lần đọc thành tiếng cầu thang lại kéo dài thêm một đoạn phía trước.",
+"Ông Tư yêu cầu mọi người ngừng đếm, rồi phát hiện con số cuối cùng thực chất được giấu dưới lớp bụi ở bậc thứ nhất kia.",
+"Nam lau sạch bậc thang, để lộ ký hiệu hình bàn chân đang hướng xuống trái ngược hoàn toàn với hướng di chuyển hiện tại của cả nhóm.",
+"Mẹ thử đặt chân theo ký hiệu, khiến cánh cửa nhỏ xuất hiện giữa bức tường đá và mở ra căn phòng điều khiển cổ xưa kia.",
+"Linh phát hiện trong phòng có bốn chiếc cần gạt, mỗi chiếc mang biểu tượng của một thành viên và đang rung lên liên tục không ngừng.",
+"Ông Tư giải thích cần gạt phải được kéo đồng thời, nhưng không ai biết liệu việc đó có khiến cầu thang biến mất hoàn toàn hay không.",
+"Nam cùng Linh và Mẹ đứng vào vị trí, còn Ông Tư kiểm tra chiếc đồng hồ đếm ngược đang xuất hiện trên bức tường trước mặt họ.",
+"Cả bốn đồng loạt kéo cần gạt, khiến toàn bộ cầu thang rung chuyển dữ dội, những bậc đá vỡ tung và cuốn Nam khỏi sàn nhà.",
+"Linh lao tới giữ Nam, Mẹ kéo cả hai lại, còn Ông Tư xoay chiếc van cuối cùng khiến tháp đồng hồ phát sáng rực rỡ khắp nơi.",
+"Những con đường trở lại bình thường, mọi người an toàn dưới mặt đất, nhưng cầu thang nhỏ vẫn xuất hiện trước cửa nhà Nam hôm nay.",
+"Nam nhìn cầu thang mới chỉ có ba bậc, theo bạn cả nhóm nên leo lên khám phá hay phá bỏ trước khi nó dài thêm, comment nhé.",
+]),
+("170","Thành Phố Chia Hai Nửa","LUẬT: Mọi người chỉ được tồn tại ở nửa thành phố có màu sắc trùng với màu mắt của mình",[
+"Linh hoảng hốt nhìn Roloc bị chia đôi bởi bức tường ánh sáng khổng lồ, còn Nam và Mẹ bất ngờ đứng ở hai phía đối diện nhau.",
+"Ông Tư cố bước xuyên qua bức tường, nhưng cơ thể lập tức bị đẩy ngược lại khiến cả nhóm không thể đoàn tụ như trước được nữa.",
+"Ông Tư đọc luật mới của Roloc: mọi người chỉ được tồn tại ở nửa thành phố có màu sắc trùng với màu mắt của mình thôi.",
+"Nam nhìn thấy mắt Linh chuyển sang màu tím, trong khi mắt Mẹ ánh vàng khiến họ bị đưa đến những khu vực hoàn toàn khác nhau.",
+"Nam tìm đường đến gặp Linh, nhưng mỗi con phố đều bị chia thành hai màu đối lập khiến những lối đi liên tục biến mất trước mắt.",
+"Mẹ phát hiện những chiếc đèn đường đang đổi màu theo người đứng gần nhất, tạo thành vùng sáng phân cách hai nửa thành phố Roloc này.",
+"Ông Tư nhận ra tháp đồng hồ nằm chính giữa ranh giới, nơi duy nhất có thể quan sát toàn bộ bức tường ánh sáng khổng lồ kia.",
+"Linh tìm thấy đường hầm dưới trường học, nhưng lối vào chỉ xuất hiện khi cô nhắm mắt và tưởng tượng màu sắc khác biệt hoàn toàn.",
+"Nam phát hiện những viên gạch màu xanh có thể phản chiếu hình ảnh người ở nửa thành phố đối diện, dù không thể truyền âm thanh qua.",
+"Mẹ dùng những viên gạch xếp thành hình mũi tên, giúp Nam xác định đường đi đến tháp đồng hồ từ phía quảng trường trung tâm thị trấn.",
+"Ông Tư phát hiện bức tường ánh sáng đang thu hẹp từng phút, khiến những khu nhà gần ranh giới bắt đầu biến mất khỏi bản đồ Roloc.",
+"Linh bước vào đường hầm, phát hiện bốn chiếc gương đặt đối diện nhau, mỗi chiếc phản chiếu một phiên bản khác nhau của thành phố này.",
+"Nam tìm thấy chiếc gương tương ứng bên phía mình, nhưng hình ảnh phản chiếu cho thấy Linh đang bị mắc kẹt giữa hai cánh cửa lớn.",
+"Mẹ nhận ra bốn chiếc gương phải được xoay cùng hướng, nếu không bức tường sẽ tiếp tục chia thành phố thành những mảnh nhỏ hơn nữa.",
+"Ông Tư hướng dẫn mọi người di chuyển theo dấu hiệu phản chiếu, trong khi khoảng cách giữa hai nửa Roloc ngày càng mở rộng thêm ra.",
+"Linh và Nam cùng đặt tay lên hai chiếc gương đối diện, còn Mẹ và Ông Tư tìm cách điều chỉnh hai chiếc còn lại kia.",
+"Bức tường ánh sáng bất ngờ nứt vỡ, hàng loạt mảnh gương bay khắp đường hầm khiến Nam bị cuốn vào khoảng trống giữa hai nửa thành phố.",
+"Linh lao tới nắm tay Nam, Mẹ xoay chiếc gương cuối cùng, còn Ông Tư dùng toàn bộ sức lực giữ khung gương khỏi đổ sập xuống.",
+"Bức tường biến mất, Roloc trở lại nguyên vẹn, nhưng mắt của Nam bất ngờ chuyển sang màu trắng và không còn phản chiếu ánh sáng nữa.",
+"Nam nhìn đôi mắt khác thường của mình, theo bạn cả nhóm nên tìm cách khôi phục màu mắt hay khám phá năng lực mới, comment nhé.",
+]),
+]
+for eid,title,rule,narrs in EPS:
+ assert len(narrs)==20,(eid,len(narrs))
+ slug=f"{eid}_{slugify(title)}"
+ scenes=[]
+ for idx,narr in enumerate(narrs,1):
+  env=ENVS[idx-1]; chars=[]
+  for cm in re.finditer(r'(Ông Tư|Nam|Linh|Mẹ):(\w+)',CHARS[idx-1]):
+   who=WHO[cm.group(1)]; i=len(chars); x,z,ry=POS[i%4]
+   act='point' if idx%4==1 and i==0 else 'wave' if idx%7==0 and i==0 else 'idle'
+   c={"who":who,"x":x,"z":z,"ry":ry,"expr":cm.group(2),"action":act}
+   if act in ("point","wave"): c.update(at=0.25,span=0.5)
+   chars.append(c)
+  sub=re.split(r'[.:,]',narr)[0][:42].strip()
+  sc={"id":f"s{idx:02d}","env":env,"narration":narr,"subtitle":sub.title(),
+      "chars":chars,"autoShots":True,"shotLen":1.6,"pad":0.5,
+      "sfx":[{"name":'sting' if idx in (1,3,17,18) else 'whoosh' if idx%3==0 else 'ding',"at_frac":0.55}]}
+  if env in ('market','street_day','supermarket','bus_stop'): sc["props"]={"crowd":6}
+  if env=='clock_tower': sc["props"]={"time":"19:00"}
+  if idx==1: sc["ruleCard"]=rule
+  scenes.append(sc)
+ ep={"id":eid,"slug":slug,"title":title,"hook":scenes[0]["subtitle"].upper(),"rule":rule,"scenes":scenes}
+ json.dump(ep,open(os.path.join(ROOT,'episodes',f'{eid}.json'),'w'),ensure_ascii=False,indent=1)
+ md=[f"# {eid} — {title}\n\n- Slug: `{slug}`\n- Hook: {ep['hook']}\n- Luật: {rule}\n- Số cảnh: 20\n"]
+ for i,sc in enumerate(scenes,1):
+  md.append(f"\n## Cảnh {i} — {sc['env']}\n- Nhân vật: "+", ".join(f"{c['who']}({c['expr']}/{c['action']})" for c in sc['chars'])+f"\n- Thoại gốc: {sc['narration']}\n- Thoại TTS: {sc['narration']}\n- Phụ đề: {sc['subtitle']}\n")
+ os.makedirs("/home/hatch/workspace/youtube-roblox/Scripts_Archive",exist_ok=True)
+ open(f"/home/hatch/workspace/youtube-roblox/Scripts_Archive/{slug}.md",'w').write(''.join(md))
+ print(eid,slug,sum(len(s['narration']) for s in scenes),[len(s['narration'].split()) for s in scenes])

@@ -1,0 +1,732 @@
+{
+ "id": "188",
+ "slug": "188_nhung-chiec-ghe-khong-chiu-dung-yen",
+ "title": "Những Chiếc Ghế Không Chịu Đứng Yên",
+ "hook": "NAM VỪA NGỒI XUỐNG GHẾ SOFA THÌ CHIẾC GHẾ",
+ "rule": "LUẬT: Mỗi khi một người ngồi xuống ghế, chiếc ghế đó sẽ tự động dịch chuyển đến vị trí",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam vừa ngồi xuống ghế sofa thì chiếc ghế bất ngờ trượt khỏi vị trí, đưa cậu trở lại gần cửa nhà. Tại sao chiếc ghế lại tự chạy?",
+   "subtitle": "Nam Vừa Ngồi Xuống Ghế Sofa Thì Chiếc Ghế",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Mỗi khi một người ngồi xuống ghế, chiếc ghế đó sẽ tự động dịch chuyển đến vị trí"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Mẹ nhìn chiếc ghế vừa di chuyển, phát hiện nó dừng đúng nơi Nam từng đứng trước đó. Nó đang nhớ vị trí của con!",
+   "subtitle": "Mẹ Nhìn Chiếc Ghế Vừa Di Chuyển",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư mở sổ Roloc, giải thích mỗi chiếc ghế sẽ tự chuyển đến vị trí gần nhất người ngồi từng đứng trong ngày. Ngồi xuống là ghế tự tìm vị trí cũ!",
+   "subtitle": "Ông Tư Mở Sổ Roloc",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Linh thử ngồi lên chiếc ghế khác, khiến nó lập tức trượt đến vị trí cô vừa đứng trước đó. Luật này áp dụng cho từng người riêng biệt!",
+   "subtitle": "Linh Thử Ngồi Lên Chiếc Ghế Khác",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Nam thử ngồi lên ghế bếp sau khi đứng cạnh bàn, chiếc ghế lập tức trượt đến đúng vị trí ấy. Vậy ghế đang ghi nhớ bước chân!",
+   "subtitle": "Nam Thử Ngồi Lên Ghế Bếp Sau Khi Đứng Cạnh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Mẹ nhắc Nam không được ngồi xuống gần bếp khi chưa kiểm tra khoảng trống xung quanh. Đừng để chiếc ghế va vào đồ đạc!",
+   "subtitle": "Mẹ Nhắc Nam Không Được Ngồi Xuống Gần Bếp",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "supermarket",
+   "narration": "Linh ngồi thử lên chiếc ghế nghỉ, khiến nó lập tức trượt về nơi cô vừa đứng gần quầy hàng. Ngay cả ghế ở đây cũng bị ảnh hưởng!",
+   "subtitle": "Linh Ngồi Thử Lên Chiếc Ghế Nghỉ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s08",
+   "env": "supermarket",
+   "narration": "Ông Tư nhận ra chiếc ghế chỉ nhớ vị trí đứng gần nhất của người đang ngồi, không phải vị trí của người khác. Mỗi người có một lịch sử riêng!",
+   "subtitle": "Ông Tư Nhận Ra Chiếc Ghế Chỉ Nhớ Vị Trí Đứ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s09",
+   "env": "forest",
+   "narration": "Nam cố đứng ở một vị trí thật xa trước khi ngồi, muốn kiểm tra xem chiếc ghế có di chuyển đến đó không. Lần này tớ sẽ thử một khoảng cách lớn!",
+   "subtitle": "Nam Cố Đứng Ở Một Vị Trí Thật Xa Trước Khi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s10",
+   "env": "forest",
+   "narration": "Nam ngồi xuống ghế đá, chiếc ghế trượt về vị trí cậu vừa đứng khiến cậu suýt mất thăng bằng. Đừng đứng quá sát ghế khi thử!",
+   "subtitle": "Nam Ngồi Xuống Ghế Đá",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s11",
+   "env": "street_day",
+   "narration": "Linh phát hiện chiếc ghế không di chuyển khi không có ai ngồi lên, dù người vừa đứng cạnh nó đã rời đi. Chỉ lúc ngồi xuống nó mới hoạt động!",
+   "subtitle": "Linh Phát Hiện Chiếc Ghế Không Di Chuyển K",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "house_front",
+   "narration": "Ông Tư nhắc mọi người phải nhớ vị trí đã đứng trong ngày, vì mỗi lần ngồi xuống đều có thể khiến ghế dịch chuyển. Đừng tùy tiện ngồi ở bất cứ đâu!",
+   "subtitle": "Ông Tư Nhắc Mọi Người Phải Nhớ Vị Trí Đã Đ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "living_room",
+   "narration": "Nam đứng cạnh cửa rồi bước sang bên cạnh, sau đó ngồi xuống khiến chiếc ghế trượt về vị trí cũ gần cửa. Nó chọn đúng nơi gần nhất!",
+   "subtitle": "Nam Đứng Cạnh Cửa Rồi Bước Sang Bên Cạnh",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "living_room",
+   "narration": "Mẹ phát hiện chiếc ghế của mình đang chắn lối đi vì vị trí gần nhất bà từng đứng nằm sát tủ. Chúng ta phải dọn đường trước khi ngồi!",
+   "subtitle": "Mẹ Phát Hiện Chiếc Ghế Của Mình Đang Chắn",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Linh đề nghị mọi người đứng ở vị trí an toàn trước khi ngồi, giúp những chiếc ghế không lao vào khu vực nguy hiểm. Hãy chọn điểm đứng thật hợp lý!",
+   "subtitle": "Linh Đề Nghị Mọi Người Đứng Ở Vị Trí An To",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Mẹ vừa ngồi xuống chiếc ghế gần bàn thì nó bất ngờ trượt mạnh về phía chiếc tủ đang mở. Cẩn thận, ghế sắp va vào tủ!",
+   "subtitle": "Mẹ Vừa Ngồi Xuống Chiếc Ghế Gần Bàn Thì Nó",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Chiếc ghế của Mẹ lao sát chiếc tủ, khiến Linh và Nam phải nhanh chóng giữ nó lại trước khi xảy ra va chạm. Giữ chặt chiếc ghế lại!",
+   "subtitle": "Chiếc Ghế Của Mẹ Lao Sát Chiếc Tủ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Ông Tư phát hiện Mẹ từng đứng sát tủ trước đó, giải thích vì sao chiếc ghế lại chọn đúng vị trí nguy hiểm. Luật không biết vị trí nào an toàn!",
+   "subtitle": "Ông Tư Phát Hiện Mẹ Từng Đứng Sát Tủ Trước",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "house_front",
+   "narration": "Cả nhà thống nhất dọn sạch lối đi và chỉ ngồi xuống sau khi đã chọn được vị trí đứng phù hợp. Từ giờ phải suy nghĩ trước khi ngồi!",
+   "subtitle": "Cả Nhà Thống Nhất Dọn Sạch Lối Đi Và Chỉ N",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "forest",
+   "narration": "Linh nhìn chiếc ghế đá gần đó rồi hỏi khán giả nếu ghế luôn quay về nơi mình từng đứng thì mọi người sẽ chọn chỗ nào. Bạn sẽ đứng ở đâu trước khi ngồi xuống?",
+   "subtitle": "Linh Nhìn Chiếc Ghế Đá Gần Đó Rồi Hỏi Khán",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,759 @@
+{
+ "id": "187",
+ "slug": "187_nhung-chiec-bong-doi-chu",
+ "title": "Những Chiếc Bóng Đổi Chủ",
+ "hook": "NAM BƯỚC LÊN CHIẾC BÓNG DƯỚI CHÂN MÌNH",
+ "rule": "LUẬT: Mỗi khi một người đứng lên bóng của chính mình, cái bóng sẽ tách khỏi cơ thể và ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "forest",
+   "narration": "Nam bước lên chiếc bóng dưới chân mình, bất ngờ thấy cái bóng tách khỏi cơ thể rồi chạy ngược về phía sau. Linh ơi, bóng của tớ vừa bỏ đi!",
+   "subtitle": "Nam Bước Lên Chiếc Bóng Dưới Chân Mình",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   },
+   "ruleCard": "LUẬT: Mỗi khi một người đứng lên bóng của chính mình, cái bóng sẽ tách khỏi cơ thể và "
+  },
+  {
+   "id": "s02",
+   "env": "forest",
+   "narration": "Mẹ nhìn xuống mặt đất, phát hiện bóng của Nam đang di chuyển độc lập dù cậu vẫn đứng yên. Chuyện này không thể bình thường được!",
+   "subtitle": "Mẹ Nhìn Xuống Mặt Đất",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s03",
+   "env": "forest",
+   "narration": "Ông Tư mở sổ Roloc, tiết lộ luật mới khiến bóng tách khỏi chủ nhân và đi ngược hướng trong một phút. Đứng lên bóng mình là kích hoạt luật!",
+   "subtitle": "Ông Tư Mở Sổ Roloc",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s04",
+   "env": "forest",
+   "narration": "Linh vội tránh khỏi bóng của mình, nhưng phát hiện cái bóng vẫn nằm sát dưới chân và chưa có dấu hiệu chuyển động. Chỉ cần không đứng lên bóng là được!",
+   "subtitle": "Linh Vội Tránh Khỏi Bóng Của Mình",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s05",
+   "env": "street_day",
+   "narration": "Nam cố đuổi theo cái bóng đang di chuyển ngược hướng, nhưng càng chạy thì khoảng cách giữa hai bên càng lớn. Sao tớ không thể bắt kịp nó?",
+   "subtitle": "Nam Cố Đuổi Theo Cái Bóng Đang Di Chuyển N",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s06",
+   "env": "street_day",
+   "narration": "Mẹ phát hiện bóng của Nam vẫn giữ nguyên hình dáng cơ thể, nhưng liên tục di chuyển về phía đối diện. Nó đang đi ngược mọi chuyển động!",
+   "subtitle": "Mẹ Phát Hiện Bóng Của Nam Vẫn Giữ Nguyên H",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s07",
+   "env": "forest",
+   "narration": "Ông Tư giải thích cái bóng sẽ tự quay về vị trí dưới chân sau đúng một phút, bất kể khoảng cách. Đừng cố đuổi theo nó nữa!",
+   "subtitle": "Ông Tư Giải Thích Cái Bóng Sẽ Tự Quay Về V",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s08",
+   "env": "forest",
+   "narration": "Linh dùng chiếc lá đánh dấu vị trí ban đầu, rồi cùng Nam quan sát hướng di chuyển của cái bóng. Chúng ta hãy kiểm tra thời gian!",
+   "subtitle": "Linh Dùng Chiếc Lá Đánh Dấu Vị Trí Ban Đầu",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s09",
+   "env": "forest",
+   "narration": "Mẹ đếm từng giây, nhận ra cái bóng di chuyển liên tục nhưng không bao giờ vượt ra ngoài phạm vi khu vực. Nó có giới hạn di chuyển riêng!",
+   "subtitle": "Mẹ Đếm Từng Giây",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s10",
+   "env": "street_day",
+   "narration": "Nam vô tình bước lên một vùng bóng khác, khiến Linh lo lắng không biết luật có thể kích hoạt thêm lần nữa. Đừng giẫm lên bóng của người khác!",
+   "subtitle": "Nam Vô Tình Bước Lên Một Vùng Bóng Khác",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "street_day",
+   "narration": "Ông Tư xác nhận chỉ cái bóng của người đứng lên nó mới tách khỏi cơ thể. Không thể kích hoạt luật bằng bóng người khác!",
+   "subtitle": "Ông Tư Xác Nhận Chỉ Cái Bóng Của Người Đứn",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "forest",
+   "narration": "Nam đứng yên chờ đợi, trong khi Linh dùng tay chỉ hướng cái bóng đang tiến gần đến vị trí ban đầu. Chỉ còn vài giây nữa thôi!",
+   "subtitle": "Nam Đứng Yên Chờ Đợi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Cái bóng của Nam bất ngờ đổi hướng, quay trở lại đúng vị trí ban đầu khiến cả nhà ngạc nhiên. Nó thực sự quay về rồi!",
+   "subtitle": "Cái Bóng Của Nam Bất Ngờ Đổi Hướng",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s14",
+   "env": "forest",
+   "narration": "Cái bóng nhập lại dưới chân Nam, cậu thử giơ tay và nhận ra mọi chuyển động đã trở lại bình thường. Cuối cùng tớ cũng có bóng!",
+   "subtitle": "Cái Bóng Nhập Lại Dưới Chân Nam",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s15",
+   "env": "house_front",
+   "narration": "Mẹ phát hiện ánh đèn trong nhà tạo ra nhiều vùng bóng chồng chéo, cảnh báo Nam phải quan sát trước khi di chuyển. Trong nhà còn nguy hiểm hơn ngoài trời!",
+   "subtitle": "Mẹ Phát Hiện Ánh Đèn Trong Nhà Tạo Ra Nhiề",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Nam vô tình đứng lên bóng của mình dưới ánh đèn, khiến cái bóng lập tức tách ra và chạy về phía cửa. Không phải lại lần nữa chứ!",
+   "subtitle": "Nam Vô Tình Đứng Lên Bóng Của Mình Dưới Án",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Cái bóng của Nam di chuyển về phía cầu thang, khiến Mẹ lo lắng vì nó sắp rời khỏi phạm vi quan sát. Chúng ta phải theo dõi nó!",
+   "subtitle": "Cái Bóng Của Nam Di Chuyển Về Phía Cầu Tha",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "hallway",
+   "narration": "Linh phát hiện cái bóng đang di chuyển xuống bậc cuối, nhưng đồng hồ vừa đủ một phút khiến nó lập tức quay về. Nó trở lại đúng lúc rồi!",
+   "subtitle": "Linh Phát Hiện Cái Bóng Đang Di Chuyển Xuố",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Ông Tư nhắc Nam luôn quan sát bóng trước khi bước đi, cả nhà thống nhất không thử luật thêm lần nào. Một cái bóng cũng đủ gây rắc rối!",
+   "subtitle": "Ông Tư Nhắc Nam Luôn Quan Sát Bóng Trước K",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "forest",
+   "narration": "Nam nhìn xuống chiếc bóng vừa trở lại, tò mò hỏi khán giả nếu bóng tự di chuyển thì mọi người sẽ làm gì. Nếu bóng bỏ đi một phút, bạn có đuổi theo không?",
+   "subtitle": "Nam Nhìn Xuống Chiếc Bóng Vừa Trở Lại",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  }
+ ]
+}

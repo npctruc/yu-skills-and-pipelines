@@ -1,0 +1,723 @@
+{
+ "id": "185",
+ "slug": "185_tieng-vo-tay-danh-thuc-do-vat",
+ "title": "Tiếng Vỗ Tay Đánh Thức Đồ Vật",
+ "hook": "NAM VỪA VỖ TAY ĂN MỪNG THÌ CHIẾC GHẾ SOFA",
+ "rule": "LUẬT: Mỗi khi có tiếng vỗ tay, tất cả đồ vật không được người chạm vào trong phạm vi c",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam vừa vỗ tay ăn mừng thì chiếc ghế sofa đột nhiên quay ngược lại, khiến cả hai giật mình. Ủa, chiếc ghế vừa tự xoay sao?",
+   "subtitle": "Nam Vừa Vỗ Tay Ăn Mừng Thì Chiếc Ghế Sofa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Mỗi khi có tiếng vỗ tay, tất cả đồ vật không được người chạm vào trong phạm vi c"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Mẹ nhìn chiếc bàn vừa xoay ngược hướng, còn Ông Tư lập tức nhận ra đây không phải chuyện bình thường. Đồ vật đang tự thay đổi hướng!",
+   "subtitle": "Mẹ Nhìn Chiếc Bàn Vừa Xoay Ngược Hướng",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư mở sổ Roloc, phát hiện mỗi tiếng vỗ tay khiến đồ vật trong phòng tự xoay 180 độ tại chỗ. Vỗ tay là kích hoạt luật!",
+   "subtitle": "Ông Tư Mở Sổ Roloc",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Linh thử vỗ tay thật nhẹ, chiếc đèn bàn lập tức quay ngược hướng dù không ai chạm vào nó. Chỉ cần một tiếng vỗ cũng đủ!",
+   "subtitle": "Linh Thử Vỗ Tay Thật Nhẹ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Nam thử vỗ tay trong bếp, chiếc nồi và những chiếc chén đồng loạt xoay ngược hướng trên bàn. Ngay cả đồ trong bếp cũng bị ảnh hưởng!",
+   "subtitle": "Nam Thử Vỗ Tay Trong Bếp",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Mẹ yêu cầu Nam không được vỗ tay gần đồ dễ vỡ, vì chỉ một lần xoay cũng có thể làm chúng rơi xuống. Đừng thử nghiệm với đồ thủy tinh!",
+   "subtitle": "Mẹ Yêu Cầu Nam Không Được Vỗ Tay Gần Đồ Dễ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "classroom",
+   "narration": "Linh vô tình vỗ tay khi nghe tin vui, khiến toàn bộ bàn ghế trong lớp đồng loạt xoay ngược hướng. Tớ không cố ý đâu!",
+   "subtitle": "Linh Vô Tình Vỗ Tay Khi Nghe Tin Vui",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "classroom",
+   "narration": "Ông Tư xác nhận đồ vật đang được người chạm vào sẽ không bị xoay, giúp mọi người tìm cách ngăn chặn. Giữ chặt đồ vật là cách an toàn!",
+   "subtitle": "Ông Tư Xác Nhận Đồ Vật Đang Được Người Chạ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "forest",
+   "narration": "Nam muốn vỗ tay ăn mừng nhưng phải dừng lại, vì sợ những chiếc ghế gần đó sẽ xoay ngược hướng. Ở ngoài trời cũng không an toàn!",
+   "subtitle": "Nam Muốn Vỗ Tay Ăn Mừng Nhưng Phải Dừng Lạ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s10",
+   "env": "forest",
+   "narration": "Mẹ thử vỗ tay ngoài công viên nhưng những chiếc ghế vẫn đứng yên, chứng minh luật chỉ hoạt động trong phòng kín. Ngoài trời không bị ảnh hưởng!",
+   "subtitle": "Mẹ Thử Vỗ Tay Ngoài Công Viên Nhưng Những",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smug",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s11",
+   "env": "forest",
+   "narration": "Ông Tư phát hiện luật chỉ ảnh hưởng đến đồ vật trong cùng căn phòng, không tác động đến khu vực bên ngoài. Phạm vi của luật đã được giới hạn!",
+   "subtitle": "Ông Tư Phát Hiện Luật Chỉ Ảnh Hưởng Đến Đồ",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s12",
+   "env": "house_front",
+   "narration": "Linh yêu cầu Nam tuyệt đối không vỗ tay trong nhà, còn Nam cố gắng giữ hai tay cách xa nhau. Tớ sẽ không chạm hai tay vào nhau!",
+   "subtitle": "Linh Yêu Cầu Nam Tuyệt Đối Không Vỗ Tay Tr",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "living_room",
+   "narration": "Mẹ nhận ra chiếc tủ đang xoay ngược hướng có thể chặn lối đi nếu tiếp tục bị kích hoạt thêm lần nữa. Chúng ta phải giữ chặt những món đồ lớn!",
+   "subtitle": "Mẹ Nhận Ra Chiếc Tủ Đang Xoay Ngược Hướng",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "living_room",
+   "narration": "Nam vô tình vỗ tay khi bắt lấy chiếc điều khiển, khiến chiếc bàn và ghế sofa đồng loạt xoay ngược hướng. Tớ chỉ định bắt điều khiển thôi!",
+   "subtitle": "Nam Vô Tình Vỗ Tay Khi Bắt Lấy Chiếc Điều",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Chiếc ghế sofa xoay mạnh và va vào chiếc bàn, khiến cả nhà hoảng hốt nhưng may mắn không ai bị thương. Mọi người tránh xa đồ đạc!",
+   "subtitle": "Chiếc Ghế Sofa Xoay Mạnh Và Va Vào Chiếc B",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Linh phát hiện chiếc đèn bàn sắp rơi xuống sau lần xoay vừa rồi, vội vàng giữ nó lại trước khi chạm đất. Suýt nữa thì đèn vỡ rồi!",
+   "subtitle": "Linh Phát Hiện Chiếc Đèn Bàn Sắp Rơi Xuống",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Mẹ nghe tiếng vỗ tay từ phòng khách, lập tức nhìn thấy những chiếc chén trong bếp xoay ngược hướng. Âm thanh đã truyền sang phòng khác!",
+   "subtitle": "Mẹ Nghe Tiếng Vỗ Tay Từ Phòng Khách",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Nam chạy vào bếp giữ những chiếc chén đang chênh vênh, còn Linh nhanh chóng đóng cửa để ngăn âm thanh lan truyền. Giữ chặt mọi thứ, đừng để rơi!",
+   "subtitle": "Nam Chạy Vào Bếp Giữ Những Chiếc Chén Đang",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "house_front",
+   "narration": "Ông Tư đề nghị cả nhà dùng tín hiệu giơ tay thay cho vỗ tay, còn Mẹ nhắc mọi người luôn giữ đồ dễ vỡ. Từ nay ăn mừng cũng phải cẩn thận!",
+   "subtitle": "Ông Tư Đề Nghị Cả Nhà Dùng Tín Hiệu Giơ Ta",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Nam nhìn chiếc ghế sofa vừa được xoay lại đúng hướng rồi hỏi khán giả nếu vỗ tay làm đồ vật xoay thì mọi người sẽ làm gì. Bạn có dám vỗ tay ở Roloc không?",
+   "subtitle": "Nam Nhìn Chiếc Ghế Sofa Vừa Được Xoay Lại",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

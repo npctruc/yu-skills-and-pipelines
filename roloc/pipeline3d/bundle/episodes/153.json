@@ -1,0 +1,685 @@
+{
+ "id": "153",
+ "slug": "153_tieng-vong-doi-giong",
+ "title": "Tiếng vọng đổi giọng",
+ "hook": "NAM ĐỨNG GIỮA SÂN, HAI TAY CHỤM QUANH MIỆN",
+ "rule": "LUẬT: Mọi tiếng vọng trong Roloc đều đổi giọng người nói thành giọng của người nghe gầ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "house_front",
+   "narration": "Nam đứng giữa sân, hai tay chụm quanh miệng. Nam nói: Xin chào Roloc! Ở Mười Ba, không có gì miễn phí, nhưng hôm nay.",
+   "subtitle": "Nam Đứng Giữa Sân, Hai Tay Chụm Quanh Miện",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Mọi tiếng vọng trong Roloc đều đổi giọng người nói thành giọng của người nghe gầ"
+  },
+  {
+   "id": "s02",
+   "env": "house_front",
+   "narration": "Tiếng vọng vang lại bằng giọng Linh khiến cô bé giật mình. Linh nói: Ủa, sao tiếng của Nam giống giọng mình vậy?",
+   "subtitle": "Tiếng Vọng Vang Lại Bằng Giọng Linh Khiến",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Nam nhìn quanh bức tường, gãi đầu. Nam nói: Mình vừa nghe Linh nói hai lần à? Cả nhà ngắm nhìn thật kỹ, sợ bỏ.",
+   "subtitle": "Nam Nhìn Quanh Bức Tường, Gãi Đầu",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Mẹ gọi vọng ra sân trong lúc khuấy nồi canh. Mẹ nói: Các con vào ăn cơm nhé! Ông Tư mỉm cười, hai đứa trẻ.",
+   "subtitle": "Mẹ Gọi Vọng Ra Sân Trong Lúc Khuấy Nồi Can",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "house_front",
+   "narration": "Tiếng vọng của Mẹ vang lên bằng giọng Nam. Nam nói: Sao Mẹ lại nói bằng giọng của con? Mẹ khẽ nhắc cẩn thận, nhưng.",
+   "subtitle": "Tiếng Vọng Của Mẹ Vang Lên Bằng Giọng Nam",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "living_room",
+   "narration": "Linh ôm bụng cười khi nghe tiếng vọng kỳ lạ. Linh nói: Nghe như Nam đang tự mời mình ăn cơm! Khoảnh khắc ấy khiến.",
+   "subtitle": "Linh Ôm Bụng Cười Khi Nghe Tiếng Vọng Kỳ L",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "house_front",
+   "narration": "Ông Tư chống gậy, gọi Nam lại gần. Ông Tư nói: Nam ơi, ra đây Ông bảo. Cả nhà nhìn nhau đầy ngạc nhiên trước.",
+   "subtitle": "Ông Tư Chống Gậy, Gọi Nam Lại Gần",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "house_front",
+   "narration": "Tiếng vọng vang lại bằng giọng trẻ con của Nam. Nam nói: Ông Tư ơi, giọng Ông biến đâu rồi? Ai cũng tò mò muốn.",
+   "subtitle": "Tiếng Vọng Vang Lại Bằng Giọng Trẻ Con Của",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "house_front",
+   "narration": "Ông Tư vuốt râu, nhìn lên những mái nhà. Ông Tư nói: Hôm nay tiếng vọng của Roloc đang đổi giọng đấy. Nam và Linh.",
+   "subtitle": "Ông Tư Vuốt Râu, Nhìn Lên Những Mái Nhà",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "street_day",
+   "narration": "Linh hét về phía cuối phố rồi chờ tiếng vọng. Linh nói: Ai là người dễ thương nhất? Cả góc phố xôn xao, người đi.",
+   "subtitle": "Linh Hét Về Phía Cuối Phố Rồi Chờ Tiếng Vọ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "street_day",
+   "narration": "Tiếng vọng trả lời bằng giọng Nam. Nam nói: Linh là người dễ thương nhất! Ở Mười Ba, không có gì miễn phí, nhưng hôm.",
+   "subtitle": "Tiếng Vọng Trả Lời Bằng Giọng Nam",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "street_day",
+   "narration": "Linh cười tươi, vỗ tay thích thú. Linh nói: Tiếng vọng nói đúng ghê! Tiếng cười vang lên, vì Roloc hôm nay chẳng giống ngày.",
+   "subtitle": "Linh Cười Tươi, Vỗ Tay Thích Thú",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s13",
+   "env": "market",
+   "narration": "Mẹ gọi Nam giữa khu chợ đông người. Mẹ nói: Nam ơi, con đang ở đâu? Cả nhà ngắm nhìn thật kỹ, sợ bỏ lỡ.",
+   "subtitle": "Mẹ Gọi Nam Giữa Khu Chợ Đông Người",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s14",
+   "env": "market",
+   "narration": "Tiếng vọng của Mẹ vang lên bằng giọng Ông Tư. Ông Tư nói: Sao Ông lại nghe chính mình gọi Nam? Ông Tư mỉm cười.",
+   "subtitle": "Tiếng Vọng Của Mẹ Vang Lên Bằng Giọng Ông",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "market",
+   "narration": "Nam chạy tới, giơ cao chiếc giỏ. Nam nói: Con ở đây, Mẹ đừng lo! Mẹ khẽ nhắc cẩn thận, nhưng cũng không giấu được.",
+   "subtitle": "Nam Chạy Tới, Giơ Cao Chiếc Giỏ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "forest",
+   "narration": "Linh đứng trước hồ nước, gọi thật to. Linh nói: Roloc ơi, cậu có nghe không? Khoảnh khắc ấy khiến cả nhà gần nhau hơn.",
+   "subtitle": "Linh Đứng Trước Hồ Nước, Gọi Thật To",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s17",
+   "env": "forest",
+   "narration": "Tiếng vọng vang lại bằng giọng Mẹ. Mẹ nói: Nghe như chính Mẹ đang trả lời vậy. Cả nhà nhìn nhau đầy ngạc nhiên trước.",
+   "subtitle": "Tiếng Vọng Vang Lại Bằng Giọng Mẹ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s18",
+   "env": "forest",
+   "narration": "Ông Tư mỉm cười, đặt tay lên vai hai cháu. Ông Tư nói: Lắng nghe giọng người khác giúp ta hiểu họ hơn.",
+   "subtitle": "Ông Tư Mỉm Cười, Đặt Tay Lên Vai Hai Cháu",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Cả nhà ngồi quanh bàn, cùng cười vì tiếng vọng cuối ngày. Nam nói: Hôm nay nhà mình ai cũng có hai giọng.",
+   "subtitle": "Cả Nhà Ngồi Quanh Bàn, Cùng Cười Vì Tiếng",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "living_room",
+   "narration": "Linh nhìn vào máy quay, giơ tay hỏi khán giả. Linh nói: Bạn muốn tiếng vọng đổi thành giọng của ai? Hãy comment nhé!",
+   "subtitle": "Linh Nhìn Vào Máy Quay, Giơ Tay Hỏi Khán G",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

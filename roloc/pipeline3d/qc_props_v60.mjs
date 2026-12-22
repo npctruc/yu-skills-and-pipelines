@@ -1,0 +1,46 @@
+import { chromium } from 'playwright-core';
+import http from 'http'; import fs from 'fs'; import path from 'path';
+const root=process.cwd();
+const mime={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.json':'application/json'};
+const srv=http.createServer((req,res)=>{const p=path.join(root,decodeURIComponent(req.url.split('?')[0]));
+ fs.readFile(p,(e,d)=>{if(e){res.writeHead(404);res.end();}else{res.writeHead(200,{'Content-Type':mime[path.extname(p)]||'application/octet-stream'});res.end(d);}});});
+await new Promise(r=>srv.listen(0,r));
+const exe=process.env.HOME+'/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell';
+const browser=await chromium.launch({executablePath:exe,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+const page=await browser.newPage({viewport:{width:1180,height:760}});
+let errors=0; page.on('pageerror',e=>{errors++;console.log('PAGEERROR',e.message);});
+await page.goto(`http://127.0.0.1:${srv.address().port}/play.html`);
+await page.waitForFunction(()=>window.ready,null,{timeout:60000});
+const report=await page.evaluate(async()=>{
+ const {buildCharacter}=await import('./character.js');
+ const THREE=await import('three');
+ document.body.innerHTML=''; document.body.style.background='#2a2f45';
+ const rend=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+ rend.setSize(1160,640); rend.setClearColor(0x2a2f45);
+ rend.shadowMap.enabled=true;
+ document.body.appendChild(rend.domElement);
+ const scene=new THREE.Scene();
+ scene.add(new THREE.HemisphereLight(0xffffff,0x445566,1.5));
+ const dl=new THREE.DirectionalLight(0xffffff,2.4); dl.position.set(1,6,3); dl.castShadow=true; scene.add(dl);
+ const cam=new THREE.PerspectiveCamera(30,1160/640,0.1,50); cam.position.set(0,2.3,9.2); cam.lookAt(0,2.1,0);
+ const cast=[['npc','smile',{job:'vendor'}],['npc','smile',{job:'guard'}],['npc','smile',{job:'doctor'}],
+             ['npc','smile',{job:'teacher'}],['npc','smile',{job:'farmer'}],['linh','smile',{}]];
+ const checks=[];
+ cast.forEach((c,i)=>{
+   const ch=buildCharacter(c[0],c[1],c[2]); ch.scale.setScalar(0.62);
+   ch.position.set(-3.9+i*1.56,0.55,0); ch.rotation.y=(i%2? -0.35:0.1);
+   scene.add(ch);
+   let shadeCasters=0; ch.traverse(o=>{if(o.name==='faceShade'&&o.castShadow)shadeCasters++;});
+   checks.push((c[2].job||c[0])+' faceShadeCasters='+shadeCasters);
+ });
+ rend.render(scene,cam);
+ const lab=document.createElement('div');
+ lab.textContent='v60 props: vendor guard doctor teacher farmer linh';
+ lab.style.cssText='color:#fff;font:20px system-ui;padding:8px'; document.body.appendChild(lab);
+ return checks;
+});
+console.log(report.join(' | '));
+await page.waitForTimeout(200);
+await page.screenshot({path:'qc_props_v60.png',fullPage:true,timeout:90000});
+console.log('PAGEERRORS',errors,'out qc_props_v60.png');
+await browser.close(); srv.close();

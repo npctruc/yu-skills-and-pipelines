@@ -1,0 +1,613 @@
+{
+ "id": "173",
+ "slug": "173_ngay-ai-noi-doi-la-mui-dai-them-mot-phan",
+ "title": "Ngày ai nói dối là mũi dài thêm một phân",
+ "hook": "NAM VỪA CHỐI CHƯA ĂN BÁNH, MŨI CẬU DÀI RA",
+ "rule": "LUẬT: Hôm nay ở Roloc, mỗi lần ai nói dối, mũi người đó sẽ dài thêm một phân và chỉ ng",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam vừa chối chưa ăn bánh, mũi cậu dài ra chạm vào ly nước. Nam nói: Con nói có một câu thôi mà mũi dài dữ vậy trời?",
+   "subtitle": "Nam Vừa Chối Chưa Ăn Bánh, Mũi Cậu Dài Ra",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Hôm nay ở Roloc, mỗi lần ai nói dối, mũi người đó sẽ dài thêm một phân và chỉ ng"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Linh chỉ vào mũi Nam, cười đến ôm bụng. Linh nói: Anh Nam nói dối bị lộ rồi, mũi dài như cái ống hút!",
+   "subtitle": "Linh Chỉ Vào Mũi Nam, Cười Đến Ôm Bụng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Mẹ đọc thông báo luật mới trên điện thoại. Mẹ nói: Luật hôm nay: nói dối mũi dài, nói thật mũi mới ngắn lại.",
+   "subtitle": "Mẹ Đọc Thông Báo Luật Mới Trên Điện Thoại",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "living_room",
+   "narration": "Ông Tư thử nói mình mới hai mươi tuổi, mũi dài thêm. Ông Tư nói: Ông đùa thôi mà mũi cũng không tha, nghiêm khắc thiệt!",
+   "subtitle": "Ông Tư Thử Nói Mình Mới Hai Mươi Tuổi, Mũi",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "house_front",
+   "narration": "Nam thú thật đã ăn hai cái bánh, mũi ngắn lại một chút. Nam nói: Con ăn bánh thật đó mẹ, mũi ơi ngắn lại giùm con.",
+   "subtitle": "Nam Thú Thật Đã Ăn Hai Cái Bánh, Mũi Ngắn",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "house_front",
+   "narration": "Linh nói mình đã làm bài tập, mũi dài ra chọc vào lá cây. Linh nói: Em chưa làm xong bài, mũi đừng tố cáo em nữa mà!",
+   "subtitle": "Linh Nói Mình Đã Làm Bài Tập, Mũi Dài Ra C",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "house_front",
+   "narration": "Mẹ khuyên hai con nói thật để mũi trở lại bình thường. Mẹ nói: Nói thật không khó đâu, mũi ngắn lại liền cho xem.",
+   "subtitle": "Mẹ Khuyên Hai Con Nói Thật Để Mũi Trở Lại",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "house_front",
+   "narration": "Ông Tư kể chuyện xưa, mũi ông giữ nguyên vì nói thật. Ông Tư nói: Người thật thà thì mũi yên ổn, khỏi lo va vào cửa.",
+   "subtitle": "Ông Tư Kể Chuyện Xưa, Mũi Ông Giữ Nguyên V",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "street_day",
+   "narration": "Nam thấy nhiều người mũi dài đi trên phố, ai cũng né nhau. Nam nói: Cả phố mũi dài, đi đường phải quay ngang mới qua được!",
+   "subtitle": "Nam Thấy Nhiều Người Mũi Dài Đi Trên Phố,",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s10",
+   "env": "market",
+   "narration": "Người bán nói cá rất tươi, mũi dài ra chạm vào rổ cá. Linh nói: Cô ơi, mũi cô dài rồi, cá này chắc không tươi đâu!",
+   "subtitle": "Người Bán Nói Cá Rất Tươi, Mũi Dài Ra Chạm",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s11",
+   "env": "market",
+   "narration": "Mẹ chọn sạp người bán mũi ngắn để mua rau. Mẹ nói: Mua ở sạp nói thật, rau tươi mà lòng cũng yên tâm.",
+   "subtitle": "Mẹ Chọn Sạp Người Bán Mũi Ngắn Để Mua Rau",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s12",
+   "env": "forest",
+   "narration": "Ông Tư chơi cờ, đối thủ nói dối nước đi, mũi dài ra. Ông Tư nói: Chơi cờ mà gian lận, mũi dài che mất bàn cờ luôn!",
+   "subtitle": "Ông Tư Chơi Cờ, Đối Thủ Nói Dối Nước Đi, M",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s13",
+   "env": "forest",
+   "narration": "Nam hỏi bạn có giận mình không, bạn nói thật, mũi bạn ngắn. Nam nói: Nói thật nghe hơi buồn, nhưng mũi ngắn lại là vui rồi.",
+   "subtitle": "Nam Hỏi Bạn Có Giận Mình Không, Bạn Nói Th",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "dusk": true
+   }
+  },
+  {
+   "id": "s14",
+   "env": "supermarket",
+   "narration": "Linh định nói quên tiền ở nhà, nhớ luật nên nói thật. Linh nói: Em có tiền đây, em không muốn mũi dài thêm đâu.",
+   "subtitle": "Linh Định Nói Quên Tiền Ở Nhà, Nhớ Luật Nê",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s15",
+   "env": "supermarket",
+   "narration": "Mẹ khen Linh trung thực, mua thêm kẹo thưởng cho con. Mẹ nói: Nói thật được thưởng kẹo, mũi cũng đẹp như cũ. Mẹ khẽ nhắc cẩn thận, nhưng cũng không giấu được nụ cười.",
+   "subtitle": "Mẹ Khen Linh Trung Thực, Mua Thêm Kẹo Thưở",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s16",
+   "env": "bus_stop",
+   "narration": "Tài xế nói xe sắp tới, mũi dài ra chạm vào biển báo. Ông Tư nói: Xe chưa tới mà nói sắp tới, mũi tố cáo liền kìa!",
+   "subtitle": "Tài Xế Nói Xe Sắp Tới, Mũi Dài Ra Chạm Vào",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s17",
+   "env": "bus_stop",
+   "narration": "Nam hỏi giờ xe thật, mọi người nói thật, mũi ai cũng ngắn dần. Nam nói: Cứ nói thật là chờ xe cũng vui, mũi ngắn hết rồi!",
+   "subtitle": "Nam Hỏi Giờ Xe Thật, Mọi Người Nói Thật, M",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Cả nhà ngồi kể thật một điều trong ngày, mũi mọi người bình thường. Mẹ nói: Nhà mình nói thật với nhau, ai cũng nhẹ lòng.",
+   "subtitle": "Cả Nhà Ngồi Kể Thật Một Điều Trong Ngày, M",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Ông Tư nói mình đẹp trai nhất nhà, mũi dài thêm một phân. Ông Tư nói: Câu này ông nói dối thiệt, mũi dài là đúng rồi!",
+   "subtitle": "Ông Tư Nói Mình Đẹp Trai Nhất Nhà, Mũi Dài",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Linh chỉ vào mũi mình đã ngắn lại, cười tươi. Linh nói: Nếu nói dối là mũi dài, bạn có dám nói dối nữa không? Comment cho mình biết nha!",
+   "subtitle": "Linh Chỉ Vào Mũi Mình Đã Ngắn Lại, Cười Tư",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 0.0,
+     "z": -3.8,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,716 @@
+{
+ "id": "133",
+ "slug": "133_nam-giay-dinh-menh",
+ "title": "Năm Giây Định Mệnh",
+ "hook": "MẸ VỪA NGỒI XUỐNG GHẾ ĐÃ BỊ CHIẾC GHẾ ĐẨY",
+ "rule": "LUẬT: Không ai được đứng yên quá năm giây",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Mẹ vừa ngồi xuống ghế đã bị chiếc ghế đẩy văng ra xa bất ngờ, bà giật mình hỏi sao mình không thể ngồi yên được vậy.",
+   "subtitle": "Mẹ Vừa Ngồi Xuống Ghế Đã Bị Chiếc Ghế Đẩy",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Không ai được đứng yên quá năm giây"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Nam cố đứng im một chỗ nhưng đôi chân tự động bước đi không ngừng, cậu sợ hãi nói chân mình không chịu nghe lời nữa rồi.",
+   "subtitle": "Nam Cố Đứng Im Một Chỗ Nhưng Đôi Chân Tự Đ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "living_room",
+   "narration": "Ông Tư đọc luật mới trên màn hình: không ai được đứng yên quá năm giây, nếu vi phạm sẽ phải chịu hậu quả rất nghiêm trọng.",
+   "subtitle": "Ông Tư Đọc Luật Mới Trên Màn Hình",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "hallway",
+   "narration": "Linh vừa dừng lại một chút thì sàn nhà bắt đầu rung chuyển dữ dội, cô bé hoảng hốt nhận ra mình phải liên tục di chuyển.",
+   "subtitle": "Linh Vừa Dừng Lại Một Chút Thì Sàn Nhà Bắt",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "living_room",
+   "narration": "Nam cố giữ thăng bằng khi sàn nhà liên tục đổi hướng bất ngờ, cậu bực bội than đi mãi thế này thì mệt chết mất thôi.",
+   "subtitle": "Nam Cố Giữ Thăng Bằng Khi Sàn Nhà Liên Tục",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "bedroom",
+   "narration": "Mẹ phát hiện cánh cửa phòng ngủ chỉ mở ra khi có người di chuyển, bà vội nhắc mọi người đừng ai dừng chân lại nhé.",
+   "subtitle": "Mẹ Phát Hiện Cánh Cửa Phòng Ngủ Chỉ Mở Ra",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "hallway",
+   "narration": "Ông Tư dùng đồng hồ bấm giờ kiểm tra giới hạn của luật, ông kết luận đúng năm giây là sàn nhà bắt đầu sập xuống ngay.",
+   "subtitle": "Ông Tư Dùng Đồng Hồ Bấm Giờ Kiểm Tra Giới",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "living_room",
+   "narration": "Linh nhìn thấy Nam vấp ngã và không thể đứng dậy ngay lập tức, cô bé lo lắng giục Nam cố di chuyển đi kẻo nguy hiểm.",
+   "subtitle": "Linh Nhìn Thấy Nam Vấp Ngã Và Không Thể Đứ",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "living_room",
+   "narration": "Nam lăn người liên tục trên sàn nhà để tránh đứng yên một chỗ, cậu thở hổn hển nói mình vẫn đang chuyển động đây này.",
+   "subtitle": "Nam Lăn Người Liên Tục Trên Sàn Nhà Để Trá",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "hallway",
+   "narration": "Mẹ phát hiện chiếc quạt khổng lồ đang đẩy cả nhà về phía cửa khóa, bà tức giận nói nó muốn ép chúng ta dừng lại.",
+   "subtitle": "Mẹ Phát Hiện Chiếc Quạt Khổng Lồ Đang Đẩy",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "bedroom",
+   "narration": "Ông Tư tìm thấy một chiếc xe đẩy nhỏ trong phòng ngủ, ông đắc ý nói chúng ta có thể dùng nó để di chuyển liên tục.",
+   "subtitle": "Ông Tư Tìm Thấy Một Chiếc Xe Đẩy Nhỏ Trong",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "hallway",
+   "narration": "Linh đẩy Nam trên xe trong khi Mẹ đẩy Ông Tư phía sau, cô bé cười nói không ai phải đứng yên nữa rồi nhé.",
+   "subtitle": "Linh Đẩy Nam Trên Xe Trong Khi Mẹ Đẩy Ông",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "living_room",
+   "narration": "Chiếc xe đẩy bất ngờ mất một bánh và nghiêng hẳn sang một bên, Nam hoảng hốt kêu lên chúng ta sắp ngã rồi mọi người ơi.",
+   "subtitle": "Chiếc Xe Đẩy Bất Ngờ Mất Một Bánh Và Nghiê",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "hallway",
+   "narration": "Mẹ liên tục bước vòng quanh để tránh bị kẹt ở góc tường, bà lo lắng giục mọi người cứu Nam trước khi quá muộn màng.",
+   "subtitle": "Mẹ Liên Tục Bước Vòng Quanh Để Tránh Bị Kẹ",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Ông Tư phát hiện một bánh răng lớn điều khiển toàn bộ căn nhà, ông nói chỉ cần làm nó ngừng quay là luật sẽ biến mất.",
+   "subtitle": "Ông Tư Phát Hiện Một Bánh Răng Lớn Điều Kh",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "hallway",
+   "narration": "Linh lao tới bánh răng nhưng bị luồng gió mạnh đẩy ngược trở lại, cô bé bực bội nói mình không thể tiếp cận được nó.",
+   "subtitle": "Linh Lao Tới Bánh Răng Nhưng Bị Luồng Gió",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Nam trượt khỏi xe đẩy và mắc kẹt giữa hai bức tường đang khép lại, cậu hoảng sợ kêu lên mình sắp bị ép rồi cứu với.",
+   "subtitle": "Nam Trượt Khỏi Xe Đẩy Và Mắc Kẹt Giữa Hai",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "cry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "hallway",
+   "narration": "Ông Tư nhảy lên xe đẩy lao thẳng vào bánh răng và chặn nó lại, ông hét đứng yên thì không được nhưng va chạm thì được.",
+   "subtitle": "Ông Tư Nhảy Lên Xe Đẩy Lao Thẳng Vào Bánh",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "living_room",
+   "narration": "Bánh răng dừng hẳn, sàn nhà trở lại bình thường và Nam được cứu an toàn, Linh mỉm cười nói cuối cùng cũng được nghỉ rồi.",
+   "subtitle": "Bánh Răng Dừng Hẳn",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "house_front",
+   "narration": "Mẹ nhìn khán giả và hỏi nếu không được đứng yên quá năm giây trong cả một ngày dài, bạn có sống nổi không, comment nhé.",
+   "subtitle": "Mẹ Nhìn Khán Giả Và Hỏi Nếu Không Được Đứn",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.5,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 0.0,
+     "z": -2.0,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.5,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.65,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+# ChatGPT tâm lý học kịch bản 021-030 (2026-12-13, hộp thoại https://chatgpt.com/g/g-p-6b1d8f7c624c8191bb7480c2495908ac-youtube/c/6b1df415-8b50-83ec-9963-acd4aad6b224)
+Chốt: mỗi tập = một vết thương nhỏ của Nam/Linh được luật chạm vào. 4 động cơ: tò mò thiếu thông tin, lo nhân vật trả giá, đồng cảm ký ức/gia đình, bí mật lớn thị trấn.
+Công thức 150s: 0-3 hậu quả + câu đau; 3-10 thử luật lợi ích nhỏ; 10-20 lợi ích chạm mong muốn thật; 20-35 dùng lần 2 + cảnh báo; 35-50 lần 3 chi tiết sai; 50-70 cái giá lộ phần + deadline; 70-90 sửa sai tệ hơn; 90-110 twist lợi ích lấy từ người kia; 110-130 lựa chọn đạo đức; 130-142 dư âm; 142-150 câu kết + open loop + CTA cụ thể.
+Cắt: 0-20s 0.7-1s/cảnh; 20-90 1-1.5s; twist chậm lại; kết cảnh dài ít thoại. Thoại 35-55 câu ngắn. Câu cửa miệng: "Ở Mười Ba, không có gì miễn phí." Nghi thức mở: chuông tháp + câu hook. Sổ luật cuối tập open loop. CTA sau twist/cuối, hứa cụ thể (không "follow để xem tiếp").
+021 Gọi Tên Là Quên; 022 Viết Là Thành Thật Sau Một Phút; 023 Nhắm Mắt Là Gặp; 024 Nói "Giá Như" Là Quay Lại; 025 Chạm Ảnh Là Nghe Giọng; 026 Hứa Là Không Thể Phá; 027 Mượn Tuổi; 028 Không Bóng; 029 Phòng Chờ Ký Ức; 030 Luật Thứ 31 (mở mùa mới, người viết luật = Linh trưởng thành).
+Chi tiết từng tập: xem hộp thoại ChatGPT trên.

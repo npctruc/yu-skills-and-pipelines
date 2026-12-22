@@ -1,0 +1,476 @@
+{
+ "id": "006",
+ "slug": "006_xe-cuoi-cung",
+ "title": "Xe cuối cùng",
+ "hook": "CHUYẾN XE CUỐI CÙNG KHÔNG CHỞ NGƯỜI VỀ NHÀ.",
+ "rule": "LUẬT: XE CUỐI CHỞ BẠN TỚI NƠI TỪNG BỎ LỠ",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "bus_stop",
+   "narration": "Ở thế giới này nè, chuyến xe cuối cùng không bao giờ chở bạn về nhà đâu.",
+   "subtitle": "Ở thế giới này, chuyến xe cuối không chở bạn về nhà.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "phone",
+     "phone": true
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55,
+   "ruleCard": "LUẬT: XE CUỐI CHỞ BẠN TỚI NƠI TỪNG BỎ LỠ"
+  },
+  {
+   "id": "s02",
+   "env": "bus_stop",
+   "narration": "Trời chưa tối hẳn, xe đã tới, bảng điện ghi đúng tên phố nhà Nam.",
+   "subtitle": "Xe đã tới, bảng điện ghi đúng phố nhà Nam.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55,
+   "props": {
+    "bus": true,
+    "busLit": true,
+    "busMove": true,
+    "busFrom": -11,
+    "busX": 0.5,
+    "busSpan": 0.75,
+    "busSign": "TUYẾN 13"
+   }
+  },
+  {
+   "id": "s03",
+   "env": "street_night",
+   "narration": "Hai đứa lên xe, trong xe chỉ có ông Tư ngồi cuối, nhìn ra cửa sổ.",
+   "subtitle": "Lên xe, trong xe chỉ có ông Tư ngồi cuối.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s04",
+   "env": "street_night",
+   "narration": "Xe chạy qua nhà Nam mà không dừng, ông Tư bảo, chuyến này chở người đi tiếc nuối.",
+   "subtitle": "Xe qua nhà Nam không dừng, chuyến này chở tiếc nuối.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0,
+     "expr": "scared",
+     "action": "turn",
+     "toRy": 2.6,
+     "at": 0.35,
+     "span": 0.45
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s05",
+   "env": "street_dawn",
+   "narration": "Xe dừng ở sân trường cũ, nơi Nam từng bỏ lỡ buổi biểu diễn của Linh.",
+   "subtitle": "Xe dừng ở sân trường cũ, nơi Nam bỏ lỡ biểu diễn của Linh.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -2.75,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "walk",
+     "toX": -1.15,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": 0.3
+    },
+    {
+     "who": "linh",
+     "x": -0.40000000000000013,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "walk",
+     "toX": 1.2,
+     "at": 0.05,
+     "span": 0.7,
+     "endRy": -0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.2
+    ],
+    "to": [
+     0,
+     2.4,
+     8.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s06",
+   "env": "school_hall",
+   "narration": "Linh bảo hôm đó bạn chờ Nam mãi, cơ mà giờ bạn không giận nữa rồi.",
+   "subtitle": "Linh bảo: hôm đó chờ Nam mãi, giờ hết giận rồi.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     8.2
+    ],
+    "to": [
+     0,
+     2.4,
+     6.4
+    ],
+    "look": [
+     0,
+     1.8,
+     -3.4
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55
+  },
+  {
+   "id": "s07",
+   "env": "bus_stop",
+   "narration": "Xe quay lại đón, bảng điện đổi thành về nhà, hai đứa lên xe nhẹ cả lòng.",
+   "subtitle": "Xe quay lại đón, bảng đổi thành về nhà.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [],
+   "pad": 0.55,
+   "props": {
+    "bus": true,
+    "busLit": true,
+    "busMove": true,
+    "busFrom": -11,
+    "busX": 0.5,
+    "busSpan": 0.75,
+    "busSign": "VỀ NHÀ"
+   }
+  },
+  {
+   "id": "s08",
+   "env": "door_interior",
+   "narration": "Về tới cửa, Mẹ vẫn chờ cơm, Nam ôm Mẹ rồi hứa lần sau về sớm.",
+   "subtitle": "Mẹ vẫn chờ cơm, Nam hứa lần sau về sớm.",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "knock"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "appear",
+     "at": 0.45
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.4,
+     6.4
+    ],
+    "to": [
+     0,
+     2.15,
+     5.0
+    ],
+    "look": [
+     0,
+     1.8,
+     -4.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "knock",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  },
+  {
+   "id": "s09",
+   "env": "bus_stop",
+   "narration": "Sáng hôm sau bến xe trống trơn, bạn có dám lên chuyến xe cuối cùng không?",
+   "subtitle": "Sáng hôm sau bến xe trống trơn, bạn dám lên xe cuối không?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0,
+     "expr": "scared",
+     "action": "turn",
+     "toRy": 2.6,
+     "at": 0.35,
+     "span": 0.45
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "vanish",
+     "at": 0.45
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     2.6,
+     10.5
+    ],
+    "to": [
+     0,
+     2.35,
+     7.8
+    ],
+    "look": [
+     0,
+     1.8,
+     -2.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "pad": 0.55
+  }
+ ]
+}

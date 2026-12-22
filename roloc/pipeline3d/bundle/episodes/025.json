@@ -1,0 +1,730 @@
+{
+ "id": "025",
+ "slug": "025_cham-anh-la-nghe-giong",
+ "title": "Chạm ảnh là nghe giọng",
+ "hook": "NAM CHẠM ẢNH GIA ĐÌNH, NGHE MẸ NÓI: “ĐỪNG ĐỂ THẰNG BÉ BIẾT!”",
+ "rule": "LUẬT: CHẠM ẢNH LÀ NGHE CÂU CUỐI TRƯỚC KHI CHỤP",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "living_room",
+   "narration": "Nam chạm vào ảnh gia đình cũ, bỗng nghe giọng mẹ thì thầm: “Đừng để thằng bé biết chuyện này, nghe chưa?” Cậu rùng mình.",
+   "subtitle": "Đừng để thằng bé biết!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "ĐỪNG ĐỂ THẰNG BÉ BIẾT",
+    "priceX": 2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     2.3,
+     1.75,
+     -2.2
+    ]
+   },
+   "flicker": true,
+   "ruleCard": "LUẬT: CHẠM ẢNH LÀ NGHE CÂU CUỐI TRƯỚC KHI CHỤP"
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Nam nhìn lại bức ảnh, mặt mẹ trong ảnh mờ dần rồi biến mất hẳn, chỉ còn khoảng trống lạnh lẽo bên cạnh cậu bé.",
+   "subtitle": "Mặt mẹ trong ảnh biến mất!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "tremble"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "MẸ",
+    "priceX": 2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     2.3,
+     1.75,
+     -2.2
+    ],
+    "signValues": [
+     {
+      "at_frac": 0,
+      "text": "MẸ"
+     },
+     {
+      "at_frac": 0.5,
+      "text": "MẸ MỜ DẦN"
+     },
+     {
+      "at_frac": 0.85,
+      "text": "???"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Ông Tư giải thích: chạm vào ảnh là nghe câu cuối cùng trước khi chụp, nhưng mặt người trong ảnh sẽ mờ dần đi.",
+   "subtitle": "Chạm ảnh nghe câu cuối cùng",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 2.7,
+     "z": -2.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s04",
+   "env": "classroom",
+   "narration": "Nam chạm ảnh lớp học cũ, nghe tiếng cả lớp cười vang: “Chụp nhanh lên, nắng chói mắt quá rồi nè!” Vui ghê luôn.",
+   "subtitle": "Tiếng cười lớp học cũ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "wave",
+     "job": "student",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 7
+   }
+  },
+  {
+   "id": "s05",
+   "env": "street_day",
+   "narration": "Chạm ảnh ông Tư hồi trẻ, nghe ông lẩm bẩm: “Hôm nay nhất định phải tỏ tình!” Ông Tư hiện tại đỏ mặt quay đi.",
+   "subtitle": "Ông Tư hồi trẻ muốn tỏ tình!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smug",
+     "action": "turn",
+     "toRy": 2.6,
+     "at": 0.3,
+     "span": 0.45
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "crowd": 6
+   }
+  },
+  {
+   "id": "s06",
+   "env": "market",
+   "narration": "Ở chợ, Nam chạm ảnh sạp hàng xưa, nghe tiếng rao lanh lảnh vang lên, cô bán hàng hiện tại cũng giật mình theo.",
+   "subtitle": "Tiếng rao xưa vang lên",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "npc",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle",
+     "job": "vendor"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 8
+   }
+  },
+  {
+   "id": "s07",
+   "env": "living_room",
+   "narration": "Nam không nhịn được, chạm lại ảnh gia đình. Giọng mẹ vang lên nửa câu nữa, mặt mẹ mờ thêm một lớp nữa.",
+   "subtitle": "Giọng mẹ vang lên nửa câu nữa",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "flicker": true
+  },
+  {
+   "id": "s08",
+   "env": "living_room",
+   "narration": "Nam hỏi mẹ đang giấu chuyện gì. Mẹ cười gượng, lảng sang chuyện khác, tay run run rót nước mà tràn ra cả bàn.",
+   "subtitle": "Mẹ đang giấu chuyện gì?",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "tremble"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s09",
+   "env": "house_front",
+   "narration": "Linh kéo tay Nam lại: “Đừng chạm nữa. Mỗi lần chạm, mặt người trong ảnh mất thêm một chút, không lấy lại được đâu.”",
+   "subtitle": "Đừng chạm nữa, Nam",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "angry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "back_away",
+     "at": 0.3,
+     "span": 0.5,
+     "dist": 1.6
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s10",
+   "env": "bedroom",
+   "narration": "Đêm đó Nam lật album cũ trong phòng, tìm thấy ảnh mình hồi nhỏ, đang cười toe toét trước cổng nhà cũ kỹ.",
+   "subtitle": "Ảnh Nam hồi nhỏ",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "flicker": true
+  },
+  {
+   "id": "s11",
+   "env": "bedroom",
+   "narration": "Nhưng sau lưng cậu bé Nam trong ảnh, có một bé gái tóc hồng đứng nhìn thẳng vào máy ảnh, không hề chớp mắt.",
+   "subtitle": "Bé tóc hồng sau lưng Nam nhỏ!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "tremble"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "BÉ TÓC HỒNG?",
+    "priceX": 2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     2.3,
+     1.75,
+     -2.2
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "env": "bedroom",
+   "narration": "Linh nhìn ảnh, mặt tái đi: “Tớ chưa từng ở đó. Hồi nhỏ tớ không hề quen cậu, sao tớ lại trong ảnh này?”",
+   "subtitle": "Sao tớ lại trong ảnh này?",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s13",
+   "env": "bedroom",
+   "narration": "Nam chạm vào bé tóc hồng, nghe giọng Linh hồi nhỏ hét lên: “Nam ơi, chạy đi, đừng quay lại nhìn!” Cậu lạnh người.",
+   "subtitle": "Nam ơi, chạy đi!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "back_away",
+     "at": 0.3,
+     "span": 0.5,
+     "dist": 1.6
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "tremble"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "shake": 0.03,
+   "shakeAt": 0.55,
+   "flicker": true
+  },
+  {
+   "id": "s14",
+   "env": "house_front",
+   "narration": "Ông Tư trầm giọng: “Có những Linh ở thế giới khác từng gặp cháu. Ảnh này không thuộc về thị trấn của mình đâu.”",
+   "subtitle": "Linh ở thế giới khác...",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 2.7,
+     "z": -2.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [],
+   "props": {
+    "weather": "fog"
+   }
+  },
+  {
+   "id": "s15",
+   "env": "living_room",
+   "narration": "Nam muốn chạm hết cả album để tìm sự thật. Linh giữ chặt cuốn album, mắt đỏ hoe, tay run lên từng hồi.",
+   "subtitle": "Linh giữ chặt cuốn album",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "tremble"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s16",
+   "env": "living_room",
+   "narration": "Linh thì thầm: “Có những ký ức mất đi là để bảo vệ cậu. Biết hết mọi chuyện chưa chắc đã tốt đâu, Nam.”",
+   "subtitle": "Ký ức mất đi để bảo vệ cậu",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Rồi Linh chạm vào bức ảnh, nghe giọng chính mình, lớn hơn, lạnh hơn: “Đừng để Nam nhớ ra tớ.” Cô đứng hình.",
+   "subtitle": "Đừng để Nam nhớ ra tớ!",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "shock",
+     "action": "freeze"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "priceBoard": "ĐỪNG ĐỂ NAM NHỚ RA TỚ",
+    "priceX": 2.3,
+    "priceZ": -2.2,
+    "propFocus": [
+     2.3,
+     1.75,
+     -2.2
+    ]
+   },
+   "flicker": true
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Nam lo lắng hỏi: “Cậu nghe thấy gì vậy?” Linh im lặng rất lâu, như đang nghe thêm một điều gì đó nữa.",
+   "subtitle": "Cậu nghe thấy gì vậy?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "blank",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s19",
+   "env": "street_sunset",
+   "narration": "Linh cười buồn, nói dối lần đầu tiên: “Chỉ là tiếng cười thôi.” Nhưng tay cô vẫn run, và Nam biết cô đang giấu chuyện.",
+   "subtitle": "Chỉ là tiếng cười thôi...",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": []
+  },
+  {
+   "id": "s20",
+   "env": "street_sunset",
+   "narration": "Nếu chạm ảnh nghe được câu cuối cùng, bạn dám chạm vào bức ảnh nào nhất? Ở Mười Ba, sự thật cũng không miễn phí.",
+   "subtitle": "Bạn dám chạm ảnh nào nhất?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "wave",
+     "at": 0.25,
+     "span": 0.5
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "birds",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   }
+  }
+ ]
+}

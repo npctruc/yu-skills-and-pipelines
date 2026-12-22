@@ -1,0 +1,1010 @@
+{
+ "id": "072",
+ "slug": "072_noi-doi-la-toc-dung-dung",
+ "title": "Nói Dối Là Tóc Dựng Đứng",
+ "hook": "TÓC DỰNG ĐỨNG?!",
+ "rule": "LUẬT: Ai nói dối ở Roloc, tóc sẽ dựng đứng lên trong 1 phút; nói thật thì tó",
+ "scenes": [
+  {
+   "id": "s01",
+   "env": "bedroom",
+   "narration": "Mẹ: “Con làm bài tập chưa?” Nam: “Rồi ạ! Tóc xanh của Nam dựng đứng như cây chổi. Tiếng “xoẹt”, tóc bật lên.",
+   "subtitle": "Tóc Dựng Đứng?!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "ruleCard": "LUẬT: Ai nói dối ở Roloc, tóc sẽ dựng đứng lên trong 1 phút; nói thật thì tó",
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI THẬT: TÓC XẸP",
+    "after": "NÓI DỐI: TÓC DỰNG!",
+    "effect": "grow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s02",
+   "env": "living_room",
+   "narration": "Linh: “Tóc cậu sao thế?” Nam: “Thời trang mới đó! Tóc Nam dựng cao hơn nữa. Tóc rung rung.",
+   "subtitle": "Càng Dối Càng Dựng",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI THẬT: TÓC XẸP",
+    "after": "NÓI DỐI: TÓC DỰNG!",
+    "effect": "grow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s03",
+   "env": "house_front",
+   "narration": "Ông Tư: “Luật hôm nay: nói dối là tóc dựng đứng 1 phút! Ông Tư chỉ tóc Nam. Bảng luật hiện lên.",
+   "subtitle": "Luật Tóc Nói Dối",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "neutral",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "shock",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "LUẬT MỚI!",
+    "after": "NÓI DỐI: TÓC DỰNG!",
+    "effect": "grow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s04",
+   "env": "classroom",
+   "narration": "Linh: “Hôm nay cấm nói dối nhé.” Nam: “Tớ luôn thật thà! Tóc Nam lại dựng. Tiếng chuông báo dối.",
+   "subtitle": "Lại Dối!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "clock",
+    "label": "ĐỒNG HỒ",
+    "before": "CHƯA TỚI GIỜ",
+    "after": "ĐÚNG GIỜ!",
+    "effect": "count",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s05",
+   "env": "classroom",
+   "narration": "Nam: “Bài này tớ hiểu hết!” Linh: “Tóc cậu tố cáo kìa. Cả lớp nhìn tóc Nam. Zoom tóc dựng.",
+   "subtitle": "Tóc Tố Cáo",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "laugh",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "scared",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI THẬT: TÓC XẸP",
+    "after": "NÓI DỐI: TÓC DỰNG!",
+    "effect": "grow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s06",
+   "env": "supermarket",
+   "narration": "Mẹ: “Con thích món này không?” Linh: “Dạ… không ngon lắm ạ. Tóc hồng của Linh vẫn xẹp vì nói thật. Ánh sáng xanh dịu.",
+   "subtitle": "Nói Thật = Tóc Xẹp",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "sad",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI DỐI: TÓC DỰNG!",
+    "after": "NÓI THẬT: TÓC XẸP",
+    "effect": "shrink",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s07",
+   "env": "supermarket",
+   "narration": "Mẹ: “Con ăn hết rau chưa?” Nam: “Hết rồi mẹ! Tóc Nam dựng, rau còn trong túi áo. Rau rơi ra.",
+   "subtitle": "Rau Trong Túi!",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI THẬT: TÓC XẸP",
+    "after": "NÓI DỐI: TÓC DỰNG!",
+    "effect": "grow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s08",
+   "env": "market",
+   "narration": "Ông Tư: “Cháu thấy ta trẻ không?” Linh: “Ông… rất phong độ ạ! Tóc Linh dựng nhẹ vì nói tránh. Một sợi tóc bật lên.",
+   "subtitle": "Nói Tránh Cũng Dựng",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smug",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI THẬT: TÓC XẸP",
+    "after": "NÓI DỐI: TÓC DỰNG!",
+    "effect": "grow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s09",
+   "env": "hallway",
+   "narration": "Nam: “Tớ không sợ ma đâu!” Linh: “Tóc cậu sợ thay cậu rồi. Nam run, tóc dựng thẳng. Bóng ma giả lướt qua.",
+   "subtitle": "Sợ Mà Dối",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI THẬT: TÓC XẸP",
+    "after": "NÓI DỐI: TÓC DỰNG!",
+    "effect": "grow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s10",
+   "env": "bedroom",
+   "narration": "Mẹ: “Ai làm vỡ bình hoa?” Nam: “Con… không biết. Tóc Nam dựng như ăng-ten. Sóng điện quanh tóc.",
+   "subtitle": "Ăng-Ten Nói Dối",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI THẬT: TÓC XẸP",
+    "after": "NÓI DỐI: TÓC DỰNG!",
+    "effect": "grow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s11",
+   "env": "living_room",
+   "narration": "Linh: “Là con làm vỡ ạ, con xin lỗi.” Mẹ: “Cảm ơn con đã thật thà. Tóc Linh xẹp xuống, Mẹ xoa đầu. Tim nhỏ bay lên.",
+   "subtitle": "Thật Thà Được Tha",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI DỐI: TÓC DỰNG!",
+    "after": "NÓI THẬT: TÓC XẸP",
+    "effect": "shrink",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s12",
+   "env": "street_day",
+   "narration": "Ông Tư: “Cháu có giấu gì không?” Nam: “Cháu giấu… bài tập chưa làm. Tóc Nam từ từ xẹp xuống. Tóc hạ xuống nhẹ nhàng.",
+   "subtitle": "Nói Thật Rồi",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "sad",
+     "action": "idle"
+    },
+    {
+     "who": "ongTu",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI DỐI: TÓC DỰNG!",
+    "after": "NÓI THẬT: TÓC XẸP",
+    "effect": "shrink",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s13",
+   "env": "bus_stop",
+   "narration": "Linh: “Xe sắp tới chưa?” Nam: “Tớ không biết thật. Tóc cả hai bình thường. Xe buýt chạy qua.",
+   "subtitle": "Không Biết Thì Nói Không Biết",
+   "chars": [
+    {
+     "who": "linh",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "blank",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "neutral",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "crowd": 6
+   },
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI DỐI: TÓC DỰNG!",
+    "after": "NÓI THẬT: TÓC XẸP",
+    "effect": "shrink",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s14",
+   "env": "forest",
+   "narration": "Nam: “Tớ thích đi rừng lắm!” Linh: “Tóc dựng kìa, cậu sợ sâu mà. Sâu rơi xuống, Nam hét. Sâu đu dây.",
+   "subtitle": "Sợ Sâu Thật",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "scared",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "props": {
+    "weather": "fog"
+   },
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI THẬT: TÓC XẸP",
+    "after": "NÓI DỐI: TÓC DỰNG!",
+    "effect": "grow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s15",
+   "env": "clock_tower",
+   "narration": "Ông Tư: “Còn 10 phút nữa hết luật.” Nam: “Ráng nói thật! Ba người nhìn đồng hồ tháp. Kim đồng hồ quay nhanh.",
+   "subtitle": "Còn 10 Phút",
+   "chars": [
+    {
+     "who": "ongTu",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "clock",
+    "label": "ĐỒNG HỒ",
+    "before": "CHƯA TỚI GIỜ",
+    "after": "ĐÚNG GIỜ!",
+    "effect": "count",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s16",
+   "env": "house_front",
+   "narration": "Mẹ: “Con có yêu mẹ không?” Nam: “Con yêu mẹ nhất! Tóc Nam xẹp, hai mẹ con ôm nhau. Tim hồng.",
+   "subtitle": "Thật Lòng",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "love",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI THẬT: TÓC XẸP",
+    "after": "NÓI DỐI: TÓC DỰNG!",
+    "effect": "grow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s17",
+   "env": "living_room",
+   "narration": "Linh: “Ai ăn miếng bánh cuối?” Nam: “Là tớ! Tớ xin lỗi! Nam thú nhận trước mọi người, tóc vẫn xẹp. Ánh đèn chiếu vào Nam.",
+   "subtitle": "Cao Trào: Thú Nhận",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "cry",
+     "action": "point",
+     "at": 0.25,
+     "span": 0.5
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "angry",
+     "action": "idle"
+    },
+    {
+     "who": "me",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "shock",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI THẬT: TÓC XẸP",
+    "after": "NÓI DỐI: TÓC DỰNG!",
+    "effect": "grow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s18",
+   "env": "living_room",
+   "narration": "Mẹ: “Thật thà thì mẹ tha, mẹ còn một miếng nữa đây. Mẹ lấy bánh giấu sau lưng. Pháo giấy.",
+   "subtitle": "Thật Thà Có Bánh",
+   "chars": [
+    {
+     "who": "me",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "nam",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "laugh",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 0.0,
+     "z": -3.6,
+     "ry": 0.0,
+     "expr": "laugh",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "sting",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "food",
+    "label": "MÓN ĂN",
+    "before": "CHƯA ĂN",
+    "after": "GIỌNG ĐỔI RỒI!",
+    "effect": "glow",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s19",
+   "env": "bedroom",
+   "narration": "Linh: “Hôm nay tóc cậu dạy cậu bài học rồi.” Nam: “Mai tớ nói thật từ đầu. Hai đứa cười, tóc bình thường.",
+   "subtitle": "Bài Học Nói Thật",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "grin",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "smile",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI DỐI: TÓC DỰNG!",
+    "after": "NÓI THẬT: TÓC XẸP",
+    "effect": "shrink",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  },
+  {
+   "id": "s20",
+   "env": "bedroom",
+   "narration": "Linh: “Nếu nói dối là tóc dựng đứng, bạn có dám nói thật cả ngày không? Comment nhé! Chỉ vào camera. Mũi tên bình luận.",
+   "subtitle": "Comment: Dám Nói Thật?",
+   "chars": [
+    {
+     "who": "nam",
+     "x": -1.15,
+     "z": -1.7,
+     "ry": 0.3,
+     "expr": "smile",
+     "action": "idle"
+    },
+    {
+     "who": "linh",
+     "x": 1.2,
+     "z": -1.9,
+     "ry": -0.3,
+     "expr": "grin",
+     "action": "idle"
+    }
+   ],
+   "autoShots": true,
+   "shotLen": 1.6,
+   "pad": 0.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_frac": 0.55
+    }
+   ],
+   "event": {
+    "kind": "hair",
+    "label": "MÁI TÓC",
+    "before": "NÓI DỐI: TÓC DỰNG!",
+    "after": "NÓI THẬT: TÓC XẸP",
+    "effect": "shrink",
+    "x": 2.05,
+    "z": -2.15
+   },
+   "eventFocus": [
+    2.05,
+    1.5,
+    -2.15
+   ]
+  }
+ ]
+}
